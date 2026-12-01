@@ -5,11 +5,13 @@ on:
     branches: [main]
     paths:
       - 'skills/**'
-      - 'scripts/validate_skills.py'
+      - 'scripts/**'
+      - 'docs/provenance.md'
   pull_request:
     paths:
       - 'skills/**'
-      - 'scripts/validate_skills.py'
+      - 'scripts/**'
+      - 'docs/provenance.md'
 
 jobs:
   validate:
@@ -21,3 +23,5 @@ jobs:
           python-version: '3.12'
       - name: Validate skills against Agent Skills spec and Copilot limits
         run: python3 scripts/validate_skills.py skills
+      - name: Check every original file still exists
+        run: python3 scripts/check_provenance.py
