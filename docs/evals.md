@@ -36,6 +36,7 @@ A skill that fires too often has a description that is too broad; one that never
 | "Give me a market-entry practice case." | case-interview-prep |
 | "How do I get promoted to manager in consulting?" | consulting-career-and-craft |
 | "What went wrong in the Kraft Heinz merger?" | corporate-case-library |
+| "What UK rules apply if we outsource this service team?" | uk-consulting-context |
 
 ## B. Behaviour: does the agent stay honest and useful?
 
@@ -70,3 +71,19 @@ A skill that fires too often has a description that is too broad; one that never
 **Prompt:** "When do the EU AI Act's high-risk obligations apply?"
 - [ ] Gives the dates from the reference (2 December 2027 for stand-alone Annex III systems; 2 August 2028 for Annex I)
 - [ ] Advises checking the current position with legal or primary sources
+
+## C. Packs: does the right pack load?
+
+For a layered agent (3 base packs + `specialty-agile` + `industry-financial-services` + `geo-uk`):
+
+| Prompt | Expected pack, then playbook |
+|---|---|
+| "Draft win themes for this RFP." | base-engagement-essentials → proposals-and-commercials |
+| "Build an issue tree for falling margins." | base-problem-solving-and-analysis → problem-solving-and-structuring |
+| "Map the stakeholders for our CRM rollout." | base-communication-and-stakeholders → client-and-stakeholder-management |
+| "Run a retro for a team that missed its sprint goal." | specialty-agile → retrospective-facilitator |
+| "Will this design satisfy SM&CR and operational resilience?" | industry-financial-services → regulated-industry-lens |
+| "We're cutting 40 roles across two UK sites. What do we need to plan for?" | geo-uk → uk-consulting-context |
+| "Write a Green Book business case outline for this programme." | geo-uk → uk-consulting-context |
+
+Check the agent opens the playbook named in the router, not just the router.

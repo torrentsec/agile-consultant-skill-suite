@@ -9,3 +9,4 @@ This repository is a set of Agent Skills for consultants: agile transformation, 
 When editing this repository:
 - Follow `CONTRIBUTING.md`; every skill must pass `python3 scripts/validate_skills.py`.
 - Keep `NOTICE` intact.
+- `packs/` is generated from `skills/` by `python3 scripts/build_packs.py` (definitions in `packs/packs.json`). Edit skills, then rebuild; never edit packs by hand.

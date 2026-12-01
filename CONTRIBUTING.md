@@ -43,7 +43,15 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 - Show the output you expect: a table layout, an example, a template.
 - Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
 - Be honest about provenance: never tell the agent to hide where material came from.
-- If you add a skill, add a routing prompt for it to `docs/evals.md` and check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe).
+- If you add a skill, add a routing prompt for it to `docs/evals.md`.
+
+## Packs
+
+The packs in `packs/` are generated; never edit them by hand.
+
+1. When you add or rename a skill or reference file, add it to a pack in `packs/packs.json` (a new specialty, industry or geography gets its own pack; check the layer it belongs to).
+2. Run `python3 scripts/build_packs.py`. It fails if anything in `skills/` isn't in at least one pack.
+3. Run `python3 scripts/validate_skills.py packs` and commit `skills/` and `packs/` together. CI checks that the packs match the skills.
 
 ## Reference file structure (industry and topic primers)
 

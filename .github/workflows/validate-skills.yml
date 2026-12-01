@@ -1,15 +1,17 @@
-name: Validate skills
+name: Validate skills and packs
 
 on:
   push:
     branches: [main]
     paths:
       - 'skills/**'
-      - 'scripts/validate_skills.py'
+      - 'packs/**'
+      - 'scripts/**'
   pull_request:
     paths:
       - 'skills/**'
-      - 'scripts/validate_skills.py'
+      - 'packs/**'
+      - 'scripts/**'
 
 jobs:
   validate:
@@ -21,3 +23,7 @@ jobs:
           python-version: '3.12'
       - name: Validate skills against Agent Skills spec and Copilot limits
         run: python3 scripts/validate_skills.py skills
+      - name: Check packs are generated from the current skills and cover all of them
+        run: python3 scripts/build_packs.py --check
+      - name: Validate packs against Copilot limits
+        run: python3 scripts/validate_skills.py packs

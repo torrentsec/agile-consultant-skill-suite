@@ -1,6 +1,6 @@
 # Agile Consultant Skill Suite
 
-**26 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 27 skills, bundled into 14 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -10,14 +10,31 @@ A Copilot agent with a knowledge base can find documents. Skills teach it **how 
 
 Every skill is built to Microsoft's limits (under 20,000 characters of instructions, at most 20 reference files, no deep folders, Markdown only). You can upload them as they are.
 
-## Quick start (Copilot Studio)
+## Build an agent in layers
 
-1. **Pick a recipe** in [`copilot/agents/`](copilot/agents/). Each lists up to 8 skills for a role (Agent Builder allows 8 per agent).
+| Layer | Choose | Packs |
+|---|---|---|
+| 1. Base | All three | `base-engagement-essentials`, `base-problem-solving-and-analysis`, `base-communication-and-stakeholders` |
+| 2. Specialty | One | agile, operating model and org, tech and AI strategy, corporate strategy, pricing and growth, deals and due diligence, transformation delivery |
+| 3. Industry | One | financial services, cross-sector primers (other sectors coming) |
+| 4. Geography | One | UK (others coming) |
+
+That's 6 skills per agent, within Agent Builder's limit of 8. Example: an agile consultant for UK banks = 3 base + `specialty-agile` + `industry-financial-services` + `geo-uk`. More examples in [`copilot/agents/`](copilot/agents/).
+
+## Quick start (Copilot Studio or Agent Builder)
+
+1. **Choose your packs** from `packs/` using the table above.
 2. **Create the agent.** Paste [`copilot/instructions-template.md`](copilot/instructions-template.md) into Instructions and add your firm's SharePoint library under Knowledge.
-3. **Zip and upload each skill.** For Microsoft, `SKILL.md` must sit at the root of the zip, **not inside a folder**. Claude needs the opposite. See [docs/install.md](docs/install.md).
-4. **Test** with the recipe's prompts and [docs/evals.md](docs/evals.md).
+3. **Zip and upload each pack.** For Microsoft, `SKILL.md` must sit at the root of the zip, **not inside a folder**. Claude needs the opposite. See [docs/install.md](docs/install.md).
+4. **Test** with [docs/evals.md](docs/evals.md).
 
-## The skills
+## Packs and skills: one source of truth
+
+The individual skills in `skills/` are the source. The packs in `packs/` are **generated** from them by `scripts/build_packs.py`, so the two never drift apart. CI fails if a pack is out of date, or if any skill or reference file on main is missing from every pack. Edit skills, not packs.
+
+Use packs for layered agents and wherever the 8-skill limit applies. Use individual skills for finer control in Copilot Studio, GitHub Copilot or Claude. Don't install a pack and its own skills in the same agent.
+
+## The individual skills
 
 ### Core: for any consultant
 
@@ -60,26 +77,40 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 | [`strategy-and-corporate-agenda`](skills/consulting/strategy-and-corporate-agenda/SKILL.md) | Corporate strategy, competitors, scenarios, boards, ESG | 12 |
 | [`transformation-delivery`](skills/consulting/transformation-delivery/SKILL.md) | Programme architecture, PMO, benefits tracking | 4 |
 
+### Geography
+
+| Skill | Use it for | Files |
+|---|---|---|
+| [`uk-consulting-context`](skills/geo/uk-consulting-context/SKILL.md) | UK regulation and law, public-sector procurement and business cases, UK conventions | 3 |
+
 ## Make it yours
 
 1. **Fork** this repo; use a private fork for anything confidential.
 2. Fill in [`skills/core/knowledge-base-first/references/firm-profile.md`](skills/core/knowledge-base-first/references/firm-profile.md): your firm's name, where knowledge lives, your names for methods, confidentiality rules and house style.
 3. Optionally replace default templates and rubrics in any skill's `references/` with your own.
-4. Run `python3 scripts/validate_skills.py` before uploading.
+4. Run `python3 scripts/build_packs.py` to regenerate the packs with your changes, then `python3 scripts/validate_skills.py packs`.
 
 ## Repo layout
 
 ```
-skills/
+skills/            the source: 27 individual skills
 ├── core/          6 skills any consultant uses
 ├── agile/         8 agile and transformation skills
-└── consulting/   12 management consulting skills
+├── consulting/   12 management consulting skills
+└── geo/           1 geography skill (UK)
+packs/             generated layered packs (don't edit by hand)
+├── packs.json     which skills go in which pack
+├── base/          3 packs every agent gets
+├── specialty/     7 packs, choose one
+├── industry/      2 packs, choose one
+├── geo/           1 pack, choose one
+└── extras/        1 optional pack
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
-└── agents/                    5 recipes of up to 8 skills each
+└── agents/                    how to build a layered agent, with examples
 docs/              install guide, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
-scripts/           validate_skills.py
+scripts/           validate_skills.py, build_packs.py
 ```
 
 ## Design principles
@@ -93,7 +124,8 @@ scripts/           validate_skills.py
 ## What changed from the original
 
 - The original single skill (138 reference files plus 16 case write-ups) was split across 15 focused skills, so each fits Copilot's limits.
-- 11 more skills were added for agile transformation and core consulting tasks, plus Copilot agent recipes.
+- 11 more skills were added for agile transformation and core consulting tasks, plus a UK geography skill.
+- Layered packs (base, specialty, industry, geography) generated from the skills, so an agent fits Agent Builder's 8-skill limit.
 - GenAI benchmarks were updated to 2025–26 (original issue #5).
 - The instruction to hide the provenance of practice cases was replaced with an honesty rule.
 - Claude-only packaging files were removed. The skills remain Claude-compatible.

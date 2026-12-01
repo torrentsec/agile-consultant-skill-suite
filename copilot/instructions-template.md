@@ -2,7 +2,7 @@
 
 Paste the block below into the **Instructions** field of a Copilot Studio agent or an Agent Builder agent, and replace the bracketed parts. Instructions are always loaded, so keep them short (Agent Builder allows 8,000 characters). Task procedures belong in skills, which load only when needed.
 
-Pick the skills for the agent from one of the recipes in `copilot/agents/`.
+Pick the packs for the agent using the layer model in `copilot/agents/README.md`: three base packs plus one specialty, one industry and one geography.
 
 ---
 

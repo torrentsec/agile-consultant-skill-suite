@@ -1,20 +1,42 @@
-# Agent recipes
+# Building a consultant agent in layers
 
-Ready-made skill line-ups for common consulting roles. Each recipe has **8 skills or fewer**, because Agent Builder allows at most 8 skills per agent. Copilot Studio agents allow many more (100), so there you can combine recipes.
+Every consultant agent gets the same foundation, then you choose what makes it specialist.
 
-| Recipe | For | Skills |
+| Layer | Choose | Packs available |
 |---|---|---|
-| [Agile transformation consultant](agile-transformation-consultant.md) | Diagnostics, operating models and transformation leadership | 8 |
-| [Agile coach](agile-coach.md) | Team and team-of-teams coaching | 8 |
-| [Strategy consultant](strategy-consultant.md) | Problem solving, analysis and strategy | 8 |
-| [Deals and transformation](deals-and-transformation.md) | Due diligence, integration, cost and delivery | 8 |
-| [Case interview coach](case-interview-coach.md) | Consulting recruitment prep | 5 |
+| 1. Base | **All three** | `base-engagement-essentials`, `base-problem-solving-and-analysis`, `base-communication-and-stakeholders` |
+| 2. Specialty | **One** | `specialty-agile`, `specialty-operating-model-and-org`, `specialty-tech-and-ai-strategy`, `specialty-corporate-strategy`, `specialty-pricing-and-growth`, `specialty-deals-and-due-diligence`, `specialty-transformation-delivery` |
+| 3. Industry | **One** | `industry-financial-services`, `industry-cross-sector` (all other sectors until they get their own pack) |
+| 4. Geography | **One** | `geo-uk` |
+| Optional | Any | `extras-case-interview-and-career` |
 
-Every recipe includes **knowledge-base-first**, so the agent looks in your firm's own material before using the generic content.
+That's **6 skills per agent**, inside Agent Builder's limit of 8, leaving room for a second specialty or the extras pack. Copilot Studio allows up to 100 skills, so there you can add more specialties.
 
-## Setting up an agent from a recipe
+The packs are in `packs/<layer>/<pack>/`. Each is one skill: a short router (`SKILL.md`) plus the bundled skills' playbooks and reference files.
 
-1. Create the agent and paste `copilot/instructions-template.md` into **Instructions**, with the brackets filled in.
-2. Add your knowledge base under **Knowledge** (for example a SharePoint library of methods, templates and case studies).
-3. Zip each skill in the recipe the Microsoft way (see [docs/install.md](../../docs/install.md)) and upload it under **Skills**.
-4. Try the recipe's test prompts. In the activity or reasoning view, check that the expected skill was used.
+## Example builds
+
+| Agent | Packs |
+|---|---|
+| Agile consultant for UK banks | 3 base + `specialty-agile` + `industry-financial-services` + `geo-uk` |
+| Operating model consultant, UK public sector | 3 base + `specialty-operating-model-and-org` + `industry-cross-sector` + `geo-uk` |
+| Tech and AI strategy, UK insurers | 3 base + `specialty-tech-and-ai-strategy` + `industry-financial-services` + `geo-uk` |
+| Deals adviser, UK mid-market | 3 base + `specialty-deals-and-due-diligence` + `industry-cross-sector` + `geo-uk` |
+| Transformation lead with agile depth, UK bank (Copilot Studio) | 3 base + `specialty-transformation-delivery` + `specialty-agile` + `industry-financial-services` + `geo-uk` |
+
+## Setting it up
+
+1. Create the agent and paste [`copilot/instructions-template.md`](../instructions-template.md) into **Instructions**, with the brackets filled in.
+2. Add your firm's knowledge base under **Knowledge**.
+3. Zip each chosen pack the Microsoft way (`SKILL.md` at the root of the zip; see [docs/install.md](../../docs/install.md)) and upload it under **Skills**.
+4. Test with the prompts in [docs/evals.md](../../docs/evals.md) and check which pack loaded.
+
+## Packs or individual skills?
+
+Use **packs** for layered agents and anywhere the 8-skill limit applies. Use the **individual skills** in `skills/` when you want finer control in Copilot Studio, GitHub Copilot or Claude. Don't install a pack and the skills it contains in the same agent: they'd compete when the agent picks a skill.
+
+## Adding a specialty, industry or geography
+
+1. Write or extend the skill in `skills/` (for example a new folder `skills/geo/<skill-name>/`).
+2. Add a pack for it in [`packs/packs.json`](../../packs/packs.json).
+3. Run `python3 scripts/build_packs.py`, then `python3 scripts/validate_skills.py packs`, and commit the result.

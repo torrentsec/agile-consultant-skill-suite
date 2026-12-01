@@ -1,0 +1,88 @@
+{
+  "_about": "Pack definitions. Each pack is generated from skills/ by scripts/build_packs.py. Members are skill paths under skills/, or {skill, refs} to include only some reference files. Edit this file and the skills, never the generated packs.",
+  "base": {
+    "base-engagement-essentials": {
+      "title": "Base pack: engagement essentials",
+      "description": "Core consulting engagement work: search the firm's own knowledge base first and cite it, write proposals, RFP responses and statements of work, price and protect scope, and write steering committee and status reports with honest RAG. Use for any request about firm material, a proposal, pitch, SoW, fees, change requests, a steerco pack or a status update. Part of the base layer every consultant agent should have.",
+      "skills": ["core/knowledge-base-first", "core/proposals-and-commercials", "core/steering-report-writer"]
+    },
+    "base-problem-solving-and-analysis": {
+      "title": "Base pack: problem solving and analysis",
+      "description": "Hypothesis-driven problem solving and analysis: framing the problem, MECE issue trees, frameworks, Day 1 answers, synthesis and recommendations, decisions under uncertainty, market sizing, unit economics, statistics, NPV, and interview or survey analysis. Use when the user brings a business problem, needs a structure or framework, wants numbers worked out or a market sized, or needs a recommendation. Part of the base layer every consultant agent should have.",
+      "skills": ["consulting/problem-solving-and-structuring", "consulting/quantitative-analysis"]
+    },
+    "base-communication-and-stakeholders": {
+      "title": "Base pack: communication and stakeholders",
+      "description": "Executive communication and the people side of consulting: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, charts, stakeholder and political mapping, comms plans, change impact, resistance, interviews, and facilitator-ready workshop design. Use for anything written for senior readers, a stakeholder map or comms plan, a difficult client, or a workshop. Part of the base layer every consultant agent should have.",
+      "skills": ["core/executive-communication", "core/client-and-stakeholder-management", "core/workshop-designer"]
+    }
+  },
+  "specialty": {
+    "specialty-agile": {
+      "title": "Specialty pack: agile transformation",
+      "description": "Agile and product transformation: maturity assessments and discovery diagnostics, agile and product operating models, retrospectives and team health checks, quarterly or PI planning, backlog and story coaching, OKRs and flow metrics, and leadership coaching. Use for any agile, Scrum, Kanban, SAFe, product operating model, team coaching or ways-of-working request. Specialty layer: add to the three base packs.",
+      "skills": ["agile/agile-maturity-assessment", "agile/operating-model-designer", "agile/retrospective-facilitator", "agile/quarterly-planning-facilitator", "agile/backlog-coach", "agile/agile-metrics-okrs", "agile/leadership-coaching"]
+    },
+    "specialty-operating-model-and-org": {
+      "title": "Specialty pack: operating model and organisation design",
+      "description": "Operating model and organisation design: target operating models, scaling options and transition roadmaps, cost transformation, spans and layers, zero-based design, decision rights (RAPID, DACI), capability assessment and functional deep dives. Use when the user is designing or reviewing an operating model or organisation, cutting cost, or clarifying who decides what. Specialty layer: add to the three base packs.",
+      "skills": ["agile/operating-model-designer", "consulting/cost-operations-and-org-design"]
+    },
+    "specialty-tech-and-ai-strategy": {
+      "title": "Specialty pack: technology and AI strategy",
+      "description": "Technology, AI and digital strategy: GenAI use-case prioritisation and scaling, AI operating models and governance, 2025-26 adoption benchmarks, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use for AI or digital strategy, use-case portfolios, AI governance or choosing a technology vendor. Specialty layer: add to the three base packs.",
+      "skills": ["consulting/ai-and-digital-strategy"]
+    },
+    "specialty-corporate-strategy": {
+      "title": "Specialty pack: corporate strategy",
+      "description": "Corporate and competitive strategy: portfolio and parenting advantage, competitor moves, scenarios and war-gaming, CEO and board agenda, governance, emerging markets, alliances, regulatory horizon scanning, ESG and net-zero strategy. Use for strategy, board agendas, competitor analysis, scenarios, international expansion, alliances or sustainability strategy. Specialty layer: add to the three base packs.",
+      "skills": ["consulting/strategy-and-corporate-agenda"]
+    },
+    "specialty-pricing-and-growth": {
+      "title": "Specialty pack: pricing and growth",
+      "description": "Pricing and commercial growth: value-based pricing, willingness to pay, price architecture and waterfalls, revenue management, sales force effectiveness, and product metrics and root-cause analysis of metric drops. Use when setting or reviewing prices, designing a pricing study, improving sales coverage, defining product metrics or diagnosing a drop. Specialty layer: add to the three base packs.",
+      "skills": ["consulting/pricing-growth-and-product"]
+    },
+    "specialty-deals-and-due-diligence": {
+      "title": "Specialty pack: deals and due diligence",
+      "description": "M&A and transactions: PE investment theses, commercial and operational due diligence, data rooms, deal terms, cross-border execution, synergy modelling, post-merger integration, distressed restructuring, plus a library of real M&A and governance-failure cases as precedents. Use for a deal, diligence, 100-day plan, integration, synergies, turnaround or a deal precedent. Not legal or investment advice. Specialty layer: add to the three base packs.",
+      "skills": ["consulting/deals-and-due-diligence", "consulting/corporate-case-library"]
+    },
+    "specialty-transformation-delivery": {
+      "title": "Specialty pack: transformation delivery",
+      "description": "Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependencies, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register or planning implementation. Specialty layer: add to the three base packs.",
+      "skills": ["consulting/transformation-delivery"]
+    }
+  },
+  "industry": {
+    "industry-financial-services": {
+      "title": "Industry pack: financial services",
+      "description": "Financial services context: banking, insurance, asset management and payments economics, KPIs and benchmarks, plus a regulatory lens for stress-testing designs against UK and EU financial-services rules (SM&CR, Consumer Duty, operational resilience, DORA, outsourcing, model risk, EU AI Act). Use when the client is a bank, insurer, asset manager, payments firm or other financial institution. Industry layer: add to the base packs and a specialty pack.",
+      "skills": [
+        "agile/regulated-industry-lens",
+        {"skill": "consulting/industry-intelligence", "refs": ["financial-services", "industry-heuristics", "industry-intelligence"]}
+      ]
+    },
+    "industry-cross-sector": {
+      "title": "Industry pack: cross-sector primers",
+      "description": "Sector primers for industries without their own pack yet: healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, plus Indian business houses and India sector primers. Use when the client is in one of these sectors or you need cross-sector benchmarks. Industry layer: add to the base packs and a specialty pack.",
+      "skills": [
+        {"skill": "consulting/industry-intelligence", "refs": ["industry-heuristics", "industry-intelligence", "healthcare-life-sciences", "consumer-retail-cpg", "energy-resources-utilities", "technology-media-telecommunications", "industrial-manufacturing", "hospitality-travel-leisure", "public-sector-government-defense", "real-estate-infrastructure", "india-corporate-houses", "india-sector-primers"]}
+      ]
+    }
+  },
+  "geo": {
+    "geo-uk": {
+      "title": "Geography pack: United Kingdom",
+      "description": "UK context for consulting work: UK regulators and law that shape recommendations (corporate governance, fraud, data protection, employment and collective consultation, TUPE, cyber, AI, competition, IR35), UK public-sector procurement, social value, Green Book business cases and NISTA assurance, and UK conventions. Use when the client, the work or the audience is in the UK. Not legal advice. Geography layer: add to the base, specialty and industry packs.",
+      "skills": ["geo/uk-consulting-context"]
+    }
+  },
+  "extras": {
+    "extras-case-interview-and-career": {
+      "title": "Extras pack: case interviews and consulting careers",
+      "description": "Consulting recruitment and career development: practice cases and drills, guesstimates, mock-interview scoring, fit interview stories, career progression, learning habits, managing analysts and resilience. Use for case interview practice, recruiting preparation or consulting career questions. Optional: not part of the client-work layers.",
+      "skills": ["consulting/case-interview-prep", "consulting/consulting-career-and-craft"]
+    }
+  }
+}

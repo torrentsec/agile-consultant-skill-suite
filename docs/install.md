@@ -1,6 +1,6 @@
 # Installing the skills
 
-Each skill is a folder: `skills/<collection>/<skill-name>/` containing `SKILL.md` and, for most skills, a `references/` folder. How you install a skill depends on where you use it. **Microsoft and Claude expect zip files built the opposite way round**, so read the right section.
+Each skill is a folder containing `SKILL.md` and, for most skills, a `references/` folder. Individual skills are in `skills/<collection>/<skill-name>/`; layered packs (also skills) are in `packs/<layer>/<pack-name>/`. Zip and upload either kind the same way. How you install a skill depends on where you use it. **Microsoft and Claude expect zip files built the opposite way round**, so read the right section.
 
 Checked against the platforms' documentation in December 2026. These products change often; if a menu has moved, follow the current vendor documentation.
 
@@ -43,10 +43,10 @@ Check: open the zip. You should see one folder named after the skill, with `SKIL
 1. Create an agent and paste `copilot/instructions-template.md` into **Instructions**.
 2. Add your firm's knowledge base under **Knowledge**.
 3. On the **Build** tab, select **Skills → Add skill → Upload a skill**, and upload each skill's zip (Microsoft layout).
-4. Test with the prompts in the recipe you chose (`copilot/agents/`) and check the activity view to see which skill fired.
+4. Test with the prompts in `docs/evals.md` and check the activity view to see which skill or pack fired.
 
 ### Agent Builder (Microsoft 365 Copilot)
-Same as Copilot Studio, but an agent can have **at most 8 skills**. Use one of the recipes in `copilot/agents/`, which are all within that limit.
+Same as Copilot Studio, but an agent can have **at most 8 skills**. Use the layered packs: 3 base + 1 specialty + 1 industry + 1 geography = 6 (see `copilot/agents/README.md`).
 
 ### Copilot Chat (personal)
 Home → **Agents** → **More agents** → **Add → Upload skill**, then upload a skill's zip or its `SKILL.md`. Needs a Microsoft 365 Copilot licence.
