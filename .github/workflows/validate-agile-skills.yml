@@ -21,9 +21,3 @@ jobs:
           python-version: '3.12'
       - name: Validate skills against Agent Skills spec and Copilot limits
         run: python3 scripts/validate_skills.py skills
-      - name: Build Copilot packages
-        run: bash scripts/build_copilot_packages.sh
-      - uses: actions/upload-artifact@v4
-        with:
-          name: copilot-skill-packages
-          path: dist/
