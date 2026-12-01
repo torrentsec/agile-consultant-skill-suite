@@ -34,6 +34,8 @@ For interviews and primary research, use `references/stakeholder-interviewing.md
 - Write stakeholder assessments as if the stakeholder might read them. Assess positions and interests, not personalities.
 - Keep sensitive personal information about named individuals out of shared documents.
 
+For agile or product transformations, also use `references/agile-transformation-stakeholders.md`.
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -50,3 +52,4 @@ Open a file only when the task needs it.
 | Managing up, EM relationship, feedback, promotion conversations, unavailable/chaotic managers | `references/managing-up.md` |
 | Change management, ADKAR, Kotter, resistance | `references/change-management.md` |
 | COM-B diagnostic, EAST intervention design, habit loop, implementation intentions, behavioral metrics | `references/behavioral-change-design.md` |
+| Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors) | `references/agile-transformation-stakeholders.md` |

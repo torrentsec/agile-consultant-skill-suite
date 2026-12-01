@@ -34,6 +34,8 @@ First run **knowledge-base-first** (in the **base-engagement-essentials** pack) 
 - Numbers specific and sourced?
 - Ends with a clear ask or next step?
 
+For a compact version of this method, including the article format, see `references/executive-communication-part-7.md` (section "Source file: pyramid-writing-quick-guide.md").
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -52,3 +54,4 @@ Open a file only when the task needs it.
 | Micro-skills that build executive presence daily | `references/executive-communication-part-5.md` (section "Source file: micro-skills-executive-presence.md") |
 | Holding position under C-suite pressure, recovery protocols, reading the room, challenge response | `references/executive-communication-part-6.md` (section "Source file: executive-presence-senior-room.md") |
 | Data visualization, chart selection, McKinsey standards | `references/executive-communication-part-6.md` (section "Source file: data-visualization.md") |
+| Compact pyramid-principle guide with rendering formats (including articles), action-title rules and an editing checklist | `references/executive-communication-part-7.md` (section "Source file: pyramid-writing-quick-guide.md") |

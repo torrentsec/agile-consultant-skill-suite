@@ -40,6 +40,8 @@ State assumptions and test their sensitivity; use ranges, not point estimates; s
 - Sanity-check arithmetic before presenting it.
 - Lead with the answer (see **executive-communication** (in the **base-communication-and-stakeholders** pack)).
 
+For the complete original operating model (five markers of elite consulting, the stress absorber principle, the demand archetypes, and the detailed steps), see `references/problem-solving-and-structuring-part-7.md` (section "Source file: consulting-operating-model.md").
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -59,3 +61,4 @@ Open a file only when the task needs it.
 | Running a full six-stage engagement backbone on a big decision (market entry, turnaround, major investment); Reframing a vague brief into one decision-oriented question; MECE situation assessment; auditing load-bearing assumptions; Mapping a market/value chain, predicting competitor moves, JTBD segmentation, or profit-pool migration; Generating genuinely distinct strategic options, value-based pricing architecture, a CFO-proof business case, or a 9-box/Three-Horizons portfolio review; Turning a choice into an operating model, a prioritised initiative shortlist, or a phased roadmap with a concrete first 90 days; Building a risk register with mitigations + contingencies, war-gaming against an adversarial rival, or a north-star KPI tree; Stakeholder power/interest alignment, a Pyramid Principle narrative, or a one-page decision memo with hostile Q&A | `references/problem-solving-and-structuring-part-6.md` (section "Source file: strategy-operating-system.md") |
 | Decision-making under uncertainty, expected value, 70% rule | `references/problem-solving-and-structuring-part-6.md` (section "Source file: decision-making-under-uncertainty.md") |
 | Converting findings into decisions; decision log, action plan, resistance map, from-to behavior spec | `references/problem-solving-and-structuring-part-7.md` (section "Source file: insight-to-action-translation.md") |
+| Full original consulting operating model: identity and standards, five markers of elite consulting, stress absorber principle, demand archetypes (Step 0), detailed steps 1–7, communication standards, heuristics and original routing tables | `references/problem-solving-and-structuring-part-7.md` (section "Source file: consulting-operating-model.md") |

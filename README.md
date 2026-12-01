@@ -113,6 +113,17 @@ examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
 scripts/           validate_skills.py, build_packs.py
 ```
 
+## Branches
+
+| Branch | What it holds |
+|---|---|
+| `main` | The individual skills: the source of truth |
+| `layered-packs` | The same skills bundled into layered packs (base, specialty, industry, geography), generated from `main` |
+| `original-upstream` | The original project exactly as forked, for reference |
+| `agile-suite-v1` | The first version of the agile suite, before the Copilot redraft |
+
+Nothing from the original project or the first agile suite was deleted. [docs/provenance.md](docs/provenance.md) shows where every original file lives now, and CI checks they all still exist.
+
 ## Design principles
 
 - **Knowledge base first.** The agent reuses and cites your firm's material; the generic content fills gaps.

@@ -33,7 +33,7 @@ This pack bundles 2 skills as playbooks.
 | `references/problem-solving-and-structuring-part-4.md` | mental-models.md, hypothesis-invalidation-discipline.md (from problem-solving-and-structuring) |
 | `references/problem-solving-and-structuring-part-5.md` | cross-industry-pattern-recognition.md, universal-business-analysis.md (from problem-solving-and-structuring) |
 | `references/problem-solving-and-structuring-part-6.md` | strategy-operating-system.md, decision-making-under-uncertainty.md (from problem-solving-and-structuring) |
-| `references/problem-solving-and-structuring-part-7.md` | insight-to-action-translation.md (from problem-solving-and-structuring) |
+| `references/problem-solving-and-structuring-part-7.md` | insight-to-action-translation.md, consulting-operating-model.md (from problem-solving-and-structuring) |
 | `references/quantitative-analysis-part-1.md` | tools-and-analysis.md, quantitative-toolkit.md (from quantitative-analysis) |
 | `references/quantitative-analysis-part-2.md` | quantitative-analysis.md, qualitative-analysis.md (from quantitative-analysis) |
 | `references/quantitative-analysis-part-3.md` | stats-and-capital-budgeting-primer.md, guesstimation.md (from quantitative-analysis) |

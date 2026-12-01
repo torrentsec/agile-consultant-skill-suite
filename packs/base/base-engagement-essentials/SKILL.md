@@ -39,6 +39,7 @@ This pack bundles 3 skills as playbooks.
 | `references/scope-creep-advanced-governance.md` | scope-creep-advanced-governance.md (from proposals-and-commercials) |
 | `references/engagement-management.md` | engagement-management.md (from proposals-and-commercials) |
 | `references/value-creation-measurement.md` | value-creation-measurement.md (from proposals-and-commercials) |
+| `references/agile-transformation-proposals.md` | agile-transformation-proposals.md (from proposals-and-commercials) |
 | `references/template.md` | template.md (from steering-report-writer) |
 
 ## Layers

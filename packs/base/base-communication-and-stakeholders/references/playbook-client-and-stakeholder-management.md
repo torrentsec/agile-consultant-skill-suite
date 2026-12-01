@@ -33,6 +33,8 @@ For interviews and primary research, use `references/client-and-stakeholder-mana
 - Write stakeholder assessments as if the stakeholder might read them. Assess positions and interests, not personalities.
 - Keep sensitive personal information about named individuals out of shared documents.
 
+For agile or product transformations, also use `references/client-and-stakeholder-management-part-6.md` (section "Source file: agile-transformation-stakeholders.md").
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -49,3 +51,4 @@ Open a file only when the task needs it.
 | Managing up, EM relationship, feedback, promotion conversations, unavailable/chaotic managers | `references/client-and-stakeholder-management-part-4.md` (section "Source file: managing-up.md") |
 | Change management, ADKAR, Kotter, resistance | `references/client-and-stakeholder-management-part-5.md` (section "Source file: change-management.md") |
 | COM-B diagnostic, EAST intervention design, habit loop, implementation intentions, behavioral metrics | `references/client-and-stakeholder-management-part-5.md` (section "Source file: behavioral-change-design.md") |
+| Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors) | `references/client-and-stakeholder-management-part-6.md` (section "Source file: agile-transformation-stakeholders.md") |

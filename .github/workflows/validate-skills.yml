@@ -2,16 +2,18 @@ name: Validate skills and packs
 
 on:
   push:
-    branches: [main]
+    branches: [main, layered-packs]
     paths:
       - 'skills/**'
       - 'packs/**'
       - 'scripts/**'
+      - 'docs/provenance.md'
   pull_request:
     paths:
       - 'skills/**'
       - 'packs/**'
       - 'scripts/**'
+      - 'docs/provenance.md'
 
 jobs:
   validate:
@@ -23,6 +25,8 @@ jobs:
           python-version: '3.12'
       - name: Validate skills against Agent Skills spec and Copilot limits
         run: python3 scripts/validate_skills.py skills
+      - name: Check every original file still exists
+        run: python3 scripts/check_provenance.py
       - name: Check packs are generated from the current skills and cover all of them
         run: python3 scripts/build_packs.py --check
       - name: Validate packs against Copilot limits

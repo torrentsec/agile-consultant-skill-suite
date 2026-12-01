@@ -19,7 +19,7 @@ First run **knowledge-base-first** (in the **base-engagement-essentials** pack) 
 
 1. **Write the outcomes** as "By the end, participants will have…" (max 3). Every agenda block must serve one.
 2. **Design the arc**: open (context, why now) → diverge (generate, explore) → converge (prioritise, decide) → close (commitments, next steps).
-3. **Choose methods** from `references/workshop-designer-part-1.md` (section "Source file: methods.md"), matched to group size and purpose. Vary energy: no more than 45 minutes of the same format; schedule high-energy methods after lunch.
+3. **Choose methods** from `references/workshop-designer-references.md` (section "Source file: methods.md"), matched to group size and purpose. Vary energy: no more than 45 minutes of the same format; schedule high-energy methods after lunch.
 4. **Build the agenda table**:
 
    | Time | Block | Purpose | Method & instructions | Output | Who leads | Materials |
@@ -44,6 +44,6 @@ Open a file only when the task needs it.
 
 | When | Read |
 |---|---|
-| Facilitation method library by purpose, group size and time | `references/workshop-designer-part-1.md` (section "Source file: methods.md") |
-| Workshop facilitation, design, group dynamics | `references/workshop-designer-part-1.md` (section "Source file: workshop-facilitation.md") |
-| Crisis decision-making facilitation, 7-phase arc, situation room under time pressure | `references/workshop-designer-part-2.md` (section "Source file: situation-room-facilitation.md") |
+| Facilitation method library by purpose, group size and time | `references/workshop-designer-references.md` (section "Source file: methods.md") |
+| Workshop facilitation, design, group dynamics | `references/workshop-designer-references.md` (section "Source file: workshop-facilitation.md") |
+| Crisis decision-making facilitation, 7-phase arc, situation room under time pressure | `references/workshop-designer-references.md` (section "Source file: situation-room-facilitation.md") |
