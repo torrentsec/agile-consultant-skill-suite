@@ -1,4 +1,4 @@
-# Agile Consultant Skill Suite
+# Consulting Skills for Copilot
 
 **Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 27 skills, bundled into 14 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 

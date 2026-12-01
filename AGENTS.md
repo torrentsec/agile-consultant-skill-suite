@@ -1,4 +1,4 @@
-# Agile Consultant Skill Suite
+# Consulting Skills for Copilot
 
 This repository is a set of Agent Skills for consultants: agile transformation, management consulting and core consulting tasks.
 

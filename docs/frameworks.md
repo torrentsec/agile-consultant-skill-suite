@@ -566,4 +566,4 @@ The frameworks are scaffolding — they help you build the structure. But the cl
 
 ---
 
-*This reference is part of the [Agile Consultant Skill Suite](../README.md). Install the skills for the full reference library.*
+*This reference is part of the [Consulting Skills for Copilot](../README.md). Install the skills for the full reference library.*

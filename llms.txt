@@ -1,17 +1,17 @@
-# Agile Consultant Skill Suite
+# Consulting Skills for Copilot
 
 > Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude, packaged in layers (base, specialty, industry, geography) to fit an 8-skill agent. 27 skills: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, executive communication, stakeholders, workshops, proposals, steering reports) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep) and UK geography context. Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
 
 ## Core
 
-- [README](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/README.md): Overview, skills list, quick start
-- [Install guide](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/install.md): Microsoft Copilot, GitHub Copilot and Claude, including zip layouts
-- [Layered packs](https://github.com/torrentsec/agile-consultant-skill-suite/tree/main/packs): Base, specialty, industry and geography packs generated from the skills
-- [Building an agent](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/copilot/agents/README.md): How to choose packs
-- [Skills](https://github.com/torrentsec/agile-consultant-skill-suite/tree/main/skills): All skills by collection
+- [README](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/README.md): Overview, skills list, quick start
+- [Install guide](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/install.md): Microsoft Copilot, GitHub Copilot and Claude, including zip layouts
+- [Layered packs](https://github.com/torrentsec/consulting-skills-for-copilot/tree/main/packs): Base, specialty, industry and geography packs generated from the skills
+- [Building an agent](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/copilot/agents/README.md): How to choose packs
+- [Skills](https://github.com/torrentsec/consulting-skills-for-copilot/tree/main/skills): All skills by collection
 
 ## Optional
 
-- [Evals](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/evals.md): Routing and behaviour checks
-- [Frameworks](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/docs/frameworks.md): Consulting frameworks quick reference
-- [CONTRIBUTING](https://github.com/torrentsec/agile-consultant-skill-suite/blob/main/CONTRIBUTING.md): Rules every skill must meet
+- [Evals](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/evals.md): Routing and behaviour checks
+- [Frameworks](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/frameworks.md): Consulting frameworks quick reference
+- [CONTRIBUTING](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/CONTRIBUTING.md): Rules every skill must meet
