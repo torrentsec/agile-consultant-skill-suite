@@ -1,9 +1,11 @@
-# Management Consultant Skill
+# Agile Consultant Skill Suite
 
-This repository is an MBB-level (McKinsey / Bain / BCG) management-consulting skill: structured problem solving (MECE issue trees, hypothesis-driven analysis), strategy frameworks, market sizing / guesstimation, case-interview structures, industry reference libraries, and executive-grade deliverable templates.
+This repository is a set of Agent Skills for consultants: agile transformation, management consulting and core consulting tasks.
 
-**To use it:** load the full skill definition at [`skill/SKILL.md`](skill/SKILL.md). It routes to a deep reference library under `skill/references/` and worked examples under `skill/case-studies/` — open those files on demand as the skill instructs.
+- Skills live in `skills/<collection>/<skill-name>/SKILL.md`. Each `SKILL.md` has a `description` saying when to use it; load the skill whose description matches the task, then open its `references/` files only when a step needs them.
+- Start with `skills/core/knowledge-base-first/` whenever the user's own firm material may exist.
+- Label example figures `[ILLUSTRATIVE]`, mark unverified facts `[TO VERIFY]`, and never invent sources.
 
-The content is model-agnostic: it works in any capable LLM. Agents that read `AGENTS.md` (Codex, Cursor, Windsurf, Amp, and others) will pick this up automatically.
-
-@skill/SKILL.md
+When editing this repository:
+- Follow `CONTRIBUTING.md`; every skill must pass `python3 scripts/validate_skills.py`.
+- Keep `NOTICE` intact.

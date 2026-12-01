@@ -1,59 +1,56 @@
-# Contributing to claude-skill-management-consultant-B1
+# Contributing
 
-Thanks for wanting to contribute. This is a living knowledge base — the more industries, case types, and methods it covers, the more useful it becomes for everyone.
+Thanks for helping. This repo is a suite of [Agent Skills](https://agentskills.io) for consultants, built to load in Microsoft Copilot first and to work in GitHub Copilot and Claude too. Contributions that keep it accurate, current and easy to route are the most valuable.
 
----
+## What you can contribute
 
-## What You Can Contribute
+- **Improvements to an existing skill**: clearer instructions, better examples, a sharper `description` so it triggers when it should
+- **New reference files** for an existing skill (an industry primer, a method, a template)
+- **Benchmark refreshes**: newer data, with the source and date
+- **New skills**, where a task isn't covered and doesn't fit an existing skill
+- **Bug fixes**: factual errors, broken links, validator failures
 
-- **New industry reference files** — any industry not yet covered (see gaps below)
-- **New case studies** — worked examples across different case types
-- **Framework updates** — corrections, newer benchmarks, emerging methods
-- **Benchmark refreshes** — update existing files with 2025–26 data
-- **Bug fixes** — factual errors in any existing file
+## Repo layout
 
----
+```
+skills/<collection>/<skill-name>/
+├── SKILL.md          # frontmatter (name, description) + instructions
+└── references/       # optional; one level only
+    └── <file>.md
+```
 
-## Confirmed Gaps (Start Here)
+Collections: `core` (any consultant), `agile`, `consulting`. Each collection holds at most 20 skills.
 
-These are missing and high priority. Pick one and open a PR:
+## Rules every skill must meet
 
-| Area | File to create | Notes |
-|------|---------------|-------|
-| Education & EdTech | `skill/references/education-edtech.md` | K-12, higher ed, LMS platforms, ed-tech unit economics, government funding models |
-| Agriculture & Food Systems | `skill/references/agriculture-food.md` | Agri input markets, food processing, cold chain, commodity dynamics, ESG in food |
-| Aerospace & Defense | `skill/references/aerospace-defense.md` | MRO, OEM, government contracting, ITAR, defense budgeting cycles |
-| Cybersecurity | `skill/references/cybersecurity.md` | Zero trust, SOC operations, incident response consulting, MSSP economics |
-| Semiconductor & Hardware | `skill/references/semiconductor-hardware.md` | CHIPS Act, fab economics, fabless vs IDM, geopolitical supply chain |
-| Wealth Management | `skill/references/wealth-management.md` | Family office, RIA economics, fee compression, alternatives allocation |
-| Consulting Tools (2026) | `skill/references/consulting-tools-2026.md` | AlphaSense, Tegus, McKinsey Lilli, BCG Gamma, AI in the engagement stack |
-| PE/LBO Case Study | `CASE-STUDIES.md` addition | Full LBO case with value creation levers, entry/exit multiples, recommendation |
-| Startup / Venture Case Study | `CASE-STUDIES.md` addition | Series B growth strategy or burn rate / runway case |
+These are the strictest common limits across Microsoft Copilot, GitHub Copilot and Claude. `python3 scripts/validate_skills.py` checks them, and CI runs it on every pull request.
 
----
+- Frontmatter has exactly `name` and `description`.
+- `name`: 1–64 lowercase letters, digits and single hyphens; same as the folder name; unique in the repo.
+- `description`: up to 1,024 characters (aim for under 500). Say what the skill does, **when to use it** in the words people actually say, and when **not** to use it, naming the skill to use instead.
+- `SKILL.md` body under 20,000 characters and 500 lines. Put long material in `references/`.
+- Companion files sit directly in one subfolder (`references/`, `assets/` or `scripts/`); no deeper nesting.
+- At most 20 companion files, 5 MB per file, 10 MB per skill.
+- Markdown only for content (`.md`; `.txt`, `.csv`, `.json` and `.py` are allowed but not used yet). No PDFs, Office files or images inside skills; put demo material in `examples/`.
+- Lowercase file names with hyphens; UTF-8; LF line endings.
+- Mention each reference file in `SKILL.md` at the step where it's needed, as `` `references/<file>.md` ``. To point to a file in another skill, name the skill instead of using a path.
 
-## Benchmark Updates Needed in Existing Files
+## Writing good skills
 
-If you have domain expertise, these files need 2025–26 data refreshes:
+- Keep each skill to one job. Several focused skills route better than one big one.
+- Put always-true behaviour (tone, guardrails) in the agent instructions (`copilot/instructions-template.md`), not in skills.
+- Start the workflow with **knowledge-base-first** where the user's firm is likely to have its own material.
+- Show the output you expect: a table layout, an example, a template.
+- Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
+- Be honest about provenance: never tell the agent to hide where material came from.
+- If you add a skill, add a routing prompt for it to `docs/evals.md` and check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe).
 
-| File | What needs updating |
-|------|-------------------|
-| `skill/references/financial-services.md` | NIM ranges, ROE benchmarks, Basel IV implementation, fintech multiples |
-| `skill/references/genai-enterprise-strategy.md` | ROI benchmarks (MGI 2025 data), EU AI Act compliance, agentic AI patterns |
-| `skill/references/esg-sustainability.md` | EU CSRD (live 2024), SEC climate disclosure rules, CBAM 2026 |
-| `skill/references/pe-context.md` | Entry multiples reset (8–10x vs 2021's 12–14x), current deal structures |
-| `skill/references/corporate-restructuring-financial-distress.md` | Post-rate-cycle distress patterns, 2024–25 restructuring wave data |
+## Reference file structure (industry and topic primers)
 
----
-
-## Reference File Structure
-
-All `skill/references/` files follow this structure. **Match it exactly** so Claude can use the files consistently.
-
-Use [`skill/references/healthcare-life-sciences.md`](skill/references/healthcare-life-sciences.md) as the quality benchmark — that's the standard to aim for.
+Use `skills/consulting/industry-intelligence/references/healthcare-life-sciences.md` as the quality benchmark.
 
 ```markdown
-# [Industry/Topic Name]: MBB Consulting Reference
+# [Industry/Topic Name]: Consulting Reference
 
 > One-line description of what this file covers and who it's for.
 
@@ -111,23 +108,6 @@ common hypotheses, traps to avoid]
 data interpretation errors, client communication landmines]
 ```
 
-**Length target:** 8,000–20,000 words. Depth over breadth — one well-sourced metric beats five vague ones.
-
----
-
-## How to Submit
-
-1. **Fork** the repo
-2. **Create your file** following the structure above
-3. **Submit a Pull Request** with title format: `Add: [industry/topic name] reference file`
-4. **In the PR description**, include:
-   - What you added or changed
-   - Your background in this area (optional but helps with review)
-   - Any sources or basis for benchmarks used
-   - If updating an existing file, what specifically changed and why
-
----
-
 ## Quality Bar
 
 Before submitting, check your file against these:
@@ -147,12 +127,20 @@ Before submitting, check your file against these:
 - Files under 3,000 words (too shallow to be useful)
 - Content that duplicates an existing reference file without clear differentiation
 
----
+## What we won't accept
 
-## Questions?
+- Files that are just framework lists without benchmarks or engagement context
+- Copied or closely paraphrased content from published firm materials or paid sources
+- Confidential client information of any kind
+- Content that duplicates an existing file without clear differentiation
+- Instructions that tell the agent to hide sources or present others' work as its own
 
-Open an issue and tag it `question`. We'll respond within a few days.
+## How to submit
 
----
+1. Fork the repo and create a branch.
+2. Make your change and run `python3 scripts/validate_skills.py`.
+3. Open a pull request saying what changed, why, and the sources for any facts or benchmarks.
 
-*Built for free. Meant to stay free.*
+## Credit
+
+This project builds on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. Keep the `NOTICE` file intact in all copies.
