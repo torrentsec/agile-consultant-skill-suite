@@ -2,6 +2,8 @@
 
 > **The most comprehensive open-source consulting intelligence layer for any LLM.** A structured, hypothesis-driven consulting knowledge base that works with Claude, Codex, Gemini, GitHub Copilot, Cursor, Ollama, and any other AI assistant. Built for MBA students, case interview candidates, business professionals, and anyone who needs to think at McKinsey / Bain / BCG level.
 
+> **Fork note — Agile Transformation Skill Suite for Microsoft Copilot.** This fork adds 14 Copilot-ready agile consulting skills in [`skills/`](skills/) that plug into your own firm's knowledge base. See **[AGILE-SKILLS.md](AGILE-SKILLS.md)**. Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry; the original skill is unchanged.
+
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Works with any LLM](https://img.shields.io/badge/Works%20with-Any%20LLM-blueviolet)](#install)
 [![Claude · Codex · Gemini · Copilot · Ollama](https://img.shields.io/badge/Claude%20%C2%B7%20Codex%20%C2%B7%20Gemini%20%C2%B7%20Copilot%20%C2%B7%20Ollama-supported-brightgreen)](#install)
