@@ -39,4 +39,4 @@ Use **packs** for layered agents and anywhere the 8-skill limit applies. Use the
 
 1. Write or extend the skill in `skills/` (for example a new folder `skills/geo/<skill-name>/`).
 2. Add a pack for it in [`packs/packs.json`](../../packs/packs.json).
-3. Run `python3 scripts/build_packs.py`, then `python3 scripts/validate_skills.py packs`, and commit the result.
+3. Open a pull request to `main`. Once it's merged, GitHub rebuilds the packs on the `layered-packs` branch automatically; there's nothing to run.

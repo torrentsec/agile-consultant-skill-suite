@@ -30,7 +30,7 @@ That's 6 skills per agent, within Agent Builder's limit of 8. Example: an agile 
 
 ## Packs and skills: one source of truth
 
-The individual skills in `skills/` are the source. The packs in `packs/` are **generated** from them by `scripts/build_packs.py`, so the two never drift apart. CI fails if a pack is out of date, or if any skill or reference file on main is missing from every pack. Edit skills, not packs.
+The individual skills in `skills/` are the source. The packs in `packs/` are **generated** from them automatically on GitHub whenever the skills change, so the two never drift apart. CI fails if a pack is out of date, or if any skill or reference file on main is missing from every pack. Edit skills, not packs.
 
 Use packs for layered agents and wherever the 8-skill limit applies. Use individual skills for finer control in Copilot Studio, GitHub Copilot or Claude. Don't install a pack and its own skills in the same agent.
 
@@ -83,12 +83,16 @@ Use packs for layered agents and wherever the 8-skill limit applies. Use individ
 |---|---|---|
 | [`uk-consulting-context`](skills/geo/uk-consulting-context/SKILL.md) | UK regulation and law, public-sector procurement and business cases, UK conventions | 3 |
 
-## Make it yours
+## Make it yours (no code to run)
 
-1. **Fork** this repo; use a private fork for anything confidential.
-2. Fill in [`skills/core/knowledge-base-first/references/firm-profile.md`](skills/core/knowledge-base-first/references/firm-profile.md): your firm's name, where knowledge lives, your names for methods, confidentiality rules and house style.
-3. Optionally replace default templates and rubrics in any skill's `references/` with your own.
-4. Run `python3 scripts/build_packs.py` to regenerate the packs with your changes, then `python3 scripts/validate_skills.py packs`.
+Everything here is plain Markdown. You never need to run a script, install anything or use a terminal, so it works on locked-down corporate laptops.
+
+1. **Download** the repo (green **Code** button → **Download ZIP**), or fork it if you use GitHub. Use a private copy for anything confidential.
+2. Open `firm-profile.md` in any text editor and fill it in: your firm's name, where knowledge lives, your names for methods, confidentiality rules and house style. If you upload packs, it's in `packs/base/base-engagement-essentials/references/`; if you upload individual skills, it's in `skills/core/knowledge-base-first/references/`. Edit the copy you'll upload.
+3. Optionally replace default templates and rubrics in any `references/` folder with your own Markdown files.
+4. Zip and upload (see [docs/install.md](docs/install.md)).
+
+The `scripts/` folder is for the repository's own maintenance. GitHub runs those checks, and rebuilds the packs whenever the skills change, automatically. You don't need them.
 
 ## Repo layout
 
@@ -110,7 +114,7 @@ copilot/
 └── agents/                    how to build a layered agent, with examples
 docs/              install guide, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
-scripts/           validate_skills.py, build_packs.py
+scripts/           maintenance checks that GitHub runs automatically (not needed to use the skills)
 ```
 
 ## Branches

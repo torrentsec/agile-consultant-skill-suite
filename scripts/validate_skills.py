@@ -12,11 +12,11 @@ The rules are the strictest common denominator of the platforms' published limit
   - companion files at most one folder below the skill (skill/<folder>/<file>), which keeps
     every skill within Agent Builder's maximum directory depth of 3
   - <= 20 companion files, <= 5 MB per file, <= 10 MB per skill (Cowork)
-  - companion files are .md, .txt, .csv, .json or .py only (all on Microsoft's allow-list
-    and readable everywhere)
+  - companion files are .md, .txt, .csv or .json only: no scripts or executable code,
+    because corporate environments block them and the skills must work without running anything
   - file names: lowercase letters, digits, hyphens, underscores, dots; no spaces
   - text files are UTF-8 with LF line endings
-  - every `references/`, `assets/` or `scripts/` path mentioned in a skill's .md files exists
+  - every `references/` or `assets/` path mentioned in a skill's .md files exists
   - <= 20 skills per collection, so a collection fits one Cowork plugin package
 
 Usage: python3 scripts/validate_skills.py [skills_dir]     Exit code 1 on any error.
@@ -27,7 +27,7 @@ import sys
 
 MAX_FILES, MAX_FILE_BYTES, MAX_SKILL_BYTES = 20, 5 * 1024 * 1024, 10 * 1024 * 1024
 MAX_BODY_CHARS, MAX_BODY_LINES, MAX_PER_COLLECTION = 20_000, 500, 20
-ALLOWED_EXT = {".md", ".txt", ".csv", ".json", ".py"}
+ALLOWED_EXT = {".md", ".txt", ".csv", ".json"}  # no scripts: skills must work without running code
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FILE_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 
@@ -97,7 +97,7 @@ def check_skill(skill, errors, warnings):
         if b"\r\n" in raw:
             errors.append(f"{tag}: {rel} has Windows (CRLF) line endings; use LF")
         if p.suffix == ".md":
-            for ref in set(re.findall(r"`((?:references|assets|scripts)/[^`\s]+)`", p.read_text(encoding="utf-8"))):
+            for ref in set(re.findall(r"`((?:references|assets)/[^`\s]+)`", p.read_text(encoding="utf-8"))):
                 if not (skill / ref).is_file():
                     errors.append(f"{tag}: {rel} points to missing file {ref}")
     return name

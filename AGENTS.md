@@ -7,6 +7,6 @@ This repository is a set of Agent Skills for consultants: agile transformation, 
 - Label example figures `[ILLUSTRATIVE]`, mark unverified facts `[TO VERIFY]`, and never invent sources.
 
 When editing this repository:
-- Follow `CONTRIBUTING.md`; every skill must pass `python3 scripts/validate_skills.py`.
+- Follow `CONTRIBUTING.md`. Skills must pass the checks in `scripts/validate_skills.py`, which GitHub runs on every pull request.
 - Keep `NOTICE` intact.
-- `packs/` is generated from `skills/` by `python3 scripts/build_packs.py` (definitions in `packs/packs.json`). Edit skills, then rebuild; never edit packs by hand.
+- `packs/` is generated from `skills/` automatically by a GitHub Action (definitions in `packs/packs.json`). Edit skills on `main`; never edit packs by hand.
