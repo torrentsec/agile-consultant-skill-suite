@@ -35,6 +35,8 @@ First run **knowledge-base-first** to pull your firm's own methods, templates an
 - Numbers specific and sourced?
 - Ends with a clear ask or next step?
 
+For a compact version of this method, including the article format, see `references/pyramid-writing-quick-guide.md`.
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -53,3 +55,4 @@ Open a file only when the task needs it.
 | Micro-skills that build executive presence daily | `references/micro-skills-executive-presence.md` |
 | Holding position under C-suite pressure, recovery protocols, reading the room, challenge response | `references/executive-presence-senior-room.md` |
 | Data visualization, chart selection, McKinsey standards | `references/data-visualization.md` |
+| Compact pyramid-principle guide with rendering formats (including articles), action-title rules and an editing checklist | `references/pyramid-writing-quick-guide.md` |
