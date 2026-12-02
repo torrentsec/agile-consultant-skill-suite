@@ -21,7 +21,12 @@ if len(rows) != EXPECTED_ROWS:
 dupes = sorted({o for o in originals if originals.count(o) > 1})
 if dupes:
     errors.append("duplicate original files in the map: " + ", ".join(dupes))
-missing = [p for _, p in rows if not (ROOT / p).exists()]
+def present(path):
+    # Entries ending in "/" are folders; every other entry must be a regular file.
+    return (ROOT / path).is_dir() if path.endswith("/") else (ROOT / path).is_file()
+
+
+missing = [p for _, p in rows if not present(p)]
 if missing:
     errors.append("files from the provenance map are missing:\n  " + "\n  ".join(missing))
 if errors:
