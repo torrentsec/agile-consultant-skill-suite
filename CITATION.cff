@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below, and cite the original project it builds on."
-title: "Agile Consultant Skill Suite"
+title: "Consulting Skills for Copilot"
 type: software
 authors:
   - name: "torrentsec"
-repository-code: "https://github.com/torrentsec/agile-consultant-skill-suite"
+repository-code: "https://github.com/torrentsec/consulting-skills-for-copilot"
 license: Apache-2.0
 keywords:
   - management-consulting

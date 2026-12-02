@@ -1,4 +1,4 @@
-# Agile Consultant Skill Suite
+# Consulting Skills for Copilot
 
 This repository is a set of Agent Skills for consultants: agile transformation, management consulting and core consulting tasks.
 
@@ -7,5 +7,5 @@ This repository is a set of Agent Skills for consultants: agile transformation, 
 - Label example figures `[ILLUSTRATIVE]`, mark unverified facts `[TO VERIFY]`, and never invent sources.
 
 When editing this repository:
-- Follow `CONTRIBUTING.md`; every skill must pass `python3 scripts/validate_skills.py`.
+- Follow `CONTRIBUTING.md`. Skills must pass the checks in `scripts/validate_skills.py`, which GitHub runs on every pull request.
 - Keep `NOTICE` intact.

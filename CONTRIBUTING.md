@@ -23,15 +23,15 @@ Collections: `core` (any consultant), `agile`, `consulting`. Each collection hol
 
 ## Rules every skill must meet
 
-These are the strictest common limits across Microsoft Copilot, GitHub Copilot and Claude. `python3 scripts/validate_skills.py` checks them, and CI runs it on every pull request.
+These are the strictest common limits across Microsoft Copilot, GitHub Copilot and Claude. GitHub checks them automatically on every pull request and shows any problem on the pull request page.
 
 - Frontmatter has exactly `name` and `description`.
 - `name`: 1–64 lowercase letters, digits and single hyphens; same as the folder name; unique in the repo.
 - `description`: up to 1,024 characters (aim for under 500). Say what the skill does, **when to use it** in the words people actually say, and when **not** to use it, naming the skill to use instead.
 - `SKILL.md` body under 20,000 characters and 500 lines. Put long material in `references/`.
-- Companion files sit directly in one subfolder (`references/`, `assets/` or `scripts/`); no deeper nesting.
+- Companion files sit directly in one subfolder (`references/` or `assets/`); no deeper nesting.
 - At most 20 companion files, 5 MB per file, 10 MB per skill.
-- Markdown only for content (`.md`; `.txt`, `.csv`, `.json` and `.py` are allowed but not used yet). No PDFs, Office files or images inside skills; put demo material in `examples/`.
+- **No scripts or executable code in skills.** Corporate environments block them, and the skills must work without running anything. Content is Markdown (`.md`); plain `.txt`, `.csv` and `.json` data files are allowed. No PDFs, Office files or images inside skills; put demo material in `examples/`.
 - Lowercase file names with hyphens; UTF-8; LF line endings.
 - Mention each reference file in `SKILL.md` at the step where it's needed, as `` `references/<file>.md` ``. To point to a file in another skill, name the skill instead of using a path.
 
@@ -137,9 +137,14 @@ Before submitting, check your file against these:
 
 ## How to submit
 
-1. Fork the repo and create a branch.
-2. Make your change and run `python3 scripts/validate_skills.py`.
+You can do all of this in the browser; no software or scripts needed.
+
+1. Fork the repo, or edit a file directly on GitHub (pencil icon), which offers to create a branch for you.
+2. Make your change.
 3. Open a pull request saying what changed, why, and the sources for any facts or benchmarks.
+4. GitHub runs the checks automatically. If one fails, the pull request page says which file and why.
+
+Maintainers can run the same checks locally with Python (`scripts/`), but nobody has to.
 
 ## Credit
 

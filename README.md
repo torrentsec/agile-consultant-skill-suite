@@ -1,4 +1,4 @@
-# Agile Consultant Skill Suite
+# Consulting Skills for Copilot
 
 **26 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
@@ -60,12 +60,16 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 | [`strategy-and-corporate-agenda`](skills/consulting/strategy-and-corporate-agenda/SKILL.md) | Corporate strategy, competitors, scenarios, boards, ESG | 12 |
 | [`transformation-delivery`](skills/consulting/transformation-delivery/SKILL.md) | Programme architecture, PMO, benefits tracking | 4 |
 
-## Make it yours
+## Make it yours (no code to run)
 
-1. **Fork** this repo; use a private fork for anything confidential.
-2. Fill in [`skills/core/knowledge-base-first/references/firm-profile.md`](skills/core/knowledge-base-first/references/firm-profile.md): your firm's name, where knowledge lives, your names for methods, confidentiality rules and house style.
-3. Optionally replace default templates and rubrics in any skill's `references/` with your own.
-4. Run `python3 scripts/validate_skills.py` before uploading.
+Everything here is plain Markdown. You never need to run a script, install anything or use a terminal, so it works on locked-down corporate laptops.
+
+1. **Download** the repo (green **Code** button → **Download ZIP**), or fork it if you use GitHub. Use a private copy for anything confidential.
+2. Open `firm-profile.md` in any text editor and fill it in: your firm's name, where knowledge lives, your names for methods, confidentiality rules and house style. It's in `skills/core/knowledge-base-first/references/`, or in the `base-engagement-essentials` pack on the `layered-packs` branch.
+3. Optionally replace default templates and rubrics in any `references/` folder with your own Markdown files.
+4. Zip and upload (see [docs/install.md](docs/install.md)).
+
+The `scripts/` folder is for the repository's own maintenance. GitHub runs those checks automatically on every change; you don't need them.
 
 ## Repo layout
 
@@ -79,7 +83,7 @@ copilot/
 └── agents/                    5 recipes of up to 8 skills each
 docs/              install guide, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
-scripts/           validate_skills.py
+scripts/           maintenance checks that GitHub runs automatically (not needed to use the skills)
 ```
 
 ## Branches

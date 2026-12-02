@@ -528,4 +528,4 @@ still hit a 25% IRR hurdle."
 
 ---
 
-*These cases are part of the [Agile Consultant Skill Suite](../README.md). Install the skills for interactive case coaching, industry primers and the full reference library.*
+*These cases are part of the [Consulting Skills for Copilot](../README.md). Install the skills for interactive case coaching, industry primers and the full reference library.*

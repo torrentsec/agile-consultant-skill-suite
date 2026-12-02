@@ -80,4 +80,4 @@ Copy skill folders (without the collection level) into `.github/skills/` in a re
 | `description` | Up to 1,024 characters | All |
 | File types | `.md` only in this repo (on every platform's allow-list) | All |
 
-`scripts/validate_skills.py` checks all of these.
+GitHub checks every skill against these limits automatically whenever the repository changes, so you don't need to run anything before uploading.
