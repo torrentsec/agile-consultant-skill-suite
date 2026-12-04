@@ -1,5 +1,7 @@
 # Mental Models: The Shortcuts Smart Consultants Use
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Experience builds intuition — which is really just pattern recognition compressed into a fast-acting library. A 10-year consultant walks into a business and within 30 minutes has a strong hypothesis about what's wrong and why. They're not psychic. They've seen the same pattern in six other industries, and their brain has learned to recognize it faster than conscious thought.
 
 This file makes implicit pattern recognition explicit. You develop this instinct through 500 client meetings or you can accelerate the process by knowing what to look for.

@@ -1,5 +1,7 @@
 # Workshop Facilitation Reference
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 *For the working session leader. Not theory—just what works.*
 
 ---

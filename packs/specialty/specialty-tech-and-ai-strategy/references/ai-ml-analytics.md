@@ -1,5 +1,7 @@
 # AI/ML & Advanced Analytics for Consulting
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This reference covers how to bring AI, ML, and advanced analytics into consulting engagements — from diagnosing where AI creates value, to designing AI strategies, to understanding the technical foundations well enough to advise senior clients credibly.
 
 ## Table of Contents

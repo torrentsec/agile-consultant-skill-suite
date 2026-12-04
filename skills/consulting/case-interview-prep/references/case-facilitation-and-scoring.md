@@ -1,5 +1,7 @@
 # Case Facilitation & Scoring — Run a Case, Grade It, Coach It
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 How to **run** a case as the interviewer, **score** it on a consistent rubric, and **coach** the gap — plus a deliberate-practice loop and case-log template for getting better over repetitions. This is the operational layer that turns the case banks (`case-bank-interview-classics.md`, `case-bank-worked.md`, `practice-cases-quantified.md`) into live, gradeable practice. Pair it with `case-practice-index.md` to choose what to run next (every case and drill by sector, type and difficulty) and with `case-type-cheat-sheets.md` for the card the candidate should have been holding.
 
 Use it when: acting as an interviewer/coach, scoring a candidate (or yourself), running a mock, or building a structured practice plan. When the user asks the agent to "run me through a case" or "score my structure," this is the operating manual.

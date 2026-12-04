@@ -1,5 +1,7 @@
 # Scope Creep Advanced Governance
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the mid-engagement discipline of managing scope expansion, protecting economics, and resetting client expectations when a project has already begun. It is distinct from `references/engagement-management.md` (which covers upfront scoping, staffing, and work planning before the engagement starts) and `client-management.md` (from the client-and-stakeholder-management skill; in the **base-communication-and-stakeholders** pack) (which covers the relationship dimension of client interactions). This file covers the specific protocols for identifying scope creep early, triggering a change order conversation, structuring the fee conversation, and managing the client relationship through a scope reset — the operational challenge that most junior and mid-level consultants are least prepared for.
 
 The operational reality: scope creep is the primary economics killer on consulting engagements. A project scoped at 8 weeks frequently runs to 12. A scope defined for three workstreams absorbs the work of five. In the absence of deliberate governance, the team delivers more and charges for less — the firm absorbs the cost, the client never feels the pain, and no one has the conversation that would prevent the same pattern on the next engagement.

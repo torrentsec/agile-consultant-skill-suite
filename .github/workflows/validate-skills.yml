@@ -8,12 +8,16 @@ on:
       - 'packs/**'
       - 'scripts/**'
       - 'docs/provenance.md'
+      - 'docs/evals.json'
+      - 'docs/evals.md'
   pull_request:
     paths:
       - 'skills/**'
       - 'packs/**'
       - 'scripts/**'
       - 'docs/provenance.md'
+      - 'docs/evals.json'
+      - 'docs/evals.md'
 
 jobs:
   validate:

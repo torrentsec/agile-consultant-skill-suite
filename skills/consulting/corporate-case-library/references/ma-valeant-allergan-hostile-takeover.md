@@ -1,5 +1,7 @@
 # M&A Case Study: Valeant's Hostile Takeover Attempt of Allergan
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

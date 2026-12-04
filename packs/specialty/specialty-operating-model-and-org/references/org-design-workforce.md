@@ -1,4 +1,7 @@
 # Organizational Design & Strategic Workforce Planning
+
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Partner-Level Consulting Reference
 
 ### 1. Organizational Design Frameworks

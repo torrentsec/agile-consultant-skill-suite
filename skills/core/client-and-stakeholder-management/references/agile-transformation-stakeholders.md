@@ -1,5 +1,7 @@
 # Stakeholder planning for agile transformations (first agile-suite version)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 > The full text of the `stakeholder-engagement-planner` skill from the first version of this suite, kept word for word (skill names updated) because it was later merged into this skill. Contains stakeholder planning tuned to agile transformations, including common stakeholder patterns: middle managers, Risk and Compliance, Finance, HR and delegating sponsors.
 
 # Stakeholder engagement planner

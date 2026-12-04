@@ -1,4 +1,7 @@
 # Product Thinking and Digital Transformation Delivery
+
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+
 ## A Consulting Director's Guide to Leading Digital Programs
 
 **Version:** 2.0

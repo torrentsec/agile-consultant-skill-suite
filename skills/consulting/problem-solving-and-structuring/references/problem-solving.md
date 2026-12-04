@@ -1,5 +1,7 @@
 # Structured Problem Solving — The Consultant's Engine
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This reference covers the end-to-end problem-solving methodology used at MBB firms. This isn't about frameworks — it's about the thinking process itself.
 
 ## Table of Contents

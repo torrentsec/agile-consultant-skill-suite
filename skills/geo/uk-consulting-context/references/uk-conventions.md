@@ -1,5 +1,7 @@
 # UK conventions for consulting deliverables
 
+> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+
 > Writing, number and calendar conventions for UK clients. Last reviewed December 2026.
 
 ## Language

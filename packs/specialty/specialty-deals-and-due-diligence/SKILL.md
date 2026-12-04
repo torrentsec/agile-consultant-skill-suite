@@ -20,7 +20,7 @@ This pack bundles 2 skills as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| deals-and-due-diligence | M&A and transaction work: private equity context and investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration, and restructuring of distressed companies. Use when the user is working on a deal, a due diligence, a 100-day plan, integration planning, synergy validation, or a turnaround of a distressed business. Not legal, tax or investment advice. | `references/playbook-deals-and-due-diligence.md` |
+| deals-and-due-diligence | M&A and transaction work: PE investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration and distressed restructuring. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation or a distressed turnaround. Not for famous deal precedents (use corporate-case-library). Not legal, tax or investment advice. | `references/playbook-deals-and-due-diligence.md` |
 | corporate-case-library | A library of written-up real-world corporate cases: landmark mergers and acquisitions (including hostile takeovers and blocked deals) and corporate governance failures and frauds, each with lessons for consultants. Use when the user wants a real example or precedent for an M&A, integration, governance or fraud point, or wants to study what went wrong or right in a famous deal. Not for confidential client case studies (use knowledge-base-first). | `references/playbook-corporate-case-library.md` |
 
 ## Reference files

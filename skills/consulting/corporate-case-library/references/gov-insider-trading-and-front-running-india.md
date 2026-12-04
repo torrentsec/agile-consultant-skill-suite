@@ -1,5 +1,7 @@
 # Governance Failure Case Study: Insider Trading and Front-Running Patterns in India
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | Hindustan Lever–Tata Tea (1998) | Axis Mutual Fund (2022) |

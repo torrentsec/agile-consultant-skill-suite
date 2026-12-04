@@ -1,5 +1,7 @@
 # Industry Heuristics & Cross-Sector Knowledge
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A great consultant can walk into any industry and add value within days. This reference provides the mental models, benchmarks, and key value drivers for major sectors. It won't make you an expert — it gives you the scaffolding to ask smart questions and avoid rookie mistakes.
 
 ## Table of Contents

@@ -1,5 +1,7 @@
 # Executive Presence for Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Executive presence is not charisma. It's not being tall or having a deep voice. It's the set of signals — verbal, physical, and behavioral — that cause senior people to treat you as a credible peer rather than a junior resource.
 
 In consulting, presence matters more than in most professions because you're often the youngest person in the room, advising people with decades of experience. The gap between being technically right and being believed is closed by presence.

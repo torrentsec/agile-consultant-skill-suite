@@ -1,4 +1,7 @@
 # Personal Knowledge Management for Consultants
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## The Consultant's Second Brain: From Fragmentation to Digital Vault
 
 ---

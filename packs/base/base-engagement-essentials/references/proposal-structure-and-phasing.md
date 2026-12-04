@@ -1,5 +1,7 @@
 # Proposal structure and phasing patterns
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Standard proposal outline
 1. Executive summary (1 page)
 2. Our understanding of your situation

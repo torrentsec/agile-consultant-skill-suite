@@ -1,5 +1,7 @@
 # Guesstimate Drill Bank — Organised by Method, With the Classic Errors Fixed
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Thirty-five worked guesstimates, grouped by the **sizing method** each one exercises (Parts A–D) or, for physical and geometric prompts, by the formula that constrains them (Part E), not by topic. Every drill shows the tree, the math, a sanity check against an outside anchor, and, where the "obvious" answer goes wrong, an **Error fixed** callout. Those callouts are the point of this file: most candidates lose guesstimates on a logic slip, not on arithmetic.
 
 Companion to `guesstimation.md` (in the **quantitative-analysis** skill) (technique catalogue), `references/guesstimates-and-frameworks-quantified.md` (worked math, method decision box) and `references/india-guesstimates-and-cases.md` (India benchmark numbers). All figures are `[ILLUSTRATIVE]` structuring assumptions unless marked otherwise. Anchors marked *verify* are order-of-magnitude reference points to refresh before quoting.

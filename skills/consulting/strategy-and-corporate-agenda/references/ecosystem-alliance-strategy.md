@@ -1,5 +1,7 @@
 # Ecosystem and Alliance Strategy: Multi-Partner Deal Orchestration in Modern Consulting
 
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+
 **Version:** 2.0
 **Audience:** Senior Consultants, Engagement Managers, BD Leaders
 **Purpose:** Structure, negotiate, and manage ecosystem plays in technology-driven consulting

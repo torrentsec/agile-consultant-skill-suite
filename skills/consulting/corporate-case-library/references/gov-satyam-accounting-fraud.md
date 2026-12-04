@@ -1,5 +1,7 @@
 # Governance Failure Case Study: The Satyam Fraud
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

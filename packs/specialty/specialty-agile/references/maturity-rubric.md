@@ -1,5 +1,7 @@
 # Default maturity rubric (1–5)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Generic scale: 1 Initial · 2 Emerging · 3 Defined · 4 Scaling · 5 Optimising. Replace with your firm's rubric where one exists.
 
 | Dimension | 1 – Initial | 3 – Defined | 5 – Optimising |

@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Consulting Career: Thriving Inside the Firm
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The skills that get you into consulting aren't the same skills that get you promoted. Case performance and analytical rigor earn you the job. Client impact, team leadership, and business development sustain and advance your career.
 
 ---
@@ -129,6 +131,8 @@ The skills transfer differently to each path. The analytical rigor and communica
 # Source file: learning-flywheel.md
 
 # The Learning Flywheel — After-Action Reviews and Pattern Building
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 The best consultants are not smarter than their peers. They are better at learning faster. Every engagement, every case, every failed recommendation is an input to a personal pattern library — if you have a system to capture it.
 

@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Structured Verbal Communication
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## The Core Pattern: Answer First
 
 In every spoken response—whether you're answering a partner's question, a client asking for your view, or a CEO pushing back on your recommendation—lead with the answer. Then structure your reasoning. This is the pyramid principle applied to speech.
@@ -149,6 +151,8 @@ Continuing to explain after the person has what they need. When you've answered 
 # Source file: communication-under-pressure.md
 
 # Communication Under Pressure: MBB Consultant Reference
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## 1. When a Client Challenges Your Analysis
 

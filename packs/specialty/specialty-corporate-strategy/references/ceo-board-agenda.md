@@ -1,5 +1,7 @@
 # CEO Agenda & Board-Level Strategy
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This reference covers the topics that live in the C-suite and boardroom: corporate portfolio strategy, capital allocation, activist investors, ESG, geopolitical risk, governance, and investor relations. These are the conversations that shape the entire enterprise — and where MBB partners spend most of their time.
 
 ## Table of Contents

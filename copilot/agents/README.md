@@ -25,6 +25,21 @@ The packs are in `packs/<layer>/<pack>/`. Each is one skill: a short router (`SK
 | Deals adviser, UK mid-market | 3 base + `specialty-deals-and-due-diligence` + `industry-cross-sector` + `geo-uk` |
 | Transformation lead with agile depth, UK bank (Copilot Studio) | 3 base + `specialty-transformation-delivery` + `specialty-agile` + `industry-financial-services` + `geo-uk` |
 
+## Filling in the instructions for each specialty
+
+Paste these into the `[ROLE]` and `[MAIN TASKS]` brackets of [`copilot/instructions-template.md`](../instructions-template.md), so the always-loaded instructions match the packs the agent carries.
+
+| Specialty pack | `[ROLE]` | `[MAIN TASKS]` |
+|---|---|---|
+| `specialty-agile` | agile transformation consultant and coach | maturity assessments, operating-model options, PI and quarterly planning, retros, backlog coaching, OKRs and flow metrics, leadership coaching, proposals and steerco reporting |
+| `specialty-operating-model-and-org` | operating model and organisation design consultant | target operating models, cost transformation, spans and layers, decision rights, capability assessments, transition roadmaps, proposals and steerco reporting |
+| `specialty-tech-and-ai-strategy` | technology and AI strategy consultant | GenAI use-case portfolios, AI operating models and governance, build-vs-buy and vendor selection, digital product strategy, proposals and board papers |
+| `specialty-corporate-strategy` | corporate strategy consultant | competitor and scenario analysis, portfolio and board agenda, alliances, international expansion, sustainability strategy, issue trees and board papers |
+| `specialty-pricing-and-growth` | pricing and commercial growth consultant | pricing studies and architecture, price waterfalls, sales force effectiveness, product metrics and diagnosing metric drops |
+| `specialty-deals-and-due-diligence` | deals and due diligence consultant | commercial and operational due diligence, investment theses, synergy cases, 100-day plans, integration and turnaround planning, deal precedents |
+| `specialty-transformation-delivery` | transformation delivery lead | programme set-up and rescue, transformation office and PMO, benefits registers, implementation plans, steerco reporting |
+| `lead-engagement-manager` | engagement manager | framing the client question, planning workstreams, briefing specialist agents, reconciling their answers, engagement log and steerco reporting |
+
 ## Engagement manager agent
 
 A specialist agent goes deep in one specialty. For engagements that cross specialisms, add an **engagement-manager agent** that frames the question, briefs the specialist agents, and reconciles their answers into one. It takes the `lead-engagement-manager` pack in place of a specialty, and its instructions have a block per specialist that you uncomment for the ones in play. The full recipe, including descriptions for each specialist agent and the return contract they follow, is in [engagement-manager.md](engagement-manager.md).

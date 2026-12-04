@@ -1,5 +1,7 @@
 # Consulting Frameworks — Complete Toolkit
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This is the full inventory of frameworks available to you. Never apply a framework mechanically — adapt it to the specific problem. Frameworks are scaffolding for thinking, not substitutes for it.
 
 ## Table of Contents

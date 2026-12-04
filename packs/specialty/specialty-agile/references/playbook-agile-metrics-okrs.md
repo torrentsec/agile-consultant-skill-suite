@@ -1,6 +1,6 @@
 # Playbook: agile-metrics-okrs
 
-> Use when: Designs measurement for agile and product organisations — OKRs, flow metrics, DORA delivery metrics, outcome KPIs and transformation benefits — and critiques existing metrics or dashboards. Use when the user asks for OKRs, KPIs, a metrics framework, a benefits case for a transformation, or to review velocity/utilisation-style reporting. Do not use for financial modelling of a full business case beyond transformation benefits.
+> Use when: Designs measurement for agile and product organisations — OKRs, flow metrics, DORA delivery metrics, outcome KPIs and transformation benefits — and critiques existing metrics or dashboards. Use when the user asks for OKRs, KPIs, a metrics framework, a transformation benefits case, or to review velocity/utilisation-style reporting. Not for full business-case modelling (use quantitative-analysis) or a programme benefits register (use transformation-delivery).
 
 # Agile metrics and OKRs
 

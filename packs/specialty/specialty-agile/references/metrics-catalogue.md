@@ -1,5 +1,7 @@
 # Metrics catalogue
 
+> **Last reviewed:** 2026-12, partial (DORA delivery metrics checked). Check other dated figures and rules before quoting them to a client.
+
 ## Flow (team and team-of-teams)
 | Metric | Definition | Watch-out |
 |---|---|---|

@@ -1,5 +1,7 @@
 # Climate Strategy & Net-Zero Implementation: A Principal's Reference
 
+> **Last reviewed:** 2026-12, partial (CSRD and CSDDD scope, CBAM, US clean-energy credits checked). Check other dated figures and rules before quoting them to a client.
+
 ## Contents
 
 This is a long file. Find the section you need here and read only that section.

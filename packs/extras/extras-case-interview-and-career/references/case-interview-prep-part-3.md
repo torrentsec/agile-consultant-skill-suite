@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Case-Type Cheat Sheets — One-Page Cards
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 These cards are for the 90 seconds between hearing a case prompt and drawing a structure. Each card compresses one case type into a fixed pre-flight checklist: the words to capture, the objective question, the clarifiers worth asking, the one-line equation, the buckets, the numbers that usually decide the case, and the shape of the close. Coaches can use the same cards to check a candidate's opening and close against a standard.
 
 A card is a checklist, not a template. Tailor every label to the client's own words ("revenue from bottled-water sales", not "revenue"), and drop any bucket the facts have already ruled out.
@@ -528,6 +530,8 @@ For the full close structure (answer first, 2–3 reasons, risks, next steps) an
 # Source file: practice-cases-quantified.md
 
 # Practice Cases — Quantified & Structured
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 A library of practice cases re-engineered from raw interview dialogue into **structured, quantified drills**. Each case gives the problem statement, the right opening structure (issue tree), the **quantified spine** (math laid out explicitly), the recommendation, and **coaching notes** (what good looks like / red flags).
 

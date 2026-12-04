@@ -1,5 +1,7 @@
 # Scenario Planning & War-Gaming
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## When to Use Scenarios vs. Forecasts
 
 Forecasting asks: what's most likely to happen? Scenario planning asks: what's the range of futures we need to be prepared for? Use scenarios when:

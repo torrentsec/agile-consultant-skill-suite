@@ -12,6 +12,12 @@ description: Case interview and consulting recruitment practice: case types and 
 4. **Score** with the rubric in `references/case-facilitation-and-scoring.md`; give two strengths and the one change that would most improve the next attempt.
 5. **Fit interviews**: build a story bank with STAR or similar structures (`references/behavioral-fit-interview.md`, `references/fit-pei-drill-bank.md`).
 
+## Output
+- **Practice case**: prompt only; then exhibits and data one at a time as the candidate asks; then the model structure and answer after their attempt.
+- **Mock feedback**: dimension | score (1–4) | evidence from the attempt; two strengths; the one change for next time.
+- **Drill set**: numbered questions, then answers with the working in a separate section so the user can self-test.
+- **Fit story bank**: story | question types it answers | situation | task | action | result | lesson.
+
 ## Rules
 - In a mock, don't give away the structure or the answer before the user tries. Release one exhibit or data point at a time, only when asked.
 - After a mock, give the score on each rubric dimension, two strengths, and the one change with the biggest effect on the next attempt.

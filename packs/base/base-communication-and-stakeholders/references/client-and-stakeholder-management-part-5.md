@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Change Management: The Practitioner's Guide
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The consulting recommendation is usually the easy part. Getting an organization to actually change is where most transformations fail. This is the craft.
 
 ---
@@ -145,6 +147,8 @@ Pulse it monthly during the first 12 months. Don't wait for the annual engagemen
 # Source file: behavioral-change-design.md
 
 # Behavioral Change Design: COM-B, EAST, and Nudge Architecture
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 This file covers the behavioral science layer of transformation and change management. It is distinct from the ADKAR and Kotter content in `references/client-and-stakeholder-management-part-5.md` (section "Source file: change-management.md") (which covers the organizational sequence and individual readiness model) and the resistance mapping aspects of `references/client-and-stakeholder-management-part-2.md` (section "Source file: stakeholder-mapping.md"). Where ADKAR tells you what stage a person is stuck at, behavioral science tells you *why* they remain stuck there and *what specific intervention design* will move them.
 

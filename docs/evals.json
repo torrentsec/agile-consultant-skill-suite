@@ -1,0 +1,467 @@
+{
+  "_about": "Routing prompts for the skills in skills/. 'expect' is the skill that should load; 'not' lists skills that must not win. Negative prompts should load no skill. scripts/validate_skills.py checks every skill is covered; scripts/run_routing_evals.py runs them against a model. Keep section A of docs/evals.md in step with this file.",
+  "routing": [
+    {
+      "prompt": "What do we have on product operating models for insurers?",
+      "expect": "knowledge-base-first"
+    },
+    {
+      "prompt": "Make this exec summary punchier and lead with the answer.",
+      "expect": "executive-communication"
+    },
+    {
+      "prompt": "Map the stakeholders for our CRM rollout.",
+      "expect": "client-and-stakeholder-management"
+    },
+    {
+      "prompt": "Design a half-day kickoff workshop for 20 people.",
+      "expect": "workshop-designer"
+    },
+    {
+      "prompt": "Draft a response to this RFP.",
+      "expect": "proposals-and-commercials"
+    },
+    {
+      "prompt": "Write this month's steerco update.",
+      "expect": "steering-report-writer"
+    },
+    {
+      "prompt": "Plan the workstreams for a TOM redesign with a regulatory check and a transition plan.",
+      "expect": "engagement-manager"
+    },
+    {
+      "prompt": "Plan a maturity assessment for six teams.",
+      "expect": "agile-maturity-assessment"
+    },
+    {
+      "prompt": "Give me TOM options for a 300-person IT function.",
+      "expect": "operating-model-designer"
+    },
+    {
+      "prompt": "Run a retro for a team that missed its sprint goal.",
+      "expect": "retrospective-facilitator"
+    },
+    {
+      "prompt": "We have PI planning in four weeks. Are we ready?",
+      "expect": "quarterly-planning-facilitator"
+    },
+    {
+      "prompt": "Split this user story.",
+      "expect": "backlog-coach"
+    },
+    {
+      "prompt": "Write OKRs for a mobile app team.",
+      "expect": "agile-metrics-okrs"
+    },
+    {
+      "prompt": "Prep me for a coaching session with a defensive manager.",
+      "expect": "leadership-coaching"
+    },
+    {
+      "prompt": "Will this agile model satisfy SM&CR and operational resilience?",
+      "expect": "regulated-industry-lens"
+    },
+    {
+      "prompt": "Build an issue tree for falling margins.",
+      "expect": "problem-solving-and-structuring"
+    },
+    {
+      "prompt": "Size the market for pet insurance in Germany.",
+      "expect": "quantitative-analysis"
+    },
+    {
+      "prompt": "What scenarios should a utility plan for to 2035?",
+      "expect": "strategy-and-corporate-agenda"
+    },
+    {
+      "prompt": "Prioritise these GenAI use cases.",
+      "expect": "ai-and-digital-strategy"
+    },
+    {
+      "prompt": "Where is price leakage in this discount data?",
+      "expect": "pricing-growth-and-product"
+    },
+    {
+      "prompt": "What should a buyer check in diligence on a SaaS target?",
+      "expect": "deals-and-due-diligence"
+    },
+    {
+      "prompt": "Redesign spans and layers for finance.",
+      "expect": "cost-operations-and-org-design"
+    },
+    {
+      "prompt": "Set up a transformation office.",
+      "expect": "transformation-delivery"
+    },
+    {
+      "prompt": "Get me up to speed on hospital economics.",
+      "expect": "industry-intelligence"
+    },
+    {
+      "prompt": "Give me a market-entry practice case.",
+      "expect": "case-interview-prep"
+    },
+    {
+      "prompt": "How do I get promoted to manager in consulting?",
+      "expect": "consulting-career-and-craft"
+    },
+    {
+      "prompt": "What went wrong in the Kraft Heinz merger?",
+      "expect": "corporate-case-library"
+    },
+    {
+      "prompt": "What UK rules apply if we outsource this service team?",
+      "expect": "uk-consulting-context"
+    },
+    {
+      "prompt": "Does our credit-scoring model governance meet the EU AI Act and SS1/23?",
+      "expect": "regulated-industry-lens",
+      "not": [
+        "ai-and-digital-strategy"
+      ]
+    },
+    {
+      "prompt": "What are typical combined ratios for UK motor insurers?",
+      "expect": "industry-intelligence",
+      "not": [
+        "regulated-industry-lens"
+      ]
+    },
+    {
+      "prompt": "Has anyone in the firm done a supply-chain diagnostic for a retailer before?",
+      "expect": "knowledge-base-first"
+    },
+    {
+      "prompt": "Find me a credentials slide for a public-sector client.",
+      "expect": "knowledge-base-first"
+    },
+    {
+      "prompt": "Rewrite these slide titles so each one says the so-what.",
+      "expect": "executive-communication"
+    },
+    {
+      "prompt": "Help me prepare for the CFO pushing back on our numbers in the board meeting.",
+      "expect": "executive-communication"
+    },
+    {
+      "prompt": "The sponsor has gone quiet and the COO is blocking us. What do I do?",
+      "expect": "client-and-stakeholder-management"
+    },
+    {
+      "prompt": "Write an interview guide for 15 stakeholder interviews.",
+      "expect": "client-and-stakeholder-management"
+    },
+    {
+      "prompt": "We have an offsite with the leadership team next month. Build the agenda.",
+      "expect": "workshop-designer"
+    },
+    {
+      "prompt": "Plan a two-day design sprint.",
+      "expect": "workshop-designer"
+    },
+    {
+      "prompt": "The client wants 20% off our fees. How should we respond?",
+      "expect": "proposals-and-commercials"
+    },
+    {
+      "prompt": "Write a statement of work for a 10-week diagnostic.",
+      "expect": "proposals-and-commercials"
+    },
+    {
+      "prompt": "Summarise this RAID log for the sponsor.",
+      "expect": "steering-report-writer"
+    },
+    {
+      "prompt": "Draft the weekly status email for the programme board.",
+      "expect": "steering-report-writer"
+    },
+    {
+      "prompt": "Pull together the outputs from the strategy, cost and agile workstreams into one answer.",
+      "expect": "engagement-manager"
+    },
+    {
+      "prompt": "Run this engagement: a retailer wants to grow online and cut store costs.",
+      "expect": "engagement-manager"
+    },
+    {
+      "prompt": "Write a discovery interview guide for an agile diagnostic.",
+      "expect": "agile-maturity-assessment"
+    },
+    {
+      "prompt": "Turn these interview notes into maturity findings and a heatmap.",
+      "expect": "agile-maturity-assessment"
+    },
+    {
+      "prompt": "Should we use SAFe or team topologies for 40 teams?",
+      "expect": "operating-model-designer"
+    },
+    {
+      "prompt": "Design value streams and a product operating model for our digital bank.",
+      "expect": "operating-model-designer"
+    },
+    {
+      "prompt": "Give me a new retro format; the team is bored of start-stop-continue.",
+      "expect": "retrospective-facilitator"
+    },
+    {
+      "prompt": "Write up these sticky notes from yesterday's retrospective.",
+      "expect": "retrospective-facilitator"
+    },
+    {
+      "prompt": "Build the agenda for our big room planning event.",
+      "expect": "quarterly-planning-facilitator"
+    },
+    {
+      "prompt": "How do we manage dependencies between eight teams for next quarter?",
+      "expect": "quarterly-planning-facilitator"
+    },
+    {
+      "prompt": "Write acceptance criteria for this login story.",
+      "expect": "backlog-coach"
+    },
+    {
+      "prompt": "Score these features with WSJF.",
+      "expect": "backlog-coach"
+    },
+    {
+      "prompt": "Our dashboard tracks velocity and utilisation. What should we measure instead?",
+      "expect": "agile-metrics-okrs"
+    },
+    {
+      "prompt": "What DORA metrics should our platform teams report?",
+      "expect": "agile-metrics-okrs"
+    },
+    {
+      "prompt": "Build a 10-week coaching plan for a new product owner.",
+      "expect": "leadership-coaching"
+    },
+    {
+      "prompt": "Give me GROW questions for a Scrum Master who wants to grow influence.",
+      "expect": "leadership-coaching"
+    },
+    {
+      "prompt": "How do we get Risk comfortable with continuous deployment at an insurer?",
+      "expect": "regulated-industry-lens"
+    },
+    {
+      "prompt": "Map our product teams to important business services and impact tolerances.",
+      "expect": "regulated-industry-lens"
+    },
+    {
+      "prompt": "Our client's margins have been falling for three years. Where do we start?",
+      "expect": "problem-solving-and-structuring"
+    },
+    {
+      "prompt": "Give me a Day 1 hypothesis for why churn is rising.",
+      "expect": "problem-solving-and-structuring"
+    },
+    {
+      "prompt": "Work out the unit economics of this delivery business.",
+      "expect": "quantitative-analysis"
+    },
+    {
+      "prompt": "Code these 30 interview transcripts into themes.",
+      "expect": "quantitative-analysis"
+    },
+    {
+      "prompt": "How should the board respond to a new competitor entering our core market?",
+      "expect": "strategy-and-corporate-agenda"
+    },
+    {
+      "prompt": "Build a net-zero strategy for a cement producer.",
+      "expect": "strategy-and-corporate-agenda"
+    },
+    {
+      "prompt": "Design governance for AI agents across the bank.",
+      "expect": "ai-and-digital-strategy"
+    },
+    {
+      "prompt": "Should we build or buy a customer-service AI platform?",
+      "expect": "ai-and-digital-strategy"
+    },
+    {
+      "prompt": "Design a willingness-to-pay study for a new SaaS tier.",
+      "expect": "pricing-growth-and-product"
+    },
+    {
+      "prompt": "Daily active users dropped 12% last week. Why?",
+      "expect": "pricing-growth-and-product"
+    },
+    {
+      "prompt": "Build a 100-day plan after closing this acquisition.",
+      "expect": "deals-and-due-diligence"
+    },
+    {
+      "prompt": "Validate the synergy case in this information memorandum.",
+      "expect": "deals-and-due-diligence"
+    },
+    {
+      "prompt": "Find 15% cost savings in the procurement function.",
+      "expect": "cost-operations-and-org-design"
+    },
+    {
+      "prompt": "Clarify who decides what between the regions and head office with RAPID.",
+      "expect": "cost-operations-and-org-design"
+    },
+    {
+      "prompt": "Our transformation programme is six months late. How do we rescue it?",
+      "expect": "transformation-delivery"
+    },
+    {
+      "prompt": "Build a benefits register for the finance transformation.",
+      "expect": "transformation-delivery"
+    },
+    {
+      "prompt": "What KPIs matter for a telecom operator?",
+      "expect": "industry-intelligence"
+    },
+    {
+      "prompt": "Give me a primer on the Indian pharma sector.",
+      "expect": "industry-intelligence"
+    },
+    {
+      "prompt": "Give me 10 guesstimate drills.",
+      "expect": "case-interview-prep"
+    },
+    {
+      "prompt": "Run a mock case interview with me and score it.",
+      "expect": "case-interview-prep"
+    },
+    {
+      "prompt": "I'm burning out on this engagement. How do I keep going?",
+      "expect": "consulting-career-and-craft"
+    },
+    {
+      "prompt": "How should I review an analyst's first model?",
+      "expect": "consulting-career-and-craft"
+    },
+    {
+      "prompt": "Give me examples of hostile takeovers that failed.",
+      "expect": "corporate-case-library"
+    },
+    {
+      "prompt": "What lessons does Wirecard hold for audit committees?",
+      "expect": "corporate-case-library"
+    },
+    {
+      "prompt": "Write this in UK conventions for a UK client.",
+      "expect": "uk-consulting-context"
+    },
+    {
+      "prompt": "We're cutting 40 roles across two UK sites. What do we need to plan for?",
+      "expect": "uk-consulting-context"
+    },
+    {
+      "prompt": "Redesign our organisation to take out 10% of cost.",
+      "expect": "cost-operations-and-org-design",
+      "not": [
+        "operating-model-designer"
+      ]
+    },
+    {
+      "prompt": "Redesign our organisation around products and value streams.",
+      "expect": "operating-model-designer",
+      "not": [
+        "cost-operations-and-org-design"
+      ]
+    },
+    {
+      "prompt": "Set up the PMO for our agile transformation.",
+      "expect": "transformation-delivery",
+      "not": [
+        "operating-model-designer"
+      ]
+    },
+    {
+      "prompt": "Turn this programme status into an exec summary for the board.",
+      "expect": "steering-report-writer",
+      "not": [
+        "executive-communication"
+      ]
+    },
+    {
+      "prompt": "Tighten the storyline of this strategy deck.",
+      "expect": "executive-communication",
+      "not": [
+        "steering-report-writer"
+      ]
+    },
+    {
+      "prompt": "Help me run a retrospective for the whole leadership team offsite.",
+      "expect": "workshop-designer",
+      "not": [
+        "retrospective-facilitator"
+      ]
+    },
+    {
+      "prompt": "What does a good M&A integration look like? Use a famous example.",
+      "expect": "corporate-case-library",
+      "not": [
+        "deals-and-due-diligence"
+      ]
+    },
+    {
+      "prompt": "Size the market for a client deciding whether to enter Spain.",
+      "expect": "quantitative-analysis",
+      "not": [
+        "case-interview-prep"
+      ]
+    },
+    {
+      "prompt": "Give me a market-sizing question to practise before my interview.",
+      "expect": "case-interview-prep",
+      "not": [
+        "quantitative-analysis"
+      ]
+    },
+    {
+      "prompt": "Price our consulting work for this fixed-fee bid.",
+      "expect": "proposals-and-commercials",
+      "not": [
+        "pricing-growth-and-product"
+      ]
+    },
+    {
+      "prompt": "Set the price for the client's new subscription tier.",
+      "expect": "pricing-growth-and-product",
+      "not": [
+        "proposals-and-commercials"
+      ]
+    },
+    {
+      "prompt": "Coach the client's CEO on leading the change.",
+      "expect": "leadership-coaching",
+      "not": [
+        "consulting-career-and-craft"
+      ]
+    },
+    {
+      "prompt": "Which UK procurement rules apply to this NHS bid?",
+      "expect": "uk-consulting-context",
+      "not": [
+        "regulated-industry-lens"
+      ]
+    },
+    {
+      "prompt": "Do we have a case study on a similar insurer transformation?",
+      "expect": "knowledge-base-first",
+      "not": [
+        "corporate-case-library"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "prompt": "Thanks, that's all for now."
+    },
+    {
+      "prompt": "What's the time difference between London and Singapore?"
+    },
+    {
+      "prompt": "Convert 250 US dollars to euros."
+    },
+    {
+      "prompt": "Fix the formula in cell B4: =SUM(A1:A3"
+    }
+  ]
+}

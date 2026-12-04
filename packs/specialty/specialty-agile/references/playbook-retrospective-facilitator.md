@@ -6,6 +6,8 @@
 
 The point of a retrospective is one or two improvements the team actually makes, not a list of complaints. This skill helps a coach pick a format that fits the team's situation, facilitate it safely, and close with owned actions.
 
+**Firm material first.** Search the connected knowledge sources for your firm's own retrospective formats, team health check and coaching material, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)). If nothing is found, say so; it may mean no access rather than no material.
+
 ## Workflow
 
 **A. Prepare**
@@ -29,6 +31,11 @@ The point of a retrospective is one or two improvements the team actually makes,
 5. Record previous-action status (done / in progress / dropped and why).
 
 **C. Health check** (if asked) — use the team health dimensions in `references/formats.md`; show trends if prior results exist.
+
+## Output
+- **Run sheet**: the five-stage table above with times filled in for the session length, plus materials and the board or tool layout.
+- **Write-up** (one page, shareable with the team): what went well; themes (theme | evidence in the team's words | root-cause hypothesis); actions (action | owner | due | how we'll know it worked), at most three; previous actions (action | status | note).
+- **Health check**: dimension | score this time | last time | trend | comment.
 
 ## Rules
 

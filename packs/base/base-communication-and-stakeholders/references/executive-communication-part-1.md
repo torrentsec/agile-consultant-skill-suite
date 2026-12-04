@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Consulting-Grade Deliverables & Executive Communication
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This reference covers how to build the outputs that MBB consultants are known for: crisp decks, powerful memos, and communication that drives action.
 
 ## Table of Contents
@@ -257,6 +259,8 @@ Apply these principles to everything you produce:
 # Source file: output-craft.md
 
 # Output Craft
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 The quality of the output is a signal of the quality of the thinking. Client-ready doesn't just mean well-formatted — it means the logic is airtight, the message is clear, and the reader can act on it.
 

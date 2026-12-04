@@ -1,5 +1,7 @@
 # Handoff brief and return contract
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 > How the engagement manager briefs a specialist, and what a specialist must send back. Use the brief for every call to a specialist agent or specialist pack.
 
 ---

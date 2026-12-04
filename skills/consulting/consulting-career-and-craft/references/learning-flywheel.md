@@ -1,5 +1,7 @@
 # The Learning Flywheel — After-Action Reviews and Pattern Building
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The best consultants are not smarter than their peers. They are better at learning faster. Every engagement, every case, every failed recommendation is an input to a personal pattern library — if you have a system to capture it.
 
 This file provides that system. It is a meta-skill: the discipline of extracting insight from experience so that every problem you encounter makes you better at the next one.

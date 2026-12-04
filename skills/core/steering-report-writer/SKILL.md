@@ -24,6 +24,13 @@ Senior stakeholders read status reports to answer three questions: *Are we on tr
 5. **Top risks and issues** (max 5): impact, likelihood, mitigation, owner, date. Escalate anything that needs steerco action.
 6. **Next period**: 3–5 key activities.
 
+## Output
+
+Default to the client's template. Without one, produce:
+- **One-page report** (Word or email): headline; decisions and asks (decision | owner | needed by); RAG table (workstream | RAG | trend | one-line reason); outcomes and metrics (metric | last period | this period | target); top risks and issues (item | impact | mitigation | owner | date); next period.
+- **Steerco slide** (if asked): action title stating the status and the ask; RAG table on the left, decisions on the right; source and date in the footer.
+- **RAID summary** (Excel-ready): type | description | impact | likelihood | owner | due | status | trend.
+
 ## Rules
 
 - **Honest RAG.** Never report green when a milestone or outcome is at risk. If the inputs suggest a worse status than the user proposes, say so and explain why; the user decides.

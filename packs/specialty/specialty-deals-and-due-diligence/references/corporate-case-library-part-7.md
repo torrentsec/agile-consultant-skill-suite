@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: Salesforce's Acquisition of Slack
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |
@@ -87,6 +89,8 @@ Two transferable techniques from this case, independent of Salesforce or Slack s
 # Source file: ma-takeda-shire.md
 
 # M&A Case Study: Takeda's Acquisition of Shire
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## Snapshot
 

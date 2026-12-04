@@ -1,5 +1,7 @@
 # Board Communication and Decision Support
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Board decks are not management decks. The audience, purpose, and success criteria are different — and confusing them is one of the most common mistakes consultants and management teams make.
 
 This file provides the practical standard for what board-level communication looks and feels like, how it differs from management reporting, and how to structure materials that actually get directors to the decision you need them to make.

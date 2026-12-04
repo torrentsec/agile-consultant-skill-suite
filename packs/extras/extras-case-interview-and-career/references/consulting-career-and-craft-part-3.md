@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # The Pyramid-to-Diamond Shift: Survival Guide for Consulting Careers
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **A Reference for the Consulting Industry's Structural Transformation**
 
 April 2026
@@ -207,6 +209,8 @@ Don't be left behind.
 # Source file: managing-analysts.md
 
 # Managing Analysts: A Reference for First-Time Senior Associates
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## The Mindset Shift: From Doing to Enabling
 

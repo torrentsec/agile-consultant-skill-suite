@@ -1,5 +1,7 @@
 # Diagnostic interview guide (45 minutes)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **Opening (5 min)**
 - Purpose, confidentiality (non-attributable), how the input will be used.
 - "Tell me about your role and how your work connects to customers."

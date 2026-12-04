@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Private Equity Consulting: Reference Guide for MBB Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## The PE Operating Model vs. Corporate
 
 **Speed and Pressure**: PE work moves faster—diligence cycles in weeks, not months. Decisions are binary (buy/pass, fix/sell). There's less tolerance for "further analysis" and more comfort with probabilistic thinking. You're not building consensus; you're validating assumptions.
@@ -179,6 +181,8 @@ This file combines several reference files. Find the section you need in the tab
 # Source file: cross-border-ma-execution.md
 
 # Cross-Border M&A Execution — Structuring, Clearances, and Signing-to-Closing
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 > **When to read this.** You are advising on, diligencing, or modeling a private acquisition that crosses at least one border — or a domestic deal in an unfamiliar jurisdiction. This file is the *execution* layer that sits underneath valuation, synergy, and integration work. It answers: *How is the deal actually done here, what can stop it, and how long does it take?* For the negotiation of the purchase agreement itself, read `spa-deal-terms-benchmarking.md`. For diligence mechanics, read `due-diligence-deep-dive.md` and `data-room-speed-reading.md`. For after-close, read `post-merger-integration.md`.
 

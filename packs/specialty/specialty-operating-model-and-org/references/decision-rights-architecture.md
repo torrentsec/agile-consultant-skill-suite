@@ -1,5 +1,7 @@
 # Decision Rights Architecture: RAPID, DARE, and DACI
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the practitioner methodology for designing, assigning, and hardwiring decision rights in organizations undergoing transformation, restructuring, or governance redesign. It goes beyond the structural org design in `references/org-design-workforce.md` (which covers spans, layers, and reporting lines) to address the specific discipline of *who decides what* — the mechanism by which accountability is operationalized.
 
 This file pairs with `references/org-design-workforce.md` (structure), `engagement-management.md` (from the proposals-and-commercials skill; in the **base-engagement-essentials** pack) (scoping), and `board-communication-and-decision-support.md` (from the executive-communication skill; in the **base-communication-and-stakeholders** pack) (board-level governance). It complements `post-merger-integration.md` (from the deals-and-due-diligence skill; in the **specialty-deals-and-due-diligence** pack) for IMO-level decision governance in M&A.

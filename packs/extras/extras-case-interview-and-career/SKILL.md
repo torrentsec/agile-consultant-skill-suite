@@ -21,7 +21,7 @@ This pack bundles 2 skills as playbooks.
 | Playbook | Use when | File |
 |---|---|---|
 | case-interview-prep | Case interview and consulting recruitment practice: case types and cheat sheets, structured case approach, worked practice cases, case banks, guesstimate drills, case math and exhibit drills, mock-interview facilitation and scoring, and fit or behavioural interview preparation. Use when the user is preparing for or running a consulting case interview, wants a practice case or guesstimate, or needs fit-interview stories. Not for real client problems (use problem-solving-and-structuring). | `references/playbook-case-interview-prep.md` |
-| consulting-career-and-craft | Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firm structures are changing. Use when the user asks for career advice in consulting, how to develop or manage junior staff, how to organise their knowledge, or how to sustain performance. Not a substitute for professional mental-health support. | `references/playbook-consulting-career-and-craft.md` |
+| consulting-career-and-craft | Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firms are changing. Use when the user asks for consulting career advice, how to develop or manage junior staff, organise their knowledge or sustain performance. Not for recruitment interviews (use case-interview-prep) or coaching a client (use leadership-coaching). Not mental-health support. | `references/playbook-consulting-career-and-craft.md` |
 
 ## Reference files
 

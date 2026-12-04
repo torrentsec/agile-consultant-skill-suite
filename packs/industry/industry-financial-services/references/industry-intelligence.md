@@ -1,5 +1,7 @@
 # Industry Intelligence: Quick Reference for Fast Orientation
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A consultant's cheat sheet for getting useful context in any industry. The patterns repeat; recognizing them saves weeks.
 
 ---

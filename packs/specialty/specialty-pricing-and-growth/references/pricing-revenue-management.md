@@ -1,4 +1,7 @@
 # Pricing & Revenue Management
+
+> **Last reviewed:** 2026-12, partial (IRA drug price negotiation checked). Check other dated figures and rules before quoting them to a client.
+
 ## Management Consulting Reference Guide
 
 ---

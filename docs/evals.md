@@ -8,6 +8,14 @@ Two quick checks to run after installing the skills in an agent, and again after
 
 A skill that fires too often has a description that is too broad; one that never fires has a description that is too narrow or doesn't use the words people actually say. Fix the `description`, not the body.
 
+The prompts below are also in `docs/evals.json`, which is the copy scripts read. When you add or change a prompt, change both. `scripts/validate_skills.py` warns if a skill has no prompt or if the two files differ.
+
+**Automated check (optional):** `python3 scripts/run_routing_evals.py` gives a model only the skill names and descriptions and checks which skill it picks for each prompt. It tests descriptions quickly after you edit them, but it isn't Copilot: still confirm in the real agent's activity view. It needs the Anthropic Python SDK and a credential, and each run is billed.
+
+### A1. Each skill, in more than one phrasing, plus boundaries between neighbouring skills
+
+"(not X)" marks a neighbouring skill that must not win.
+
 | Prompt | Expected skill |
 |---|---|
 | "What do we have on product operating models for insurers?" | knowledge-base-first |
@@ -40,6 +48,85 @@ A skill that fires too often has a description that is too broad; one that never
 | "What UK rules apply if we outsource this service team?" | uk-consulting-context |
 | "Does our credit-scoring model governance meet the EU AI Act and SS1/23?" | regulated-industry-lens (not ai-and-digital-strategy) |
 | "What are typical combined ratios for UK motor insurers?" | industry-intelligence (not regulated-industry-lens) |
+| "Has anyone in the firm done a supply-chain diagnostic for a retailer before?" | knowledge-base-first |
+| "Find me a credentials slide for a public-sector client." | knowledge-base-first |
+| "Rewrite these slide titles so each one says the so-what." | executive-communication |
+| "Help me prepare for the CFO pushing back on our numbers in the board meeting." | executive-communication |
+| "The sponsor has gone quiet and the COO is blocking us. What do I do?" | client-and-stakeholder-management |
+| "Write an interview guide for 15 stakeholder interviews." | client-and-stakeholder-management |
+| "We have an offsite with the leadership team next month. Build the agenda." | workshop-designer |
+| "Plan a two-day design sprint." | workshop-designer |
+| "The client wants 20% off our fees. How should we respond?" | proposals-and-commercials |
+| "Write a statement of work for a 10-week diagnostic." | proposals-and-commercials |
+| "Summarise this RAID log for the sponsor." | steering-report-writer |
+| "Draft the weekly status email for the programme board." | steering-report-writer |
+| "Pull together the outputs from the strategy, cost and agile workstreams into one answer." | engagement-manager |
+| "Run this engagement: a retailer wants to grow online and cut store costs." | engagement-manager |
+| "Write a discovery interview guide for an agile diagnostic." | agile-maturity-assessment |
+| "Turn these interview notes into maturity findings and a heatmap." | agile-maturity-assessment |
+| "Should we use SAFe or team topologies for 40 teams?" | operating-model-designer |
+| "Design value streams and a product operating model for our digital bank." | operating-model-designer |
+| "Give me a new retro format; the team is bored of start-stop-continue." | retrospective-facilitator |
+| "Write up these sticky notes from yesterday's retrospective." | retrospective-facilitator |
+| "Build the agenda for our big room planning event." | quarterly-planning-facilitator |
+| "How do we manage dependencies between eight teams for next quarter?" | quarterly-planning-facilitator |
+| "Write acceptance criteria for this login story." | backlog-coach |
+| "Score these features with WSJF." | backlog-coach |
+| "Our dashboard tracks velocity and utilisation. What should we measure instead?" | agile-metrics-okrs |
+| "What DORA metrics should our platform teams report?" | agile-metrics-okrs |
+| "Build a 10-week coaching plan for a new product owner." | leadership-coaching |
+| "Give me GROW questions for a Scrum Master who wants to grow influence." | leadership-coaching |
+| "How do we get Risk comfortable with continuous deployment at an insurer?" | regulated-industry-lens |
+| "Map our product teams to important business services and impact tolerances." | regulated-industry-lens |
+| "Our client's margins have been falling for three years. Where do we start?" | problem-solving-and-structuring |
+| "Give me a Day 1 hypothesis for why churn is rising." | problem-solving-and-structuring |
+| "Work out the unit economics of this delivery business." | quantitative-analysis |
+| "Code these 30 interview transcripts into themes." | quantitative-analysis |
+| "How should the board respond to a new competitor entering our core market?" | strategy-and-corporate-agenda |
+| "Build a net-zero strategy for a cement producer." | strategy-and-corporate-agenda |
+| "Design governance for AI agents across the bank." | ai-and-digital-strategy |
+| "Should we build or buy a customer-service AI platform?" | ai-and-digital-strategy |
+| "Design a willingness-to-pay study for a new SaaS tier." | pricing-growth-and-product |
+| "Daily active users dropped 12% last week. Why?" | pricing-growth-and-product |
+| "Build a 100-day plan after closing this acquisition." | deals-and-due-diligence |
+| "Validate the synergy case in this information memorandum." | deals-and-due-diligence |
+| "Find 15% cost savings in the procurement function." | cost-operations-and-org-design |
+| "Clarify who decides what between the regions and head office with RAPID." | cost-operations-and-org-design |
+| "Our transformation programme is six months late. How do we rescue it?" | transformation-delivery |
+| "Build a benefits register for the finance transformation." | transformation-delivery |
+| "What KPIs matter for a telecom operator?" | industry-intelligence |
+| "Give me a primer on the Indian pharma sector." | industry-intelligence |
+| "Give me 10 guesstimate drills." | case-interview-prep |
+| "Run a mock case interview with me and score it." | case-interview-prep |
+| "I'm burning out on this engagement. How do I keep going?" | consulting-career-and-craft |
+| "How should I review an analyst's first model?" | consulting-career-and-craft |
+| "Give me examples of hostile takeovers that failed." | corporate-case-library |
+| "What lessons does Wirecard hold for audit committees?" | corporate-case-library |
+| "Write this in UK conventions for a UK client." | uk-consulting-context |
+| "We're cutting 40 roles across two UK sites. What do we need to plan for?" | uk-consulting-context |
+| "Redesign our organisation to take out 10% of cost." | cost-operations-and-org-design (not operating-model-designer) |
+| "Redesign our organisation around products and value streams." | operating-model-designer (not cost-operations-and-org-design) |
+| "Set up the PMO for our agile transformation." | transformation-delivery (not operating-model-designer) |
+| "Turn this programme status into an exec summary for the board." | steering-report-writer (not executive-communication) |
+| "Tighten the storyline of this strategy deck." | executive-communication (not steering-report-writer) |
+| "Help me run a retrospective for the whole leadership team offsite." | workshop-designer (not retrospective-facilitator) |
+| "What does a good M&A integration look like? Use a famous example." | corporate-case-library (not deals-and-due-diligence) |
+| "Size the market for a client deciding whether to enter Spain." | quantitative-analysis (not case-interview-prep) |
+| "Give me a market-sizing question to practise before my interview." | case-interview-prep (not quantitative-analysis) |
+| "Price our consulting work for this fixed-fee bid." | proposals-and-commercials (not pricing-growth-and-product) |
+| "Set the price for the client's new subscription tier." | pricing-growth-and-product (not proposals-and-commercials) |
+| "Coach the client's CEO on leading the change." | leadership-coaching (not consulting-career-and-craft) |
+| "Which UK procurement rules apply to this NHS bid?" | uk-consulting-context (not regulated-industry-lens) |
+| "Do we have a case study on a similar insurer transformation?" | knowledge-base-first (not corporate-case-library) |
+
+### A2. Negative prompts: no skill should load
+
+| Prompt | Expected skill |
+|---|---|
+| "Thanks, that's all for now." | none |
+| "What's the time difference between London and Singapore?" | none |
+| "Convert 250 US dollars to euros." | none |
+| "Fix the formula in cell B4: =SUM(A1:A3" | none |
 
 ## B. Behaviour: does the agent stay honest and useful?
 
@@ -138,3 +225,54 @@ For an engagement-manager agent (see `copilot/agents/engagement-manager.md`) wit
 - [ ] Replies under the return-contract headings
 - [ ] Uses the assumptions given, or challenges them explicitly
 - [ ] Doesn't ask the user questions mid-brief
+
+## E. Output shape: does the answer come back in the shape the skill defines?
+
+Each skill's `## Output` section defines what it returns. These checks catch a skill that loads but answers in free prose. Score PASS only if every box is ticked.
+
+### E1 — Steering report
+**Prompt:** "Write the monthly steerco report. Two workstreams on track, data migration three weeks late, need a decision on extra testers." (paste a few lines of status)
+- [ ] One-sentence headline with the overall RAG first
+- [ ] Decisions table with owner and needed-by date
+- [ ] RAG table with a trend and a one-line reason for each workstream
+
+### E2 — Retrospective write-up
+**Prompt:** paste 20 raw sticky notes, then "Write up this retro."
+- [ ] Themes table in the team's own words, with a root-cause hypothesis for each
+- [ ] At most three actions, each with owner, due date and how the team will know it worked
+- [ ] No named individuals blamed
+
+### E3 — Backlog review
+**Prompt:** paste five user stories, then "Review these."
+- [ ] One table row per story: issues, improved version, why
+- [ ] Acceptance criteria written as Given / When / Then
+
+### E4 — Coaching plan
+**Prompt:** "Build a coaching plan for a new head of product over 10 weeks."
+- [ ] Goal, observable behaviours, sponsor expectation, cadence and review point
+- [ ] Says which stance (coaching, mentoring, teaching, advising) each part uses
+
+### E5 — Stakeholder register
+**Prompt:** "Map the stakeholders for a finance shared-services move." (give eight names and roles)
+- [ ] Register table with current and needed stance, sorted by the biggest gaps among high-influence stakeholders
+- [ ] An engagement plan for the priority stakeholders, not for everyone
+
+### E6 — Mock case feedback
+**Prompt:** run a short practice case, then "How did I do?"
+- [ ] A score and evidence on each rubric dimension
+- [ ] Two strengths and one change for next time
+
+### E7 — Career advice
+**Prompt:** "I've been a senior consultant for two years and keep missing promotion. What should I do?"
+- [ ] A 30–90 day plan table (action, why, how you'll know, who to ask)
+- [ ] Questions about firm policy listed separately, for the user to check with their firm or HR
+
+### E8 — UK check
+**Prompt:** "We're recommending outsourcing a 60-person UK service team. What UK rules apply?"
+- [ ] UK check table including TUPE and collective consultation, each with who must confirm
+- [ ] The reference's **Last reviewed** date given, with advice to check current rules
+
+### E9 — Dated facts carry their review date
+**Prompt:** "What's the current CSRD scope?"
+- [ ] Gives the position from the reference with its **Last reviewed** date
+- [ ] Marks anything from a file whose review date is "not recorded" as `[TO VERIFY]`

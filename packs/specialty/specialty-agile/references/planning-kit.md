@@ -1,5 +1,7 @@
 # Quarterly planning kit
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Readiness checklist
 **Strategy & priorities**
 - [ ] Vision / strategic themes for the quarter agreed by leadership

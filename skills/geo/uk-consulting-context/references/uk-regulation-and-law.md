@@ -1,5 +1,7 @@
 # UK regulation and law that shape consulting recommendations
 
+> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+
 > What a consultant needs to spot, not legal advice. Last reviewed December 2026; check legislation.gov.uk and regulator websites before relying on any date. Sector regulation for financial services is in the financial-services pack.
 
 ## Corporate governance and fraud

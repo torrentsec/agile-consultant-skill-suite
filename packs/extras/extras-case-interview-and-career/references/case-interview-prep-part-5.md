@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Case Bank — Unconventional Cases (People, Operations, Technology, Social)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A drill bank for the cases that do **not** fit a profitability, market-entry, pricing or M&A template: hiring and attrition, plant capacity with every obvious lever banned, IT integration of an acquired site, digitisation on a fixed budget, an AI service business case, location choice, a subscription break-even, and public or social outcomes. Same compact format as `case-bank-worked.md` (**Setup / Structure / Spine / Aha / Trap**), plus an **Error fixed** callout wherever a common calculation or logic slip needs correcting, and a **Pairs with** line pointing to the deeper reference.
 
 ## What makes a case "unconventional", and why candidates fail it
@@ -342,6 +344,8 @@ For a full worked dropout drill, see `references/case-interview-prep-part-9.md` 
 # Source file: case-cracking-drills.md
 
 # Case-Cracking Drills — Math, Exhibits & Structuring
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 The five reflexes that separate a clean case from a shaky one: **fast accurate math** (Part A), **reading an exhibit for the "so what" in seconds** (Part B), **structuring a novel prompt cold** (Part C), **catching a flawed number before it reaches the answer** (Part D), and **decomposing and reconciling a change** (Part E). This file is a drill ground for all five, in native, reusable form. Use it to *build reflexes* — not to memorise answers.
 

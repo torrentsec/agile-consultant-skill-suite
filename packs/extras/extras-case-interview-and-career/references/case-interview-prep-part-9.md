@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # India Guesstimates, Benchmarks & Case Drills
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Companion to `references/case-interview-prep-part-6.md` (section "Source file: guesstimates-and-frameworks-quantified.md") and `references/case-interview-prep-part-4.md` (section "Source file: case-bank-worked.md"), tuned to the **Indian market**: worked guesstimates drawn as segment trees, a benchmark-numbers cheat sheet, compact sector snapshots, and case drills A–S (profitability, market entry, pricing, growth, operations and public sector). Every figure here is an **approximate, directional benchmark** for structuring — label anything you compute on top as `[ILLUSTRATIVE]` and sanity-check the arithmetic before presenting.
 
 ---
@@ -655,6 +657,8 @@ Rewritten as reusable patterns, not transcripts. Each: setup → structure → q
 # Source file: india-pm-cases.md
 
 # Product Management Cases — Frameworks, Teardowns & Interview Flows
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 Companion to `product-management-toolkit.md` (from the pricing-growth-and-product skill; in the **specialty-pricing-and-growth** pack), focused on the **product interview** and **product-sense** conversation, with framework diagrams you can reproduce and worked case flows drawn from Indian digital products. Use when running or coaching a PM/APM interview, doing a product teardown, answering a design or root-cause prompt, or bringing product thinking into a strategy engagement.
 

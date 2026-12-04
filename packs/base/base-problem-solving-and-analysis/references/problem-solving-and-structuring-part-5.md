@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Cross-Industry Pattern Recognition: The Consultant's Competitive Moat
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Table of Contents
 1. Why This Matters
 2. The Pattern Transfer Methodology
@@ -163,6 +165,8 @@ Start building now.
 # Source file: universal-business-analysis.md
 
 # Universal Business Analysis: The Decoder
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 This is your foundation. Every business in the world—regardless of industry, geography, or size—can be decoded through the same first-principles questions. If you can answer these questions, you can start doing useful consulting work in a completely unfamiliar industry within 2-3 days.
 

@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Process Mining & Operational Intelligence
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **Skill Level:** Partner / Director (9-13 years experience)
 **Domain:** Operations Excellence, Digital Transformation, Automation Strategy
 **Updated:** 2026
@@ -1065,6 +1067,8 @@ End of Process Mining & Operational Intelligence Reference File
 # Source file: erm-quantitative-risk.md
 
 # Enterprise Risk Management & Quantitative Risk Analysis
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## 1. Enterprise Risk Management Framework
 

@@ -1,5 +1,7 @@
 # Practice Cases — Quantified & Structured
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A library of practice cases re-engineered from raw interview dialogue into **structured, quantified drills**. Each case gives the problem statement, the right opening structure (issue tree), the **quantified spine** (math laid out explicitly), the recommendation, and **coaching notes** (what good looks like / red flags).
 
 Numbers marked **[ILLUSTRATIVE]** are added to demonstrate the quantification path and should not be presented as hard data — swap in the interviewer's or client's real figures. This file complements `case-pattern-library.md` (archetypes) and `case-interview.md` (candidate playbook).

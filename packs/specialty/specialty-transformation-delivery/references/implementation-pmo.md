@@ -1,5 +1,7 @@
 # Implementation, Transformation & PMO
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Great strategy is worth nothing without execution. This reference covers how MBB consultants approach large-scale implementation: transformation management offices, agile delivery, change management, capability building, and the discipline of tracking results.
 
 ## Table of Contents

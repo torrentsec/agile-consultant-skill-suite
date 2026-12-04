@@ -1,5 +1,7 @@
 # Data Room Speed-Reading: Signal Extraction Under Time Pressure
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the practitioner methodology for navigating virtual data rooms (VDRs) in M&A due diligence contexts. It is distinct from the due diligence frameworks in `references/due-diligence-deep-dive.md` (which covers what to look for analytically in each workstream) and the red-flag content in that same file (which covers risk classification). This file covers *how to physically work through a data room* — triage logic, sequencing, cross-referencing, gap detection, and team coordination — under typical DD time pressure of 2–6 weeks.
 
 The skill is tacit and almost never formally taught. Most junior analysts enter their first data room and start reading documents in folder order. This is one of the least efficient approaches possible. This file encodes the expert-level sequencing and prioritization logic that experienced DD practitioners use instinctively.

@@ -1,5 +1,7 @@
 # India Corporate Houses — Business-House Intelligence
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Deep, partner-level knowledge of India's major promoter-led business groups (the "houses"). Use this when a problem, deal, or interview touches an Indian conglomerate: an engagement inside a group company, a competitor/partner assessment, a general-management or leadership-programme interview, or any market-entry/M&A case where a house is the incumbent, acquirer, or gatekeeper.
 
 **Why houses, not just companies.** In India, a disproportionate share of formal-sector profit, capital, and political access sits inside a dozen family-controlled groups. Reading a listed subsidiary in isolation misses the parent's cross-subsidy, capital-allocation logic, brand umbrella, and succession politics. You reason better when you hold the whole house.

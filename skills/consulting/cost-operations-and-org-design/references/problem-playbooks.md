@@ -1,5 +1,7 @@
 # Problem-Type Playbooks
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Each playbook reflects how an experienced consultant actually approaches these problems — not the textbook version, but the one that works under time pressure with real clients.
 
 ---

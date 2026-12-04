@@ -1,5 +1,7 @@
 # Guesstimation: Structured Estimation Under Uncertainty
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Why This Actually Matters
 
 Guesstimates aren't an interview parlor trick. You'll use them constantly once you're in client work. A partner asks "rough size of this opportunity?" in a meeting with the CEO. A stakeholder wants to know if it's worth digging into an analysis. You need to size something before the data team can even pull a report.

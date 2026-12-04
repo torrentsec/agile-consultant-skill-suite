@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Quantitative Analysis Reference: Working Consultant's Guide
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This is how you actually do the quantitative work of consulting. Direct, practical, built from three years of client engagements. Not theoretical. Real protocols, real tools, real mistakes to avoid.
 
 ---
@@ -321,6 +323,8 @@ These five questions catch 90% of problems before they reach the client.
 # Source file: qualitative-analysis.md
 
 # Qualitative Analysis: From Interviews to Defensible Findings
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## Why Qualitative Needs Rigor
 

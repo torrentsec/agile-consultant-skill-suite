@@ -1,5 +1,7 @@
 # Proposal Writing for Management Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## What a Consulting Proposal Actually Does
 
 Your proposal is not a description of work. It's a demonstration of how you think.

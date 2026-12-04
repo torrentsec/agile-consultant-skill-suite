@@ -27,7 +27,7 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 
 - Frontmatter has exactly `name` and `description`.
 - `name`: 1–64 lowercase letters, digits and single hyphens; same as the folder name; unique in the repo.
-- `description`: up to 1,024 characters (aim for under 500). Say what the skill does, **when to use it** in the words people actually say, and when **not** to use it, naming the skill to use instead.
+- `description`: up to 1,024 characters (aim for under 500). Say what the skill does, **when to use it** in the words people actually say, and when **not** to use it, naming the skill to use instead ("Not for … (use X)"). The validator warns if that clause is missing.
 - `SKILL.md` body under 20,000 characters and 500 lines. Put long material in `references/`.
 - Companion files sit directly in one subfolder (`references/` or `assets/`); no deeper nesting.
 - At most 20 companion files, 5 MB per file, 10 MB per skill.
@@ -54,10 +54,25 @@ Also:
 - Keep each skill to one job. Several focused skills route better than one big one.
 - Put always-true behaviour (tone, guardrails) in the agent instructions (`copilot/instructions-template.md`), not in skills.
 - Start the workflow with **knowledge-base-first** where the user's firm is likely to have its own material.
-- Show the output you expect: a table layout, an example, a template.
+- Give every skill an `## Output` section: the table columns, slide-by-slide spec or document headings it returns. Copilot turns fixed shapes into Word, PowerPoint and Excel far more reliably than prose.
 - Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
 - Be honest about provenance: never tell the agent to hide where material came from.
-- If you add a skill, add a routing prompt for it to `docs/evals.md`.
+- If you add a skill, add at least two routing prompts for it (and one for each neighbouring skill it could be confused with) to both `docs/evals.json` and `docs/evals.md`. The validator warns if a skill has none or the files differ. To check routing quickly after a description change, run `python3 scripts/run_routing_evals.py` (optional; needs the Anthropic SDK and a credential, and is billed).
+
+## Review dates on reference files
+
+Every reference `.md` file has a review line directly under its title:
+
+```markdown
+# Title
+
+> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+```
+
+- Write the month you checked the file's dated content (figures, rules, deadlines, regulators' positions) against current sources. If you checked only some topics, say which: `2026-12, partial (CSRD scope checked)`.
+- A new file you haven't checked line by line gets `> **Last reviewed:** not recorded. …`. Never put a date on a file you haven't reviewed.
+- The validator warns when the line is missing, and counts files marked "not recorded" or reviewed over 12 months ago; `python3 scripts/validate_skills.py --stale` lists them. That list is the review backlog.
+- The agent instructions tell the agent to quote this date with any figure, and to mark items from unreviewed files `[TO VERIFY]`.
 
 ## Packs
 

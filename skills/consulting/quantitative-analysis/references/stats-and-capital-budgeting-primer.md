@@ -1,5 +1,7 @@
 # Stats & Capital-Budgeting Primer — Reading an A/B Test and Judging an Investment
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Two numeracy toolkits that analyst, PM and consulting interviews test directly:
 1. **Business statistics**, framed around what you actually do with it: read an experiment result and say whether to ship.
 2. **Capital budgeting**, framed around the decision: invest or not, and which project wins.

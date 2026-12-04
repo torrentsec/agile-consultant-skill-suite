@@ -1,5 +1,7 @@
 # Client and Stakeholder Management
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The best analysis in the world fails if you can't get it accepted and acted on. Managing clients and stakeholders is not soft — it's core consulting work.
 
 ---
