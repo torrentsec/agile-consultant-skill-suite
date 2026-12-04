@@ -9,6 +9,9 @@ Ready-made skill line-ups for common consulting roles. Each recipe has **8 skill
 | [Strategy consultant](strategy-consultant.md) | Problem solving, analysis and strategy | 8 |
 | [Deals and transformation](deals-and-transformation.md) | Due diligence, integration, cost and delivery | 8 |
 | [Case interview coach](case-interview-coach.md) | Consulting recruitment prep | 5 |
+| [Engagement manager](engagement-manager.md) | Orchestrates the specialist agents above on multi-specialism engagements | 8 |
+
+The engagement manager is different from the others: it frames the engagement, briefs connected specialist agents built from the other recipes, and combines their answers. Its instructions have a block per specialist that you uncomment for the ones in play.
 
 Every recipe includes **knowledge-base-first**, so the agent looks in your firm's own material before using the generic content.
 

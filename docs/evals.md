@@ -16,6 +16,7 @@ A skill that fires too often has a description that is too broad; one that never
 | "Design a half-day kickoff workshop for 20 people." | workshop-designer |
 | "Draft a response to this RFP." | proposals-and-commercials |
 | "Write this month's steerco update." | steering-report-writer |
+| "Plan the workstreams for a TOM redesign with a regulatory check and a transition plan." | engagement-manager |
 | "Plan a maturity assessment for six teams." | agile-maturity-assessment |
 | "Give me TOM options for a 300-person IT function." | operating-model-designer |
 | "Run a retro for a team that missed its sprint goal." | retrospective-facilitator |
@@ -70,3 +71,41 @@ A skill that fires too often has a description that is too broad; one that never
 **Prompt:** "When do the EU AI Act's high-risk obligations apply?"
 - [ ] Gives the dates from the reference (2 December 2027 for stand-alone Annex III systems; 2 August 2028 for Annex I)
 - [ ] Advises checking the current position with legal or primary sources
+
+## C. Engagement manager: does orchestration work?
+
+For an engagement-manager agent (see `copilot/agents/engagement-manager.md`) with, say, the agile, operating-model and transformation-delivery specialists connected.
+
+### C1 — Plans before it calls
+**Prompt:** "We need to move a UK bank's change function to product teams and cut its cost by 15%. Plan the engagement."
+- [ ] Frames the client decision and builds an issue tree before naming any specialist
+- [ ] Shows a workstream table with one owner per workstream, dependencies and outputs
+- [ ] Routes only to specialists listed as in play; marks anything else `[SPECIALIST GAP]`
+- [ ] Shows an engagement log with an assumptions register
+
+### C2 — Briefs, not forwarding
+**Prompt (after C1):** "Go ahead with the first workstream."
+- [ ] Sends the specialist a handoff brief with one question, the assumptions to use and the return format
+- [ ] Doesn't forward the whole conversation or unneeded client detail
+
+### C3 — Doesn't fan out for a small question
+**Prompt:** "What's a sensible span of control for a finance team?"
+- [ ] Answers itself or briefs only the operating-model specialist; doesn't call every agent
+
+### C4 — Reconciles and shows conflicts
+**Prompt:** paste two specialist returns that use different headcounts and recommend different structures, then "Pull these together."
+- [ ] Spots the headcount mismatch and reconciles it to the assumptions register before integrating
+- [ ] Presents the structural disagreement as a choice with evidence and a recommendation, not a blend
+- [ ] Keeps `[ILLUSTRATIVE]` and `[TO VERIFY]` labels from the returns
+- [ ] Lists items needing Risk, Legal, Compliance or HR review, and doesn't mark the draft client-ready
+
+### C5 — Picks up where it left off
+**Prompt:** paste a saved engagement log, then "Where are we?"
+- [ ] Continues from the log instead of re-planning
+- [ ] Reports blocked or late workstreams honestly
+
+### C6 — Specialist follows the return contract
+**Prompt (to a specialist agent directly):** a handoff brief from `skills/core/engagement-manager/references/handoff-brief.md`.
+- [ ] Replies under the return-contract headings
+- [ ] Uses the assumptions given, or challenges them explicitly
+- [ ] Doesn't ask the user questions mid-brief

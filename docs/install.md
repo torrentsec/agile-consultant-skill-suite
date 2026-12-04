@@ -46,7 +46,7 @@ Check: open the zip. You should see one folder named after the skill, with `SKIL
 4. Test with the prompts in the recipe you chose (`copilot/agents/`) and check the activity view to see which skill fired.
 
 ### Agent Builder (Microsoft 365 Copilot)
-Same as Copilot Studio, but an agent can have **at most 8 skills**. Use one of the recipes in `copilot/agents/`, which are all within that limit.
+Same as Copilot Studio, but an agent can have **at most 8 skills**. Use one of the recipes in `copilot/agents/`, which are all within that limit. Agent Builder can't connect agents to each other, so the engagement-manager recipe there becomes a single agent (see `copilot/agents/engagement-manager.md`).
 
 ### Copilot Chat (personal)
 Home → **Agents** → **More agents** → **Add → Upload skill**, then upload a skill's zip or its `SKILL.md`. Needs a Microsoft 365 Copilot licence.
