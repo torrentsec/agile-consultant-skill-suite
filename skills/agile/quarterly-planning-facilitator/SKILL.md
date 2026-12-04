@@ -7,7 +7,7 @@ description: Prepares, runs and follows up quarterly or big-room planning for te
 
 Big-room planning aligns many teams on shared objectives for the next quarter and surfaces dependencies and risks while there's still time to act. The event itself is the easy part; most failures come from poor preparation.
 
-First run **knowledge-base-first** for the firm's or client's planning templates and any framework-specific materials in use (SAFe, a home-grown model, etc.). Use the client's terminology.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first**) for the firm's or client's planning templates and any framework-specific materials in use (SAFe, a home-grown model, etc.). Use the client's terminology.
 
 ## Workflow
 

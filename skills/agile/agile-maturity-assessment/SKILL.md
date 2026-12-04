@@ -7,7 +7,7 @@ description: Designs and analyses agile / ways-of-working maturity assessments a
 
 Produces a defensible, evidence-based view of where a client is today, so recommendations can be prioritised. In financial services, the assessment must look beyond team practices to funding, governance, risk & control, and architecture — that is usually where agility actually stalls.
 
-First run **knowledge-base-first**: if your firm has its own assessment model or rubric, use it and its dimension names instead of the default below.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first**). If your firm has its own assessment model or rubric, use it and its dimension names instead of the default below.
 
 ## Default dimensions (use if no firm model is found)
 

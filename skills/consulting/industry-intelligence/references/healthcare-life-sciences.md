@@ -163,18 +163,18 @@ Regenerative Medicine Advanced Therapy (RMAT) designation and associated 120-day
 
 ## 4. Inflation Reduction Act (IRA 2022): Pharmaceutical Pricing Dynamics
 
-The Inflation Reduction Act fundamentally altered pharmaceutical economics and R&D incentive structures beginning in 2026.
+The Inflation Reduction Act fundamentally altered pharmaceutical economics and R&D incentive structures, with negotiated prices taking effect from 2026. Separate 2025 US "most-favoured-nation" pricing initiatives add a second, fast-moving pressure on US prices; check the current position before modelling either.
 
 **Medicare Drug Price Negotiation:**
-Starting 2026, Medicare will negotiate maximum fair prices for 10 drugs with highest spending, expanding to 15 drugs annually thereafter. Price negotiations reduce reimbursement to 40-60% below current list prices for selected drugs, fundamentally altering cash flow projections for legacy products. Manufacturers non-complying with negotiated pricing face 95% excise tax on non-compliant sales, effectively forcing compliance.
+Negotiated "maximum fair prices" for the first 10 Part D drugs applied from 1 January 2026; CMS reported them at roughly 38–79% below list price (net savings are much smaller because list prices already carried large rebates). Fifteen more Part D drugs follow from 2027, up to 15 Part D and Part B drugs from 2028, and up to 20 a year from 2029 [TO VERIFY current round with CMS]. Manufacturers that refuse face an escalating excise tax on US sales or exit from Medicare and Medicaid, which in practice forces participation.
 
-The inclusion process targets highest-spend drugs (typically $2B+ in annual Medicare spending), creating portfolio strategy implications: legacy products face downside risk from negotiation, while newer compounds with lower initial spending remain protected during first 9-12 years of market exclusivity (biologics 9 years, small molecules 7 years).
+Selection targets the highest-spend drugs without generic or biosimilar competition, creating portfolio strategy implications: legacy products face downside risk, while newer compounds are protected until they become eligible — 7 years after approval for small molecules (negotiated price effective at about year 9) and 11 years for biologics (about year 13).
 
 **Out-of-Pocket Cap and Beneficiary Access:**
 Medicare Part D out-of-pocket spending caps of $2,000 annually (effective 2025) shift catastrophic drug costs from beneficiaries to manufacturers and plans. This cap particularly affects high-cost specialty drugs (oncology, rare disease) and requires manufacturer rebate structures to absorb the cost difference.
 
 **Strategic R&D Implications:**
-The IRA creates structural incentives for pharmaceutical companies to: (1) accelerate development of biologics (9-year exclusivity vs. 7-year for small molecules), (2) focus on orphan drug indications and rare diseases (exemptions from negotiation), and (3) develop complex cell and gene therapies with limited manufacturing competition and higher barriers to generic entry. R&D portfolios have visibly shifted toward these categories post-IRA enactment.
+The IRA creates structural incentives for pharmaceutical companies to: (1) favour biologics over small molecules (11 vs 7 years before eligibility, the so-called "pill penalty"), (2) focus on orphan indications (drugs approved only for rare diseases are excluded; the 2025 One Big Beautiful Bill Act widened this exclusion to drugs with several orphan indications), and (3) develop complex cell and gene therapies with limited manufacturing competition and higher barriers to generic entry. R&D portfolios have visibly shifted toward these categories post-IRA enactment.
 
 ---
 

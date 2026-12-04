@@ -287,15 +287,17 @@ List Price
 
 ### Context & Regulatory Framework
 
-**Inflation Reduction Act (IRA) — Price Negotiation Program:**
-- Effective 2024 for Medicare; applies to drugs with high spending (>$100M annual Medicare spend)
-- Price reduction requirements: Manufacturers must negotiate with Medicare on 10 drugs (2024), expanding to 20 (2025), 50+ (2026+)
-- Negotiated price floor: Cannot be below average international pricing in 6 reference countries (UK, Germany, France, Japan, Canada, Australia)
-- Non-compliance penalty: 95% excise tax on US sales
+**Inflation Reduction Act (IRA) — Medicare Drug Price Negotiation** (position as of December 2026 [TO VERIFY against CMS before quoting]):
+- **Selection rounds:** 10 Part D drugs selected in 2023 (negotiated prices apply from 1 January 2026); 15 more Part D drugs selected in 2025 (prices from 2027); up to 15 Part D and Part B drugs for 2028; up to 20 a year from 2029.
+- **Eligibility clock:** small-molecule drugs become eligible for selection 7 years after approval (negotiated price applies about 9 years after approval); biologics 11 years (about 13 years). This "pill penalty" is a live policy debate; check whether it has changed.
+- **Exclusions:** drugs approved only for one or more rare-disease (orphan) indications are excluded; the 2025 One Big Beautiful Bill Act broadened this orphan exclusion. Low-spend drugs and some small-biotech drugs have limited carve-outs.
+- **No international price floor:** the IRA sets a statutory *ceiling* (a percentage of non-federal average manufacturer price, falling with time on market), not a floor tied to other countries. Separate "most-favoured-nation" pricing initiatives launched by the US administration in 2025 do reference international prices; treat these as a distinct, fast-moving policy track.
+- **Inflation rebates:** manufacturers pay rebates when Part B and Part D prices rise faster than inflation.
+- **Non-compliance:** an escalating excise tax on US sales of the drug (up to 95% of the *price*, which is far higher as a share of revenue) or exit from Medicare and Medicaid.
 
 **Impact on pharma pricing strategy:**
-- Shorter premium pricing window for blockbuster drugs (5–7 years vs. 10–12 previously)
-- International reference pricing now drives US strategy
+- Shorter unconstrained Medicare pricing window for high-spend small molecules (about 9 years from approval before a negotiated price applies; about 13 for biologics)
+- Launch-price strategy now has to anticipate both IRA negotiation and any most-favoured-nation (international reference) commitments the company has made [TO VERIFY]
 - Acceleration of generic/biosimilar launch timing
 
 ### Healthcare Reference Pricing Models

@@ -7,7 +7,7 @@ description: Drafts proposals, RFP responses, statements of work and pitch narra
 
 Proposals win when they show the consultant understands this client's problem, offers a credible path, and is clear about outcomes, assumptions and exit.
 
-First run **knowledge-base-first** to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps. Never invent credentials or case studies.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first**). Never invent credentials or case studies.
 
 ## Workflow
 

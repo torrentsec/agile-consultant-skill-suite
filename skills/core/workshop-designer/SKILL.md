@@ -7,7 +7,7 @@ description: Designs client workshops end to end — objectives, agenda with tim
 
 A good client workshop has one clear purpose, tangible outputs, and a design that gets the right voices heard in the time available. This skill produces a facilitator-ready plan.
 
-First run **knowledge-base-first** for your firm's workshop templates, whiteboard templates or prior agendas on the same topic.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first**) for your firm's workshop templates, whiteboard templates or prior agendas on the same topic.
 
 ## Inputs to confirm (ask only for what's missing)
 

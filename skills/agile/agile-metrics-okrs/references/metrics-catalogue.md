@@ -11,14 +11,20 @@
 | Flow distribution | Mix of features / defects / risk / debt | Shows whether capacity matches priorities |
 | Predictability | Planned vs delivered objectives (business value) | Don't punish teams for learning |
 
-## Quality & stability (DORA metrics)
-| Metric | Definition |
-|---|---|
-| Deployment frequency | How often code is deployed to production |
-| Change lead time | Commit → running in production |
-| Change failure rate | % of deployments causing a failure needing remediation |
-| Failed deployment recovery time | Time to restore after a failed deployment |
-| Escaped defects / incidents | Defects found in production; P1/P2 incident counts |
+## Quality & stability (DORA software delivery metrics)
+
+DORA here is the DevOps Research and Assessment programme (now part of Google Cloud), not the EU Digital Operational Resilience Act. Say which one you mean in FS work, where both come up.
+
+| Metric | Type | Definition |
+|---|---|---|
+| Change lead time | Throughput | Commit → running in production |
+| Deployment frequency | Throughput | How often changes are deployed to production |
+| Failed deployment recovery time | Throughput | Time to restore service after a deployment causes a failure |
+| Change fail rate | Instability | % of deployments that need immediate remediation (rollback, hotfix) |
+| Deployment rework rate | Instability | % of deployments that are unplanned, made to fix a user-facing problem (added to the DORA model in 2024) |
+| Escaped defects / incidents | Quality (not DORA) | Defects found in production; P1/P2 incident counts |
+
+Use DORA metrics to help a team improve against its own trend, not to rank teams or set targets; DORA's own guidance warns against both. Report them alongside the context DORA research links to performance: user-centricity, platform quality, documentation and a generative culture. AI coding tools raise throughput but DORA's 2024–25 research found they can increase instability unless testing and small batch sizes keep pace, so watch change fail rate and rework rate when AI adoption rises.
 
 ## Outcomes
 - Customer: adoption, retention, task completion, NPS/CSAT, complaints, conduct outcomes

@@ -1,14 +1,37 @@
 # Climate Strategy & Net-Zero Implementation: A Principal's Reference
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- 1. The Net-Zero Imperative: From Reporting to Implementation
+- 2. Greenhouse Gas Accounting: Scope 1, 2, and 3
+- 3. Science-Based Targets Initiative (SBTi) Methodology
+- 4. Marginal Abatement Cost (MAC) Curves and Abatement Prioritization
+- 5. Internal Carbon Pricing (ICP)
+- 6. Carbon Credit Markets
+- 7. Decarbonization Roadmap Methodology
+- 8. Hard-to-Abate Sectors: Specific Decarbonization Pathways
+- 9. Just Transition and Social Dimensions
+- 10. Common Consulting Engagements in Climate Strategy
+- Summary: Consulting Approach for Partner-Level Engagement
+
 ## 1. The Net-Zero Imperative: From Reporting to Implementation
 
 The corporate climate landscape has undergone a fundamental shift between 2020 and 2026. The first wave of activity was driven by disclosure mandates—TCFD recommendations, GRI standards, CDP questionnaires—which created demand for ESG reporting infrastructure. By 2024-2025, the majority of large enterprises had published baseline GHG inventories and committed to net-zero targets. The consulting opportunity has now migrated decisively upstream: from measuring and reporting emissions to actually implementing reductions at scale.
 
 This distinction between reporting and implementation is not semantic. A company with a published GHG footprint of 5 MtCO2e/year and a 2050 net-zero commitment faces a fundamentally different problem than one with only a reported baseline. Reporting requires a skilled data team and standard-setting credibility. Implementation requires capital deployment, technology selection, supply chain transformation, and organizational change management at every level. The engagement scope, team composition, and fee structure differ by an order of magnitude.
 
-The regulatory environment has accelerated this transition. The EU Corporate Sustainability Reporting Directive (CSRD), effective for large companies (250+ employees, or €50M+ revenue) from financial year 2024 onwards, requires not just disclosure but a "double materiality" assessment—mapping both financial materiality (climate risks to the company) and impact materiality (the company's impact on climate). This dual lens immediately surfaces that risk disclosure alone is insufficient; the company must demonstrate a credible pathway to emissions reduction. Simultaneously, the SEC Climate Disclosure Rules, finalized in 2024 and effective for large accelerated filers in 2025, mandate Scope 1 and 2 emissions disclosure plus material Scope 3 disclosures. Unlike TCFD (purely voluntary), these are regulatory requirements backed by enforcement authority.
+The regulatory environment has accelerated this transition. The EU Corporate Sustainability Reporting Directive (CSRD) requires not just disclosure but a "double materiality" assessment—mapping both financial materiality (climate risks to the company) and impact materiality (the company's impact on climate). This dual lens immediately surfaces that risk disclosure alone is insufficient; the company must demonstrate a credible pathway to emissions reduction.
 
-The Carbon Border Adjustment Mechanism (CBAM) became operational in its transitional phase in 2023 and moves to full compliance in 2026. CBAM is effectively a carbon tariff—entities exporting cement, steel, aluminum, fertilizers, electricity, and organic chemicals into the EU must purchase CBAM certificates equal to the carbon content of their goods. For a steel exporter with 2.0 tCO2/t embodied emissions and CBAM certificate prices at €60/tCO2, the tariff is €120/t—a structural cost that cannot be competed away and creates immediate pressure for decarbonization investment in exporting nations. Companies with global supply chains face cascading CBAM exposure as their suppliers' production locations encounter the tariff.
+**Disclosure rules have been scaled back since 2025; check scope before sizing any compliance work.** As of December 2026 [TO VERIFY current position before quoting to a client]:
+- **CSRD after Omnibus I** (Directive (EU) 2026/470, in force March 2026): mandatory reporting now covers EU companies with more than 1,000 employees **and** more than €450m net turnover (plus large non-EU groups with significant EU turnover). Companies not already reporting start with financial year 2027 (reports in 2028). Member States may relieve "wave 1" companies that reported for FY2024 but fall below the new thresholds. Sector-specific ESRS were dropped and the ESRS are being simplified.
+- **CSDDD after Omnibus I**: scope narrowed to EU companies with more than 5,000 employees and €1.5bn worldwide turnover; application deferred to July 2029; the obligation to *implement* a climate transition plan was removed.
+- **US SEC climate disclosure rule** (adopted March 2024): stayed during litigation, and in March 2025 the SEC voted to stop defending it. Treat it as not in effect. California's SB 253/SB 261 and ISSB-based regimes elsewhere (UK SRS, Australia, Japan and others) are now the more likely drivers.
+
+The practical consequence: fewer companies are *required* to report, but investor, lender and customer requests (especially Scope 3 requests from large customers) keep much of the demand alive. Size the engagement on the client's actual obligations and its customers' requests, not on the 2023 headlines.
+
+The Carbon Border Adjustment Mechanism (CBAM) ran a reporting-only transitional phase from October 2023 and entered its definitive phase on 1 January 2026. CBAM is effectively a carbon tariff: authorised declarants **importing** cement, iron and steel, aluminium, fertilisers, electricity and hydrogen into the EU must surrender CBAM certificates for the embedded emissions of their goods, net of any carbon price already paid at origin (certificate sales for 2026 imports begin in 2027). A 2025 simplification exempts importers below 50 tonnes a year, which takes most small importers out while keeping almost all emissions in scope [TO VERIFY current thresholds]. For a steel producer at 2.0 tCO2/t embodied emissions and a certificate price of €60/tCO2 [ILLUSTRATIVE], the charge is about €120/t before free-allocation phase-down adjustments—a structural cost that cannot be competed away and creates immediate pressure for decarbonization investment in exporting nations. Companies with global supply chains face cascading CBAM exposure as their suppliers' production locations encounter the tariff.
 
 The EU ETS (Emissions Trading System) Phase 4, running 2021-2030, tightens the annual cap by 4.3% per year, with a particular acceleration in 2024-2030. Free allocation to industry declines; auctioning increases. The benchmark-based free allocation for power-intensive, trade-exposed (PITE) industries is set to phase out by 2035. For any European manufacturer or energy-intensive enterprise, the cost of carbon is no longer a distant policy concern—it is a material line item in the capital allocation decision.
 
@@ -756,7 +779,7 @@ Decarbonization creates new ethical obligations in supply chains. Critical miner
 - **Lithium**: concentrated in Chile, Argentina, Bolivia, with water-intensive extraction raising concerns about water depletion in arid regions
 - **Rare earths**: 90% supply from China, with environmental and labor concerns; processing generates radioactive waste
 
-The EU Corporate Sustainability Due Diligence Directive (CSDDD, effective 2024-2025 for large companies) mandates assessment of human rights and environmental impacts in supply chains. Companies must:
+The EU Corporate Sustainability Due Diligence Directive (CSDDD; after Omnibus I it applies from July 2029 to EU companies with more than 5,000 employees and €1.5bn turnover, and equivalent non-EU groups [TO VERIFY]) mandates assessment of human rights and environmental impacts in supply chains. Companies must:
 - Map high-risk suppliers and inputs
 - Conduct due diligence to identify labor and environmental violations
 - Implement remediation if violations are found
@@ -845,7 +868,7 @@ Deliverables:
 - Climate litigation risk assessment (regulatory exposure, shareholder derivative risk, customer claims)
 - Regulatory transition scenario planning (carbon pricing expansion, building/vehicle efficiency standards, supply chain disclosure mandates)
 - Climate lobbying and policy engagement strategy
-- Disclosure risk assessment (TCFD, SEC, CSRD compliance)
+- Disclosure risk assessment (ISSB/IFRS S2 and national adoptions, CSRD where in scope, California SB 253/261)
 
 Fee range: $200K-800K, often combined with law firm advisory
 

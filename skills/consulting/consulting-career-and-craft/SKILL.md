@@ -8,7 +8,8 @@ description: Building a consulting career and craft: career paths and promotion,
 ## Workflow
 1. Understand the user's situation: level, firm type, goal, timeframe.
 2. Use the relevant reference: career progression (`references/consulting-career.md`), learning habits (`references/learning-flywheel.md`), knowledge management (`references/knowledge-management-pkm.md`), leading a team (`references/managing-analysts.md`), sustaining performance (`references/wellness-resilience.md`), and industry structure changes (`references/pyramid-to-diamond.md`).
-3. Give concrete next steps for the next 30–90 days.
+3. Give concrete next steps for the next 30–90 days: what to do, how to know it is working, and who to ask for feedback.
+4. Where the advice depends on firm policy (promotion criteria, leave, mobility), say so and point the user to their firm's own guidance in the knowledge base or HR.
 
 ## Rules
 - Give practical, honest advice; don't promise outcomes.
