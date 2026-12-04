@@ -1,6 +1,6 @@
 # Agile Consultant Skill Suite
 
-**26 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**27 consulting skills for Microsoft Copilot agents**, covering agile transformation, management consulting and the everyday work of a consultant. They plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -17,6 +17,8 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 3. **Zip and upload each skill.** For Microsoft, `SKILL.md` must sit at the root of the zip, **not inside a folder**. Claude needs the opposite. See [docs/install.md](docs/install.md).
 4. **Test** with the recipe's prompts and [docs/evals.md](docs/evals.md).
 
+For engagements that cross specialisms, the [engagement manager](copilot/agents/engagement-manager.md) recipe builds an agent that briefs and combines specialist agents built from the other recipes.
+
 ## The skills
 
 ### Core: for any consultant
@@ -24,6 +26,7 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 | Skill | Use it for | Files |
 |---|---|---|
 | [`client-and-stakeholder-management`](skills/core/client-and-stakeholder-management/SKILL.md) | Stakeholder maps, comms plans, change impact, difficult clients | 10 |
+| [`engagement-manager`](skills/core/engagement-manager/SKILL.md) | Orchestrate specialist agents: workstreams, handoff briefs, integration and QA, engagement log | 4 |
 | [`executive-communication`](skills/core/executive-communication/SKILL.md) | Pyramid principle, exec summaries, storylines, board papers | 12 |
 | [`knowledge-base-first`](skills/core/knowledge-base-first/SKILL.md) | Search your firm's own material first, cite it, flag gaps | 1 |
 | [`proposals-and-commercials`](skills/core/proposals-and-commercials/SKILL.md) | Proposals, RFP responses, SoWs, pricing and scope control | 10 |
@@ -71,12 +74,12 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 
 ```
 skills/
-├── core/          6 skills any consultant uses
+├── core/          7 skills any consultant uses
 ├── agile/         8 agile and transformation skills
 └── consulting/   12 management consulting skills
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
-└── agents/                    5 recipes of up to 8 skills each
+└── agents/                    6 recipes of up to 8 skills each
 docs/              install guide, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
 scripts/           validate_skills.py
