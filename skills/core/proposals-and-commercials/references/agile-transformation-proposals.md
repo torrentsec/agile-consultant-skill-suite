@@ -1,5 +1,7 @@
 # Proposals for agile transformation engagements (first agile-suite version)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 > The full text of the `agile-proposal-builder` skill from the first version of this suite, kept word for word (skill names updated) because it was later merged into this skill. Contains proposal guidance specific to agile and product transformation: why buyers have been burned before, avoiding framework-selling, capability transfer and exit, and a sceptical red-team pass.
 
 # Agile proposal builder

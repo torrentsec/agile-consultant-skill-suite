@@ -1,5 +1,7 @@
 # First-Principles Thinking
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Most business thinking is analogical: "This is like what worked at Company X, so let's do that." First-principles thinking strips away analogies and asks: what do we actually know to be true, and what can we build from there?
 
 It's not always the right tool — sometimes analogy is faster and good enough. But when the problem is genuinely novel, when conventional wisdom has failed, or when you suspect the industry is solving the wrong problem, first principles is the lens that creates breakthrough.

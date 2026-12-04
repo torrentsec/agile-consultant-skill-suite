@@ -1,6 +1,6 @@
 ---
 name: transformation-delivery
-description: Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when the user is setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. For agile ways-of-working transformations, pair with operating-model-designer and agile-metrics-okrs.
+description: Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register or planning implementation. Not for steerco reports (use steering-report-writer) or agile operating model design (use operating-model-designer).
 ---
 
 # Transformation delivery

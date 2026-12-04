@@ -1,5 +1,7 @@
 # Stakeholder Mapping: The Analytical Foundation for Change
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Why This Matters
 
 You've seen it before: a technically perfect recommendation that dies in implementation because someone had the power to block it and didn't care enough to support it. Or worse — someone you thought was neutral torpedoed the deal at the final board meeting.

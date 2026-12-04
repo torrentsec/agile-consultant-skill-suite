@@ -1,5 +1,7 @@
 # Negotiation: A Practical Guide
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 You negotiate constantly as a consultant—with clients over scope, with vendors on contract terms, across functional teams for resources, occasionally on commercial or M&A matters. Negotiation isn't a discrete skill you apply once per engagement; it's embedded in how you manage relationships and project economics.
 
 ## The Premise: Not Zero-Sum

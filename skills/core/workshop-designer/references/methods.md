@@ -1,5 +1,7 @@
 # Facilitation method library
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 | Purpose | Method | Group size | Time | Notes |
 |---|---|---|---|---|
 | Open / check-in | One-word check-in; "What's on top for you?" | any | 5–10 min | Sets equal voice early |

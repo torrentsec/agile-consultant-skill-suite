@@ -1,5 +1,7 @@
 # GenAI Enterprise Strategy: The Principal's Reference
 
+> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Contents
 
 This is a long file. Find the section you need here and read only that section.

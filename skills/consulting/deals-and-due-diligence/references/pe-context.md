@@ -1,5 +1,7 @@
 # Private Equity Consulting: Reference Guide for MBB Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## The PE Operating Model vs. Corporate
 
 **Speed and Pressure**: PE work moves faster—diligence cycles in weeks, not months. Decisions are binary (buy/pass, fix/sell). There's less tolerance for "further analysis" and more comfort with probabilistic thinking. You're not building consensus; you're validating assumptions.

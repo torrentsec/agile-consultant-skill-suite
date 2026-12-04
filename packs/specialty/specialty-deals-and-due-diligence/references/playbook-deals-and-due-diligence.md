@@ -1,6 +1,6 @@
 # Playbook: deals-and-due-diligence
 
-> Use when: M&A and transaction work: private equity context and investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration, and restructuring of distressed companies. Use when the user is working on a deal, a due diligence, a 100-day plan, integration planning, synergy validation, or a turnaround of a distressed business. Not legal, tax or investment advice.
+> Use when: M&A and transaction work: PE investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration and distressed restructuring. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation or a distressed turnaround. Not for famous deal precedents (use corporate-case-library). Not legal, tax or investment advice.
 
 # Deals and due diligence
 

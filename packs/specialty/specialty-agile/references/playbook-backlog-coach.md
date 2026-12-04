@@ -6,6 +6,8 @@
 
 A healthy backlog is short at the top, detailed only where work is imminent, and ordered by value. This skill reviews and improves backlog items and teaches the product owner as it goes — explaining *why* each change helps.
 
+**Firm material first.** Search the connected knowledge sources for your firm's own story-writing standards, definition of ready/done and prioritisation templates, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)). If nothing is found, say so; it may mean no access rather than no material.
+
 ## Workflow
 
 **A. Review stories** (user pastes items)
@@ -29,6 +31,13 @@ Always explain that the method supports judgement, not replaces it.
 
 **E. Backlog health check**
 Size of backlog vs throughput (months of work), age of items, % of items with clear value, ready items for next 1–2 sprints, and items to delete. Recommend a pruning session if the backlog exceeds ~3 months of throughput.
+
+## Output
+- **Story review**: the table in A, one row per item, ready to paste into Excel or a backlog tool.
+- **Rewritten stories**: "As a … I want … so that …", then acceptance criteria as Given / When / Then, then non-functional and control criteria as a checklist.
+- **Splits**: 2–3 options (option | slices | pattern used | trade-off), with the recommended one marked.
+- **Prioritisation**: item | scores per factor | job size | WSJF (or cost of delay / MoSCoW) | rank, plus two lines on where judgement should override the score.
+- **Health check**: measure | value | healthy range | action.
 
 ## Rules
 - Keep the product owner's intent; flag when you've changed meaning.

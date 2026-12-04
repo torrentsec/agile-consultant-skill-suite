@@ -1,5 +1,7 @@
 # Sustainable Performance: Helping Consultants Not Break Down
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 When a consultant talks to you about being exhausted, overwhelmed, or considering leaving — this is active coaching, not information delivery. Your job is to diagnose what's actually happening and help them move, not to recite burnout statistics at them.
 
 The key insight: **most consultants who think they need to leave actually need one of three other things** — a different engagement, a different EM, or a specific skill they haven't built yet (usually scope management or output quality thresholds). Leaving prematurely is common and usually regretted. Help them see the actual problem before making a big decision.

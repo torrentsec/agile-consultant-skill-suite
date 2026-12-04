@@ -1,5 +1,7 @@
 # Research and Interviewing: A Practitioner's Guide
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Expert Interviews
 
 The biggest mistake junior consultants make is turning interviews into interrogations. You're not a journalist. You're not verifying facts. You're trying to understand someone's mental model.

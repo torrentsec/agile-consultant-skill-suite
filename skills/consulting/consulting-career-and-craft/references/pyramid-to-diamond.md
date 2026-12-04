@@ -1,5 +1,7 @@
 # The Pyramid-to-Diamond Shift: Survival Guide for Consulting Careers
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **A Reference for the Consulting Industry's Structural Transformation**
 
 April 2026

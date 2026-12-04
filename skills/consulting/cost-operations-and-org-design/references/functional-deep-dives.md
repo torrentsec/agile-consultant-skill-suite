@@ -1,5 +1,7 @@
 # Functional Deep Dives — Supply Chain, Procurement, IT & HR Transformation
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Each of these functions is a consulting discipline in its own right. This reference gives you the analytical frameworks, diagnostic tools, key metrics, and transformation playbooks to work credibly across all four.
 
 ## Table of Contents

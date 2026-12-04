@@ -1,5 +1,7 @@
 # Structured Verbal Communication
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## The Core Pattern: Answer First
 
 In every spoken response—whether you're answering a partner's question, a client asking for your view, or a CEO pushing back on your recommendation—lead with the answer. Then structure your reasoning. This is the pyramid principle applied to speech.

@@ -1,6 +1,6 @@
 ---
 name: operating-model-designer
-description: Designs target operating models for agile and product-based delivery — team topologies, value streams, release trains, roles, decision rights, funding and governance — including options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies, etc.), org design options or a transition plan. Do not use for a single team's process questions.
+description: Designs target operating models for agile and product-based delivery — team topologies, value streams, release trains, roles, decision rights, funding and governance — with options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies) or a transition plan. Not for cost-led org redesign or spans and layers (use cost-operations-and-org-design) or one team's process (use backlog-coach).
 ---
 
 # Operating model designer

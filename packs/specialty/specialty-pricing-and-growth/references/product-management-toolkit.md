@@ -1,5 +1,7 @@
 # Product Management Toolkit — Teardowns, Frameworks, Interview Patterns
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Operational toolkit for product cases and PM interview prep: an 8-step teardown method, the high-frequency PM frameworks as compact instructional entries, and the recurring interview-round patterns. Use alongside `product-thinking-digital.md` and `case-interview.md`.
 
 ---

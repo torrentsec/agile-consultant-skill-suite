@@ -1,5 +1,7 @@
 # Quantitative Toolkit for Management Consulting
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A sharp 3-4 year MBB consultant's practical guide to the math that shows up on nearly every engagement.
 
 ## 1. Back-of-Envelope Sizing

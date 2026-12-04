@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Data Room Speed-Reading: Signal Extraction Under Time Pressure
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the practitioner methodology for navigating virtual data rooms (VDRs) in M&A due diligence contexts. It is distinct from the due diligence frameworks in `references/deals-and-due-diligence-part-2.md` (section "Source file: due-diligence-deep-dive.md") (which covers what to look for analytically in each workstream) and the red-flag content in that same file (which covers risk classification). This file covers *how to physically work through a data room* — triage logic, sequencing, cross-referencing, gap detection, and team coordination — under typical DD time pressure of 2–6 weeks.
 
 The skill is tacit and almost never formally taught. Most junior analysts enter their first data room and start reading documents in folder order. This is one of the least efficient approaches possible. This file encodes the expert-level sequencing and prioritization logic that experienced DD practitioners use instinctively.
@@ -279,6 +281,8 @@ A document that could affect the deal's viability or terms should never sit in s
 # Source file: mergers-acquisitions-fundamentals.md
 
 # Mergers & Acquisitions Fundamentals: Deal Types, Process, Synergies, and Quantitative Toolkit
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 This file covers the foundational vocabulary and quantitative toolkit for M&A work — deal-type taxonomy, the end-to-end deal process, integration communication sequencing, strategic-integration archetypes, a synergy-prioritization framework, and the three core valuation/deal-mechanics models (DCF, LBO, accretion-dilution analysis). It complements `references/deals-and-due-diligence-part-2.md` (section "Source file: due-diligence-deep-dive.md") (what to look for in a target), `references/deals-and-due-diligence-part-4.md` (section "Source file: synergy-modeling-validation.md") (bottom-up synergy quantification and confidence tiering), and `references/deals-and-due-diligence-part-4.md` (section "Source file: post-merger-integration.md") (IMO structure and 100-day execution) — this file is the entry point that establishes shared vocabulary before those deeper files apply. For worked examples of every concept below applied to real transactions, see the case write-ups in the **corporate-case-library** (`references/playbook-corporate-case-library.md`) skill.
 

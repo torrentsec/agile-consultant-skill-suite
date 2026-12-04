@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Executive Presence for Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Executive presence is not charisma. It's not being tall or having a deep voice. It's the set of signals — verbal, physical, and behavioral — that cause senior people to treat you as a credible peer rather than a junior resource.
 
 In consulting, presence matters more than in most professions because you're often the youngest person in the room, advising people with decades of experience. The gap between being technically right and being believed is closed by presence.
@@ -136,6 +138,8 @@ Stay slow. Slow your speaking pace. Lower your volume slightly. Don't mirror the
 # Source file: micro-skills-executive-presence.md
 
 # The Micro-Skills System: Building Executive Presence Through Daily Habits
+
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
 
 **A Management Consulting Masterclass**
 *The granular, daily habits that build credibility, professional presence, and operational excellence*

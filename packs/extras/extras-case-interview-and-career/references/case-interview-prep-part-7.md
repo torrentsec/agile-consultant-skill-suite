@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Guesstimate Drill Bank — Organised by Method, With the Classic Errors Fixed
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 Thirty-five worked guesstimates, grouped by the **sizing method** each one exercises (Parts A–D) or, for physical and geometric prompts, by the formula that constrains them (Part E), not by topic. Every drill shows the tree, the math, a sanity check against an outside anchor, and, where the "obvious" answer goes wrong, an **Error fixed** callout. Those callouts are the point of this file: most candidates lose guesstimates on a logic slip, not on arithmetic.
 
 Companion to `guesstimation.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack) (technique catalogue), `references/case-interview-prep-part-6.md` (section "Source file: guesstimates-and-frameworks-quantified.md") (worked math, method decision box) and `references/case-interview-prep-part-9.md` (section "Source file: india-guesstimates-and-cases.md") (India benchmark numbers). All figures are `[ILLUSTRATIVE]` structuring assumptions unless marked otherwise. Anchors marked *verify* are order-of-magnitude reference points to refresh before quoting.
@@ -689,6 +691,8 @@ No population and no filters: the constraint is a formula. Clarify the object (i
 # Source file: behavioral-fit-interview.md
 
 # Behavioral & Fit Interview — The Other Half of the Room
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 Case skill wins the case; **fit skill wins the offer.** Consulting and general-management interviews weight the "tell me about a time…" conversation as heavily as the case, because it's where the interviewer judges leadership, drive, teaming, and whether they'd staff you on a stressed client. This file covers how to build and deliver fit answers at the same bar as your structuring.
 

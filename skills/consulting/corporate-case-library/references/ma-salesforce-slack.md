@@ -1,5 +1,7 @@
 # M&A Case Study: Salesforce's Acquisition of Slack
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

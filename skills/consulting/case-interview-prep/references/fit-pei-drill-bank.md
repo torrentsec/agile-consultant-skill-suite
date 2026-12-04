@@ -1,5 +1,7 @@
 # Fit & PEI Drill Bank — Question Universe, Model Skeletons & Self-Scoring
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The **practice companion** to `behavioral-fit-interview.md`. That file teaches the *architecture* of a great fit answer (the story bank, STAR/PARADE/COIN, delivery standards); this one is the **drill ground** — a wide question universe to rehearse against, model story skeletons, worked treatments of the three anchor questions, and a self-score rubric. Distilled from public MBA casebook fit/PEI sections into native form.
 
 Use it when: rehearsing behavioral answers, building or stress-testing a story bank, or coaching someone through "tell me about a time…". Read `behavioral-fit-interview.md` first for the frameworks; come here to drill.

@@ -1,5 +1,7 @@
 # Data Visualization for Consultants
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The chart is not the insight. The insight is the insight. The chart is just the fastest way to transfer it.
 
 ---

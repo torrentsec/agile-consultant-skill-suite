@@ -1,5 +1,7 @@
 # Retrospective formats and health check
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 | Situation | Format | How it works |
 |---|---|---|
 | Default / new team | Start, Stop, Continue | Three columns; quick and familiar |

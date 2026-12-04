@@ -1,6 +1,6 @@
 ---
 name: cost-operations-and-org-design
-description: Cost transformation, operations and organisation design: problem-type playbooks, functional deep dives (procurement, supply chain, IT, HR), cost restructuring, zero-based and spans-and-layers design, decision rights (RAPID, DACI), operating model translation and capability assessment. Use when the user is cutting cost, redesigning an organisation, clarifying decision rights or assessing capabilities. For agile or product operating models, use operating-model-designer.
+description: Cost transformation, operations and organisation design: problem-type playbooks, functional deep dives (procurement, supply chain, IT, HR), cost restructuring, zero-based and spans-and-layers design, decision rights (RAPID, DACI), operating model translation and capability assessment. Use when the user is cutting cost, redesigning an organisation, clarifying decision rights or assessing capabilities. Not for agile or product operating models (use operating-model-designer).
 ---
 
 # Cost, operations and organisation design

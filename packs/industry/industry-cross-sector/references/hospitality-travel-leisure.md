@@ -1,5 +1,7 @@
 # Hospitality, Travel & Leisure: A Principal's Reference
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Contents
 
 This is a long file. Find the section you need here and read only that section.

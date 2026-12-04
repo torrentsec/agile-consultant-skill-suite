@@ -1,5 +1,7 @@
 # Pricing Architecture for Consulting Clients
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers how to analyze, diagnose, and redesign a client's pricing model as a consulting engagement — the methodologies for understanding price realization, identifying structural pricing problems, designing pricing architecture changes, and managing the implementation of pricing strategy shifts. It is distinct from `commercial-dd-market-sizing-shortcuts.md` (in the **quantitative-analysis** skill) (which covers market sizing in a due diligence context) and `consulting-negotiation-fee-anchoring.md` (in the **proposals-and-commercials** skill) (which covers the fee negotiation of the consulting engagement itself). This file covers pricing as a client deliverable — the substantive consulting work of helping a client improve how they price their own products and services.
 
 The operating reality: pricing is the single highest-leverage P&L lever available to most businesses. A 1% improvement in price realization typically produces a 6–8% improvement in operating profit for a typical industrial or consumer goods business — more than a comparable improvement in volume or cost. Despite this, most organizations underinvest in pricing capability relative to other P&L levers, and most pricing engagement work is shallower than the strategic importance of the topic warrants.

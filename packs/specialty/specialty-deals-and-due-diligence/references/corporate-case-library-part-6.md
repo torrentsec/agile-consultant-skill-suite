@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: Mars' Acquisition of Kellanova
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |
@@ -97,6 +99,8 @@ Two things worth carrying forward, distinct from the other cases in this set. Fi
 # Source file: ma-microsoft-activision-blizzard.md
 
 # M&A Case Study: Microsoft's Acquisition of Activision Blizzard
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## Snapshot
 

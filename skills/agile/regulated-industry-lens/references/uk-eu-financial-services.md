@@ -1,5 +1,7 @@
 # UK / EU financial services — implications for agile operating models
 
+> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+
 > Last reviewed: December 2026. Summary for consultants, not legal advice. Verify current requirements with the client's Compliance function and primary sources before relying on them.
 
 | Regime | Who | What it expects (in brief) | Implications for agile design |

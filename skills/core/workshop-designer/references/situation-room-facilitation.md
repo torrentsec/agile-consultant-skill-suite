@@ -1,5 +1,7 @@
 # Situation Room Facilitation: Crisis Decision-Making Under Time Pressure
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the facilitation methodology for high-stakes, time-compressed decision sessions — what practitioners call a "situation room," "war room," or "crisis command" context. It is distinct from `references/workshop-facilitation.md` (which covers planned, structured facilitation in normal operating conditions) and `communication-under-pressure.md` (in the **executive-communication** skill) (which covers individual communication behaviors under stress). This file covers the specific protocols for facilitating a group of senior decision-makers through a consequential decision when time is short, information is incomplete, and the cost of inaction or wrong action is high.
 
 Consultants are frequently asked to run or participate in these sessions — during a regulatory escalation, a deal crisis, an operational failure, a market event, or a transformation decision that has become suddenly urgent. Most are unprepared for the specific demands of this format.

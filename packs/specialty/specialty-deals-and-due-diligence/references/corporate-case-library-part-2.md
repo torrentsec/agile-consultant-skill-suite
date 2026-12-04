@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Governance Failure Case Study: Insider Trading and Front-Running Patterns in India
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | Hindustan Lever–Tata Tea (1998) | Axis Mutual Fund (2022) |
@@ -50,6 +52,8 @@ For anyone structuring information-barrier ("Chinese wall") policies inside a co
 # Source file: gov-kingfisher-willful-default.md
 
 # Governance Failure Case Study: Kingfisher Airlines and Willful Default
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## Snapshot
 

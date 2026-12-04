@@ -1,6 +1,6 @@
 # Playbook: consulting-career-and-craft
 
-> Use when: Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firm structures are changing. Use when the user asks for career advice in consulting, how to develop or manage junior staff, how to organise their knowledge, or how to sustain performance. Not a substitute for professional mental-health support.
+> Use when: Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firms are changing. Use when the user asks for consulting career advice, how to develop or manage junior staff, organise their knowledge or sustain performance. Not for recruitment interviews (use case-interview-prep) or coaching a client (use leadership-coaching). Not mental-health support.
 
 # Consulting career and craft
 
@@ -9,6 +9,11 @@
 2. Use the relevant reference: career progression (`references/consulting-career-and-craft-part-1.md` (section "Source file: consulting-career.md")), learning habits (`references/consulting-career-and-craft-part-1.md` (section "Source file: learning-flywheel.md")), knowledge management (`references/consulting-career-and-craft-part-2.md` (section "Source file: knowledge-management-pkm.md")), leading a team (`references/consulting-career-and-craft-part-3.md` (section "Source file: managing-analysts.md")), sustaining performance (`references/consulting-career-and-craft-part-2.md` (section "Source file: wellness-resilience.md")), and industry structure changes (`references/consulting-career-and-craft-part-3.md` (section "Source file: pyramid-to-diamond.md")).
 3. Give concrete next steps for the next 30–90 days: what to do, how to know it is working, and who to ask for feedback.
 4. Where the advice depends on firm policy (promotion criteria, leave, mobility), say so and point the user to their firm's own guidance in the knowledge base or HR.
+
+## Output
+- A short read of the situation (two or three sentences).
+- A 30–90 day plan: action | why | how you'll know it's working | who to ask for feedback.
+- Firm-policy questions to check with their firm or HR, listed separately.
 
 ## Rules
 - Give practical, honest advice; don't promise outcomes.

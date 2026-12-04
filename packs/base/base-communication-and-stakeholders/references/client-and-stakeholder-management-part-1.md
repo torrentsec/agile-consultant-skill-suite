@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Client and Stakeholder Management
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The best analysis in the world fails if you can't get it accepted and acted on. Managing clients and stakeholders is not soft — it's core consulting work.
 
 ---
@@ -135,6 +137,9 @@ Pattern recognition isn't a shortcut to skip diagnosis — it's a tool to genera
 # Source file: tactical-empathy-trust.md
 
 # Tactical Empathy & Trust Architecture
+
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Advanced Soft Skills for Partnership-Track Consultants
 
 ---

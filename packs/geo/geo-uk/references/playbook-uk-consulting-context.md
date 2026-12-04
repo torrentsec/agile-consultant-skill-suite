@@ -1,6 +1,6 @@
 # Playbook: uk-consulting-context
 
-> Use when: UK context for consulting work: UK regulators and law that shape recommendations (corporate governance, fraud, data protection, employment, cyber, AI, competition), UK public-sector procurement, business cases and assurance (Procurement Act 2023, social value, Green Book five case model, NISTA gate reviews), and UK conventions for writing and numbers. Use when the client, the work or the audience is in the UK, or when the user asks what UK rules or norms apply. Not legal advice.
+> Use when: UK context for consulting work: UK regulators and law that shape recommendations (governance, fraud, data protection, employment, cyber, AI, competition), UK public-sector procurement, business cases and assurance (Procurement Act 2023, social value, Green Book five case model, NISTA gate reviews), and UK writing and number conventions. Use when the client, work or audience is in the UK. Not for UK/EU financial-services regulation of agile models (use regulated-industry-lens). Not legal advice.
 
 # UK consulting context
 
@@ -21,9 +21,14 @@ Use this skill to make advice fit the UK: the right regulators, the right legal 
 4. **Public-sector work** (`references/uk-public-sector.md`): frame investment in the Green Book five case model, align with NISTA gate reviews for major projects, and follow the Procurement Act 2023 for buying, including social value.
 5. **Flag what must be confirmed**: anything legal, any threshold or date, and anything marked `[TO VERIFY]` in the references.
 
+## Output
+- **UK check table**: area | trigger or rule | applies? (yes / no / check) | what it changes in the recommendation | who must confirm | source and review date.
+- **Public-sector case framing** (if relevant): the five cases (strategic, economic, commercial, financial, management) with what the client must evidence for each, and the gate review it must pass.
+- Apply UK conventions to the whole output, not only to the table.
+
 ## Rules
 - Not legal, tax or employment-law advice: flag where the client's lawyers, HR or procurement team must confirm.
-- UK rules move: the references were last reviewed in December 2026. Check dates and thresholds against GOV.UK or legislation.gov.uk before quoting them to a client.
+- UK rules move: give the **Last reviewed** date at the top of the reference file you used. Check dates and thresholds against GOV.UK or legislation.gov.uk before quoting them to a client.
 - Don't assume EU rules apply in the UK after Brexit, or that UK rules apply to the client's EU operations.
 
 ## Reference files

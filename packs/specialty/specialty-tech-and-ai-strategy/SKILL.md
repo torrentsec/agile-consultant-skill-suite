@@ -1,6 +1,6 @@
 ---
 name: specialty-tech-and-ai-strategy
-description: Technology, AI and digital strategy: GenAI use-case prioritisation and scaling, AI operating models and governance, 2025-26 adoption benchmarks, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use for AI or digital strategy, use-case portfolios, AI governance or choosing a technology vendor. Specialty layer: add to the three base packs.
+description: Technology, AI and digital strategy: GenAI use-case prioritisation and scaling, AI operating models and governance, current adoption benchmarks, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use for AI or digital strategy, use-case portfolios, AI governance or choosing a technology vendor. Specialty layer: add to the three base packs.
 ---
 
 # Specialty pack: technology and AI strategy

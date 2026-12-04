@@ -1,5 +1,7 @@
 # M&A Case Study: Microsoft's Acquisition of Activision Blizzard
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

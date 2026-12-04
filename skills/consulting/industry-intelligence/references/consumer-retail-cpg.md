@@ -1,5 +1,7 @@
 # Consumer, Retail & CPG: Industry Economics & Consulting Framework
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## I. Industry Economics & Margin Structure
 
 ### Traditional Retail Model

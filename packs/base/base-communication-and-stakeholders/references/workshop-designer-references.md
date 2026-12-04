@@ -16,6 +16,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # Facilitation method library
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 | Purpose | Method | Group size | Time | Notes |
 |---|---|---|---|---|
 | Open / check-in | One-word check-in; "What's on top for you?" | any | 5–10 min | Sets equal voice early |
@@ -44,6 +46,8 @@ Energy guide: high-energy = standing, pairs, movement; low-energy = plenary pres
 # Source file: workshop-facilitation.md
 
 # Workshop Facilitation Reference
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 *For the working session leader. Not theory—just what works.*
 
@@ -206,6 +210,8 @@ If you're missing any of these, you're not ready yet.
 # Source file: situation-room-facilitation.md
 
 # Situation Room Facilitation: Crisis Decision-Making Under Time Pressure
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 This file covers the facilitation methodology for high-stakes, time-compressed decision sessions — what practitioners call a "situation room," "war room," or "crisis command" context. It is distinct from `references/workshop-designer-references.md` (section "Source file: workshop-facilitation.md") (which covers planned, structured facilitation in normal operating conditions) and `references/executive-communication-part-3.md` (section "Source file: communication-under-pressure.md") (which covers individual communication behaviors under stress). This file covers the specific protocols for facilitating a group of senior decision-makers through a consequential decision when time is short, information is incomplete, and the cost of inaction or wrong action is high.
 

@@ -1,5 +1,7 @@
 # Case Bank — Interview Classics (Practice Menu + Worked Exemplars)
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A curated bank of the **classic interview-case archetypes** that recur across published MBA casebooks and firm prep materials — re-engineered into native structure and rewritten in this skill's own voice. This is the *interview-flavoured* companion to `case-bank-worked.md` (compact sector drills) and `practice-cases-quantified.md` (a few full-length, deeply worked cases). Where those emphasise real-world business texture, this file preserves the **feel of a live interview case** — the evocative one-line prompt, the firm's house style, the single exhibit, the "so what" at the end.
 
 **Sourcing & taste.** Case names and sectors are kept deliberately vivid (Army Hotel, Burger Palace, Elena's Electronics, Knight Perfumes) because that flavour is the point — a bland "Company X in Industry Y" teaches nothing about reading a real prompt. Firm-style tags (McKinsey-style, BCG-style, Bain-style, etc.) are kept as *descriptors of interview format and difficulty*, not claims of affiliation. All figures are **[ILLUSTRATIVE]** — demonstrative anchors, not real data. Nothing here is proprietary firm IP; these are widely-circulated public archetypes distilled into original worked form.

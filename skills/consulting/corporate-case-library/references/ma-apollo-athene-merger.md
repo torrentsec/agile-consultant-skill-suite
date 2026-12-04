@@ -1,5 +1,7 @@
 # M&A Case Study: Apollo's Merger with Athene Holdings
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

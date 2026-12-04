@@ -1,5 +1,7 @@
 # Public Sector, Government & Defense Consulting
 
+> **Last reviewed:** 2026-12, partial (USAID closure, international development buyers checked). Check other dated figures and rules before quoting them to a client.
+
 **Audience:** Directors and Principals (9–13 years experience) leading or staffing GovCon, defense modernization, civilian agency transformation, and international development engagements.
 
 ---

@@ -1,5 +1,7 @@
 # Story splitting patterns
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 | Pattern | Split by | Example |
 |---|---|---|
 | Workflow steps | Steps in a user journey | Apply for loan → (1) enter details, (2) upload documents, (3) submit |

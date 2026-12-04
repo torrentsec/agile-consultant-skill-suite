@@ -1,5 +1,7 @@
 # Question bank for agile leadership coaching
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **Leading through intent and decentralised decisions**
 - Which decisions that come to you could a team make with the right information?
 - What would you need to see to trust them with it?

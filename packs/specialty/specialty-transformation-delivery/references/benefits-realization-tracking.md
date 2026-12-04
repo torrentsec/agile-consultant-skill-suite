@@ -1,5 +1,7 @@
 # Benefits Realization Tracking
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file covers the operational discipline of tracking whether transformation and program value is actually being captured after implementation begins. It is distinct from `value-creation-measurement.md` (from the proposals-and-commercials skill; in the **base-engagement-essentials** pack) (which covers how to quantify and communicate the value consulting work creates) and `references/implementation-pmo.md` (which covers program governance and milestone tracking). This file covers the specific question that most programs fail to answer: *are the benefits we promised actually landing in the P&L, and if not, why not?*
 
 Benefits realization tracking is the discipline that closes the loop between the business case and the bottom line. Without it, transformation programs declare success at go-live and walk away from 30–50% of the value they modeled.

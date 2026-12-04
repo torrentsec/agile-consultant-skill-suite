@@ -1,5 +1,7 @@
 # Engagement Management
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The quality of the work isn't enough. Engagements fail because of poor scoping, misaligned expectations, scope creep, or a team that's working hard on the wrong things. This is the operational discipline that makes great work actually land.
 
 ---

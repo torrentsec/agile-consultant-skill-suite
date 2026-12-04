@@ -1,5 +1,7 @@
 # Status / steering report template
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 **[Programme] — status report, [period]**
 **Overall: [RAG] [trend]** — [one-sentence headline]
 

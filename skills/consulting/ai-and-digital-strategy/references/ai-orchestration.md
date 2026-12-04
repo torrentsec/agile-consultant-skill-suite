@@ -1,5 +1,7 @@
 # AI Orchestration for Management Consultants
 
+> **Last reviewed:** 2026-12, partial (EU AI Act dates, AI data-exfiltration controls checked). Check other dated figures and rules before quoting them to a client.
+
 **A Practitioner Reference for Leading AI-Enabled Transformations**
 
 ---

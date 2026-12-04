@@ -1,5 +1,7 @@
 # Consulting-Grade Deliverables & Executive Communication
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This reference covers how to build the outputs that MBB consultants are known for: crisp decks, powerful memos, and communication that drives action.
 
 ## Table of Contents

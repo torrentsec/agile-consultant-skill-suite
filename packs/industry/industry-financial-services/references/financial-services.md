@@ -1,5 +1,7 @@
 # Financial Services Consulting Reference
 
+> **Last reviewed:** 2026-12, partial (Basel IV / 3.1, PSD3 and PSR checked). Check other dated figures and rules before quoting them to a client.
+
 ## 1. Banking Sector Economics
 
 ### Core Performance Metrics

@@ -1,6 +1,6 @@
 ---
 name: knowledge-base-first
-description: Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill in this suite needs source material. Do not use for purely conversational questions that need no firm material.
+description: Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill needs firm material. Not for public real-world precedents (use corporate-case-library) or conversational questions that need no firm material.
 ---
 
 # Knowledge base first

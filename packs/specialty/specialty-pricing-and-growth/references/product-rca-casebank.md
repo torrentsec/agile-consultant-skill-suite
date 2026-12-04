@@ -1,5 +1,7 @@
 # Product Root-Cause Casebank — The Metric-Drop Protocol + 8 Worked Diagnoses
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 "Metric X dropped Y% — why?" is the most common product/analyst interview prompt and the most common real-world fire drill. This file gives a **repeatable 5-gate protocol** and **eight worked cases**. Each case is chosen to teach a different root-cause archetype: a promotion change, a payment-policy change, a UI plus incentive change, an environmental handover failure, a partner outage, a multi-cause slow decline, a rights or content loss, and a segment-level adoption decay.
 
 Companion to `india-pm-cases.md` (from the case-interview-prep skill; in the **extras-case-interview-and-career** pack), which holds the generic internal/external/measurement tree, and `references/product-management-toolkit.md`, which covers the AARRR/HEART metric frameworks. For experiment readouts after a fix, see `stats-and-capital-budgeting-primer.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack).

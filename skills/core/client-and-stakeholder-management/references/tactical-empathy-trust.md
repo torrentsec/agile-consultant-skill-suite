@@ -1,4 +1,7 @@
 # Tactical Empathy & Trust Architecture
+
+> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Advanced Soft Skills for Partnership-Track Consultants
 
 ---

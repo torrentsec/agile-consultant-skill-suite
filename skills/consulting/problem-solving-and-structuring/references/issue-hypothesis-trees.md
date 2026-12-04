@@ -1,5 +1,7 @@
 # Issue Trees & Hypothesis Trees
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 The single most important analytical tool in consulting. Everything else — frameworks, analyses, decks — is downstream of the tree. If your tree is wrong, your work is wrong.
 
 ---

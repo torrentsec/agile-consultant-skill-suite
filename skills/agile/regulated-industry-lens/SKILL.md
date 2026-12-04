@@ -1,6 +1,6 @@
 ---
 name: regulated-industry-lens
-description: Stress-tests agile operating models and delivery governance against regulatory and control expectations in regulated industries (UK/EU financial services in depth), and designs risk-and-control integration for agile delivery. Use when designing or reviewing an agile model for a bank, insurer or other regulated client, or when the user mentions accountability regimes, operational resilience, outsourcing, model risk, consumer outcomes, audit or getting Risk comfortable. Not legal advice.
+description: Stress-tests agile operating models and delivery governance against regulatory and control expectations in regulated industries (UK/EU financial services in depth). Use when designing or reviewing an agile model for a bank, insurer or other regulated client, or when the user mentions accountability regimes, operational resilience, outsourcing, model risk, consumer outcomes or getting Risk comfortable. Not legal advice. Not for sector benchmarks (use industry-intelligence).
 ---
 
 # Regulated industry lens

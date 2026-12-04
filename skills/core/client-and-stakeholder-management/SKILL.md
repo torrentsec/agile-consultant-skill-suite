@@ -30,6 +30,13 @@ Most change programmes fail on sponsorship and resistance rather than on method.
 
 For interviews and primary research, use `references/stakeholder-interviewing.md` and `references/research-and-interviewing.md`.
 
+## Output
+- **Stakeholder register** (Excel-ready): the step 2 table, sorted by stance gap among high-influence stakeholders.
+- **Engagement plan**: priority stakeholder | what they need to hear | messenger | channel | ask | next touchpoint.
+- **Change impact assessment**: group | what changes | degree (high/medium/low) | support needed | HR or consultation trigger.
+- **Comms plan**: the step 6 table, in date order.
+- **Slide** (if asked): action title naming the biggest stance gap; influence × interest grid; three priority moves.
+
 ## Rules
 - Write stakeholder assessments as if the stakeholder might read them. Assess positions and interests, not personalities.
 - Keep sensitive personal information about named individuals out of shared documents.

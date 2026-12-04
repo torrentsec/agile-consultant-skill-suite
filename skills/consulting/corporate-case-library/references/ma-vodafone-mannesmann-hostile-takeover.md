@@ -1,5 +1,7 @@
 # M&A Case Study: Vodafone's Hostile Acquisition of Mannesmann
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## Snapshot
 
 | | |

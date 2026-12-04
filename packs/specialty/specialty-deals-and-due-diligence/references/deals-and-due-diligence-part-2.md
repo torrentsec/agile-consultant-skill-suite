@@ -15,6 +15,8 @@ This file combines several reference files. Find the section you need in the tab
 
 # SPA Deal-Terms Benchmarking — What's Market, What's Aggressive, and How It Varies
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 > **When to read this.** You are negotiating, reviewing, or advising on the risk-allocation terms of a private acquisition agreement (SPA/APA), or you need to judge whether a proposed term is "market." This is the negotiation layer that sits on top of execution mechanics (`cross-border-ma-execution.md`) and diligence (`due-diligence-deep-dive.md`). It turns the purchase agreement from a black box into a set of *negotiable risk dials* you can benchmark and prioritise.
 
 A private M&A agreement is, at heart, a **risk-allocation instrument**. Price sets who pays what; the deal terms set *who bears the risk that the target isn't what the seller said it was.* The best negotiators do not argue every clause — they know which three or four dials actually move money and reputation, know the market range for each, and spend their capital there. This file is the map of those dials, the market defaults, and how the defaults shift with deal dynamics (auction vs. bilateral, PE vs. strategic, buyer's vs. seller's market, jurisdiction, and whether warranty insurance is in play).
@@ -205,6 +207,8 @@ You cannot win every point, and trying signals inexperience. Prioritise by *mate
 # Source file: due-diligence-deep-dive.md
 
 # Due Diligence Deep Dive: M&A & Investment Analysis
+
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
 
 ## Contents
 

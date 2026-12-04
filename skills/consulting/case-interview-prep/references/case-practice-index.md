@@ -1,5 +1,7 @@
 # Case Practice Index — Sector × Case Type × Difficulty
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 A single index over every practice case and drill in the skill, so a coach — or the agent running a self-study loop — can pick the *next* case deliberately instead of reading a bank front to back. Every row points at material that already exists elsewhere in `references/`; nothing here is a new case.
 
 Three things this index is for:

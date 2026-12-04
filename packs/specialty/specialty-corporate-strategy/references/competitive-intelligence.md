@@ -1,5 +1,7 @@
 # Competitive Intelligence: The Real Game
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 ## What This Actually Is
 
 You land on an engagement. Your client says, "We need to understand our competitive landscape." What they mean is: *I'm nervous about what's happening to my business and I don't know who to be nervous about.*

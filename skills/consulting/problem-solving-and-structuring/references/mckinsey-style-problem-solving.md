@@ -1,5 +1,7 @@
 # McKinsey-Style Problem Solving — Operational Methodology
 
+> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+
 This file provides the operational mechanics of structured problem solving as practiced at top-tier consulting firms — not the concept, but the *how*. Use it to run a real engagement, coach a team, or practice the discipline on a live problem.
 
 This file works in close partnership with `references/frameworks.md` (which frameworks to use) and `references/issue-hypothesis-trees.md` (how to decompose a problem). This file covers the *process* that connects those tools into a coherent engagement sequence.
