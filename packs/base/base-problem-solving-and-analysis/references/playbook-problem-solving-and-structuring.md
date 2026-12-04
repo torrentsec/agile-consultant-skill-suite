@@ -6,7 +6,7 @@
 
 Every output should pass three tests: **So what?** (the insight, not the data), **Why so?** (the evidence), **Now what?** (what the client should do).
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)).
 
 ## Workflow
 
@@ -48,7 +48,7 @@ Open a file only when the task needs it.
 
 | When | Read |
 |---|---|
-| Need a framework for structuring a problem; The 4P marketing mix for a launch or commercial plan, and the 4A customer-access lens (availability, affordability, acceptability, awareness) for reach questions in low-penetration or rural markets | `references/problem-solving-and-structuring-part-1.md` (section "Source file: frameworks.md") |
+| Choosing a framework, including the 4P marketing mix and the 4A customer-access lens | `references/problem-solving-and-structuring-part-1.md` (section "Source file: frameworks.md") |
 | Doing structured problem-solving or hypothesis work | `references/problem-solving-and-structuring-part-1.md` (section "Source file: problem-solving.md") |
 | McKinsey 7-step methodology, checklists, emerging storyline, Day 1 Answer | `references/problem-solving-and-structuring-part-2.md` (section "Source file: mckinsey-style-problem-solving.md") |
 | Issue trees, MECE mechanics, decomposition methods | `references/problem-solving-and-structuring-part-2.md` (section "Source file: issue-hypothesis-trees.md") |
@@ -58,7 +58,7 @@ Open a file only when the task needs it.
 | Kill-the-hypothesis discipline, pre-mortem for hypotheses, steelman alternatives, assumption ladder | `references/problem-solving-and-structuring-part-4.md` (section "Source file: hypothesis-invalidation-discipline.md") |
 | Cross-industry pattern transfer methodology | `references/problem-solving-and-structuring-part-5.md` (section "Source file: cross-industry-pattern-recognition.md") |
 | Universal business analysis, 5 decoding questions | `references/problem-solving-and-structuring-part-5.md` (section "Source file: universal-business-analysis.md") |
-| Running a full six-stage engagement backbone on a big decision (market entry, turnaround, major investment); Reframing a vague brief into one decision-oriented question; MECE situation assessment; auditing load-bearing assumptions; Mapping a market/value chain, predicting competitor moves, JTBD segmentation, or profit-pool migration; Generating genuinely distinct strategic options, value-based pricing architecture, a CFO-proof business case, or a 9-box/Three-Horizons portfolio review; Turning a choice into an operating model, a prioritised initiative shortlist, or a phased roadmap with a concrete first 90 days; Building a risk register with mitigations + contingencies, war-gaming against an adversarial rival, or a north-star KPI tree; Stakeholder power/interest alignment, a Pyramid Principle narrative, or a one-page decision memo with hostile Q&A | `references/problem-solving-and-structuring-part-6.md` (section "Source file: strategy-operating-system.md") |
+| A big decision end to end (market entry, turnaround, major investment): the six-stage backbone, from reframing the question to options, business case, roadmap, risk and the decision memo | `references/problem-solving-and-structuring-part-6.md` (section "Source file: strategy-operating-system.md") |
 | Decision-making under uncertainty, expected value, 70% rule | `references/problem-solving-and-structuring-part-6.md` (section "Source file: decision-making-under-uncertainty.md") |
 | Converting findings into decisions; decision log, action plan, resistance map, from-to behavior spec | `references/problem-solving-and-structuring-part-7.md` (section "Source file: insight-to-action-translation.md") |
 | Full original consulting operating model: identity and standards, five markers of elite consulting, stress absorber principle, demand archetypes (Step 0), detailed steps 1–7, communication standards, heuristics and original routing tables | `references/problem-solving-and-structuring-part-7.md` (section "Source file: consulting-operating-model.md") |

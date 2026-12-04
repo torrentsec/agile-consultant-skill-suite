@@ -43,7 +43,7 @@ Quantify through: (a) cycle time reduction in high-frequency decisions; (b) redu
 ## Archetype 2: Sustainable Ops, Green Megaprojects & Supply Chains
 
 ### Where it shows up
-Manufacturing, Energy & Utilities, Consumer/Retail/CPG, Infrastructure, Industrials. Triggered by CSRD reporting deadlines, Scope 3 emissions pressure from customers, IRA tax credit monetization opportunities, or major capital programs (green hydrogen, offshore wind, EV manufacturing) that need project delivery capability.
+Manufacturing, Energy & Utilities, Consumer/Retail/CPG, Infrastructure, Industrials. Triggered by disclosure obligations (CSRD for the largest EU groups after the 2026 Omnibus, ISSB-based national rules, California SB 253/261), Scope 3 emissions pressure from customers, the remaining US clean-energy tax credits (many were cut back or phased out by the 2025 One Big Beautiful Bill Act), or major capital programs (green hydrogen, offshore wind, EV manufacturing) that need project delivery capability.
 
 ### What the project actually looks like
 Two flavors that often run in parallel:
@@ -52,7 +52,7 @@ Two flavors that often run in parallel:
 - Scope 1/2/3 inventory and hotspot analysis
 - Science-Based Targets (SBTi) commitment and pathway design
 - Marginal Abatement Cost (MAC) curve to prioritize interventions
-- CSRD/SEC/TCFD disclosure architecture and data infrastructure
+- CSRD/ISSB disclosure architecture and data infrastructure
 - Internal carbon pricing design to influence capex decisions
 - Supply chain decarbonization: Scope 3 supplier engagement, green procurement criteria, logistics optimization using GenAI
 
@@ -64,7 +64,7 @@ Two flavors that often run in parallel:
 - Financing structures: green bonds, blended finance, PPP
 
 ### Key hypotheses to test on Day 1
-1. Is the urgency regulatory (CSRD deadline) or commercial (customer/investor ESG requirements)?
+1. Is the urgency regulatory (is the client still in CSRD scope after the 2026 Omnibus? which ISSB-based rules apply?) or commercial (customer/investor ESG requirements)?
 2. Does the client have the internal project delivery capability for their green capex ambitions, or are they systematically under-resourced?
 3. Is Scope 3 the dominant emissions source? If so, the real program is supplier transformation, not internal operations.
 
@@ -74,7 +74,7 @@ Two flavors that often run in parallel:
 - Green megaprojects replicating the dysfunctions of conventional megaprojects (cost overruns, schedule slippage) because the PMO was designed for steady-state operations, not capital transformation.
 
 ### Value levers
-(a) CSRD/regulatory penalty avoidance; (b) IRA/green incentive capture (quantify $/tonne CO₂ and total program value); (c) Supply chain cost reduction from logistics and energy optimization; (d) Customer retention value from ESG credentialing; (e) Green premium improvement on financing cost.
+(a) CSRD/regulatory penalty avoidance; (b) green incentive capture (check which US credits survived the 2025 OBBBA and their construction-start deadlines) (quantify $/tonne CO₂ and total program value); (c) Supply chain cost reduction from logistics and energy optimization; (d) Customer retention value from ESG credentialing; (e) Green premium improvement on financing cost.
 
 ### Cross-references
 `references/esg-sustainability.md` | `references/climate-netzero-implementation.md` | `implementation-pmo.md` (from the transformation-delivery skill; in the **specialty-transformation-delivery** pack) | `industrial-manufacturing.md` (from the industry-intelligence skill; in the **industry-cross-sector** pack) | `energy-resources-utilities.md` (from the industry-intelligence skill; in the **industry-cross-sector** pack) | `erm-quantitative-risk.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack)

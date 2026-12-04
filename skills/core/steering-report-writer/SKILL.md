@@ -7,7 +7,7 @@ description: Writes steering committee packs, weekly/monthly status reports, spo
 
 Senior stakeholders read status reports to answer three questions: *Are we on track? What do you need from me? What should I worry about?* This skill answers them in that order, on one page where possible.
 
-First run **knowledge-base-first** for the firm's or client's reporting template. If one exists, use its structure; otherwise use `references/template.md`.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first**) for the firm's or client's reporting template. If one exists, use its structure; otherwise use `references/template.md`.
 
 ## Inputs (ask only for what's missing)
 - Reporting period and audience (steerco, sponsor, programme board, team)

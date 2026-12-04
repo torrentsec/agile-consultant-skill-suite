@@ -34,9 +34,10 @@
 - Often more receptive to innovation pilots and capability-building engagements
 
 **International Development**
-- Governed by bilateral donor rules (e.g., USAID ADS, World Bank procurement framework)
+- Governed by bilateral donor rules (e.g. US State Department foreign-assistance rules, FCDO, World Bank procurement framework)
 - Longer timelines; emphasis on local capacity building and sustainability
-- Key buyers: USAID, State Department, World Bank, regional development banks, UN agencies
+- Key buyers: World Bank, regional development banks, UN agencies, European and Gulf bilateral donors, philanthropic foundations, and the US State Department (which absorbed USAID's remaining programmes in July 2025)
+- **Market shift:** US foreign-assistance spending was cut sharply in 2025 and many USAID contracts were terminated, while several European donors (including the UK) also cut aid budgets. Expect a smaller, more competitive market weighted towards multilaterals and foundations [TO VERIFY current funding levels].
 
 ---
 
@@ -264,7 +265,7 @@
 
 ### International Development
 
-**Primary Buyers:** USAID, State Department, World Bank, Asian Development Bank, African Development Bank, UN agencies (UNHCR, WFP, WHO), bilateral donors (UK's FCDO, Germany's GIZ, Canada's IDRC)
+**Primary Buyers:** World Bank, US State Department (successor to most remaining USAID programmes since July 2025; much reduced), Asian Development Bank, African Development Bank, UN agencies (UNHCR, WFP, WHO), bilateral donors (UK's FCDO, Germany's GIZ, Canada's IDRC)
 
 **Consulting Themes:**
 - **Fragile States:** Governance strengthening, conflict sensitivity, institution-building in post-conflict environments
@@ -277,12 +278,12 @@
 **Key Constraints:**
 - Sustainability imperative: Consulting must build local capacity, not create dependency on external consultants
 - Local context complexity: Must navigate political economy, informal institutions, cultural norms
-- Donor compliance: USAID ADS Manual, World Bank fiduciary standards, anti-corruption rules (Foreign Corrupt Practices Act) add overhead
+- Donor compliance: donor-specific rules (US State Department, FCDO, EU), World Bank fiduciary standards, anti-corruption rules (Foreign Corrupt Practices Act) add overhead
 - Procurement cycles: 3–6 month proposal cycles; 6–12 month contract negotiation; payment delays common
 
 **Typical Engagement Size:** $500k–$3M per year
 
-**Go-to-Market:** Through USAID BPA (Blanket Purchase Agreement) vehicles or World Bank framework contracts; relationship-based
+**Go-to-Market:** Through multilateral framework contracts (World Bank, ADB, AfDB, EU) and bilateral donor frameworks; relationship-based. Former USAID vehicles (IDIQs, BPAs) were largely terminated in 2025; check what remains before pursuing.
 
 ---
 

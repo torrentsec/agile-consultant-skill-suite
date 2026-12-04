@@ -26,21 +26,23 @@ This pack bundles 3 skills as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/firm-profile.md` | firm-profile.md (from knowledge-base-first) |
-| `references/proposal-structure-and-phasing.md` | proposal-structure-and-phasing.md (from proposals-and-commercials) |
-| `references/business-development.md` | business-development.md (from proposals-and-commercials) |
-| `references/proposal-writing.md` | proposal-writing.md (from proposals-and-commercials) |
-| `references/commercial-contracting.md` | commercial-contracting.md (from proposals-and-commercials) |
-| `references/negotiations.md` | negotiations.md (from proposals-and-commercials) |
-| `references/negotiation-practitioner.md` | negotiation-practitioner.md (from proposals-and-commercials) |
-| `references/consulting-negotiation-fee-anchoring.md` | consulting-negotiation-fee-anchoring.md (from proposals-and-commercials) |
-| `references/scope-creep-advanced-governance.md` | scope-creep-advanced-governance.md (from proposals-and-commercials) |
-| `references/engagement-management.md` | engagement-management.md (from proposals-and-commercials) |
-| `references/value-creation-measurement.md` | value-creation-measurement.md (from proposals-and-commercials) |
-| `references/agile-transformation-proposals.md` | agile-transformation-proposals.md (from proposals-and-commercials) |
-| `references/template.md` | template.md (from steering-report-writer) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/firm-profile.md` | firm-profile.md (from knowledge-base-first) | Firm profile — fill this in for your organisation |
+| `references/proposal-structure-and-phasing.md` | proposal-structure-and-phasing.md (from proposals-and-commercials) | Standard proposal outline, phasing patterns for transformation engagements, team shapes, assumptions to state |
+| `references/business-development.md` | business-development.md (from proposals-and-commercials) | Consulting BD, proposals, SOWs, pricing engagements |
+| `references/proposal-writing.md` | proposal-writing.md (from proposals-and-commercials) | Proposal writing, scoping, fee structures, common mistakes |
+| `references/commercial-contracting.md` | commercial-contracting.md (from proposals-and-commercials) | SOW drafting, pricing models, commercial risk, contracting |
+| `references/negotiations.md` | negotiations.md (from proposals-and-commercials) | Negotiations, BATNA, deal terms, M&A terms |
+| `references/negotiation-practitioner.md` | negotiation-practitioner.md (from proposals-and-commercials) | Negotiation how-to, anchoring, tradeoffs, when to walk |
+| `references/consulting-negotiation-fee-anchoring.md` | consulting-negotiation-fee-anchoring.md (from proposals-and-commercials) | Fee structuring, anchoring number, scope bundling, concession sequence, rate protection on renewals |
+| `references/scope-creep-advanced-governance.md` | scope-creep-advanced-governance.md (from proposals-and-commercials) | Mid-engagement scope management, change order triggers, fee conversation scripts, expectation resets |
+| `references/engagement-management.md` | engagement-management.md (from proposals-and-commercials) | Engagement management, scoping, workplan, scope creep |
+| `references/value-creation-measurement.md` | value-creation-measurement.md (from proposals-and-commercials) | Value creation measurement, definite vs derived value, ROI |
+| `references/agile-transformation-proposals.md` | agile-transformation-proposals.md (from proposals-and-commercials) | Proposal guidance specific to agile and product transformation engagements |
+| `references/template.md` | template.md (from steering-report-writer) | Status / steering report template |
 
 ## Layers
 

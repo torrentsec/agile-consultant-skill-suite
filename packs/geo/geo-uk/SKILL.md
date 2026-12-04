@@ -24,11 +24,13 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/uk-conventions.md` | uk-conventions.md (from uk-consulting-context) |
-| `references/uk-regulation-and-law.md` | uk-regulation-and-law.md (from uk-consulting-context) |
-| `references/uk-public-sector.md` | uk-public-sector.md (from uk-consulting-context) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/uk-conventions.md` | uk-conventions.md (from uk-consulting-context) | Spelling, dates, currency, VAT, financial years, UK terms |
+| `references/uk-regulation-and-law.md` | uk-regulation-and-law.md (from uk-consulting-context) | Governance, fraud, data protection, employment, cyber, AI, competition and contractor rules |
+| `references/uk-public-sector.md` | uk-public-sector.md (from uk-consulting-context) | Public procurement, social value, business cases, gate reviews, digital standards |
 
 ## Layers
 

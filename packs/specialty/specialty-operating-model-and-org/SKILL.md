@@ -25,17 +25,19 @@ This pack bundles 2 skills as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/tom-dimensions.md` | tom-dimensions.md (from operating-model-designer) |
-| `references/problem-playbooks.md` | problem-playbooks.md (from cost-operations-and-org-design) |
-| `references/functional-deep-dives.md` | functional-deep-dives.md (from cost-operations-and-org-design) |
-| `references/cost-restructuring-anatomy.md` | cost-restructuring-anatomy.md (from cost-operations-and-org-design) |
-| `references/zero-based-org-design.md` | zero-based-org-design.md (from cost-operations-and-org-design) |
-| `references/org-design-workforce.md` | org-design-workforce.md (from cost-operations-and-org-design) |
-| `references/decision-rights-architecture.md` | decision-rights-architecture.md (from cost-operations-and-org-design) |
-| `references/operating-model-translation.md` | operating-model-translation.md (from cost-operations-and-org-design) |
-| `references/capability-assessment-talent.md` | capability-assessment-talent.md (from cost-operations-and-org-design) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/tom-dimensions.md` | tom-dimensions.md (from operating-model-designer) | TOM design prompts |
+| `references/problem-playbooks.md` | problem-playbooks.md (from cost-operations-and-org-design) | Cost transformation, growth, org design, turnaround, etc. |
+| `references/functional-deep-dives.md` | functional-deep-dives.md (from cost-operations-and-org-design) | Supply chain, procurement, IT/HR transformation |
+| `references/cost-restructuring-anatomy.md` | cost-restructuring-anatomy.md (from cost-operations-and-org-design) | Cost restructuring: cost anatomy, P&L-to-driver diagnostic, bottom-up savings with confidence tiers, phasing, one-off costs, savings tracking |
+| `references/zero-based-org-design.md` | zero-based-org-design.md (from cost-operations-and-org-design) | Clean-sheet (zero-based) organisation design for post-merger, carve-out or transformation |
+| `references/org-design-workforce.md` | org-design-workforce.md (from cost-operations-and-org-design) | Organisation design and strategic workforce planning: Star model, 7-S, spans and layers, skills-based organisation, AI workforce impact |
+| `references/decision-rights-architecture.md` | decision-rights-architecture.md (from cost-operations-and-org-design) | Decision rights: RAPID, DARE and DACI, decision inventory workshop, broken patterns, escalation paths |
+| `references/operating-model-translation.md` | operating-model-translation.md (from cost-operations-and-org-design) | Turning a design into a full operating model across six components, and communicating it |
+| `references/capability-assessment-talent.md` | capability-assessment-talent.md (from cost-operations-and-org-design) | Strategy-to-capability translation, Build/Buy/Borrow/Bridge, 3-dimension assessment, capability roadmap |
 
 ## Layers
 

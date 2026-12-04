@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: gov-satyam-accounting-fraud.md, ma-apollo-athene-merger.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: gov-satyam-accounting-fraud.md | Governance: Satyam accounting fraud |
+| Source file: ma-apollo-athene-merger.md | M&A: Apollo and Athene merger |
 
 ---
 

@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: india-guesstimates-and-cases.md, india-pm-cases.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: india-guesstimates-and-cases.md | India-market guesstimates and case drills, with a stated benchmark-number spine |
+| Source file: india-pm-cases.md | PM interview flows — CIRCLES/HEART/RICE as diagrams, product teardowns (India digital products), design/root-cause/improvement patterns |
 
 ---
 
@@ -11,6 +18,23 @@ Contains: india-guesstimates-and-cases.md, india-pm-cases.md. Each section start
 Companion to `references/case-interview-prep-part-6.md` (section "Source file: guesstimates-and-frameworks-quantified.md") and `references/case-interview-prep-part-4.md` (section "Source file: case-bank-worked.md"), tuned to the **Indian market**: worked guesstimates drawn as segment trees, a benchmark-numbers cheat sheet, compact sector snapshots, and case drills A–S (profitability, market entry, pricing, growth, operations and public sector). Every figure here is an **approximate, directional benchmark** for structuring — label anything you compute on top as `[ILLUSTRATIVE]` and sanity-check the arithmetic before presenting.
 
 ---
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- India benchmark numbers (memorize the spine)
+- Worked guesstimate 1 — vehicle license plates in a large state
+- Worked guesstimate 2 — an everyday-object stock (dinner plates)
+- Worked guesstimate 3 — an annual flow (new two-wheeler sales)
+- Worked guesstimate 4 — a daily flow via capacity/route logic (metro ridership)
+- Worked guesstimate 5 — a consumption total (monthly residential electricity)
+- Worked guesstimate 6 — a decision tree (expected value, not a count)
+- Worked guesstimate 7 — a venue-event consumption (cold drinks inside stadiums over a T20 season)
+- Worked guesstimate 8 — a validity-period flow (visas approved per day at one consular post)
+- Worked guesstimate 9 — a subscription market with an ARPU cross-check (prepaid mobile recharge)
+- India sector snapshots (competitive structure at a glance)
+- Case drills (compact worked patterns)
 
 ## India benchmark numbers (memorize the spine)
 

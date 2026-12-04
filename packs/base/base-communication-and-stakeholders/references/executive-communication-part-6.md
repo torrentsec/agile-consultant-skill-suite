@@ -1,6 +1,13 @@
 # Bundled reference files from the executive-communication skill
 
-Contains: executive-presence-senior-room.md, data-visualization.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: executive-presence-senior-room.md | Holding position under C-suite pressure, recovery protocols, reading the room, challenge response |
+| Source file: data-visualization.md | Data visualisation: chart selection and consulting chart standards |
 
 ---
 

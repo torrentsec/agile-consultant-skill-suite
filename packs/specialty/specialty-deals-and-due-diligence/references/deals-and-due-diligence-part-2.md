@@ -1,6 +1,13 @@
 # Bundled reference files from the deals-and-due-diligence skill
 
-Contains: spa-deal-terms-benchmarking.md, due-diligence-deep-dive.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: spa-deal-terms-benchmarking.md | SPA terms: reps and warranties, indemnity caps, baskets and survival, W&I insurance, MAC, locked box vs completion accounts, earn-outs, negotiation priorities |
+| Source file: due-diligence-deep-dive.md | Due diligence by workstream (commercial, operational, financial, technical, ESG), quality of earnings, red flags, PE vs strategic focus, sell-side DD |
 
 ---
 
@@ -198,6 +205,24 @@ You cannot win every point, and trying signals inexperience. Prioritise by *mate
 # Source file: due-diligence-deep-dive.md
 
 # Due Diligence Deep Dive: M&A & Investment Analysis
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- 1. Commercial Due Diligence (CDD) Framework
+- 2. Operational Due Diligence (ODD)
+- 3. Financial Due Diligence (FDD)
+- 4. Technology Due Diligence (TDD)
+- 5. ESG Due Diligence
+- 5.5 Legal, Regulatory & Consents Due Diligence (LDD)
+- 6. Red Flags by Category
+- 7. PE vs. Strategic Acquirer Due Diligence
+- 8. Vendor Due Diligence (VDD)
+- 8.5 Sell-Side (Vendor) Due Diligence: The Seller's View
+- 9. Due Diligence Work Plans & Implementation
+- 10. Due Diligence Costs & Benchmarks
+- Key Takeaways for Practitioners
 
 ## 1. Commercial Due Diligence (CDD) Framework
 

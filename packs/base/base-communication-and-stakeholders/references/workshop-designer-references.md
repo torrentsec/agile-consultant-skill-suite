@@ -1,6 +1,14 @@
 # Bundled reference files from the workshop-designer skill
 
-Contains: methods.md, workshop-facilitation.md, situation-room-facilitation.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: methods.md | Facilitation method library by purpose, group size and time |
+| Source file: workshop-facilitation.md | Workshop facilitation, design, group dynamics |
+| Source file: situation-room-facilitation.md | Crisis decision-making facilitation, 7-phase arc, situation room under time pressure |
 
 ---
 

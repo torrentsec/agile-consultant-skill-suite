@@ -1,6 +1,13 @@
 # Bundled reference files from the problem-solving-and-structuring skill
 
-Contains: mental-models.md, hypothesis-invalidation-discipline.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: mental-models.md | Mental models, cognitive traps, second-order thinking |
+| Source file: hypothesis-invalidation-discipline.md | Kill-the-hypothesis discipline, pre-mortem for hypotheses, steelman alternatives, assumption ladder |
 
 ---
 

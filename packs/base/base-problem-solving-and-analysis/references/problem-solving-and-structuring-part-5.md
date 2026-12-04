@@ -1,6 +1,13 @@
 # Bundled reference files from the problem-solving-and-structuring skill
 
-Contains: cross-industry-pattern-recognition.md, universal-business-analysis.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: cross-industry-pattern-recognition.md | Cross-industry pattern transfer methodology |
+| Source file: universal-business-analysis.md | Universal business analysis, 5 decoding questions |
 
 ---
 

@@ -1,6 +1,12 @@
 # Bundled reference files from the executive-communication skill
 
-Contains: pyramid-writing-quick-guide.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: pyramid-writing-quick-guide.md | Compact pyramid-principle guide with rendering formats (including articles), action-title rules and an editing checklist |
 
 ---
 

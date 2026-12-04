@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: gov-insider-trading-and-front-running-india.md, gov-kingfisher-willful-default.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: gov-insider-trading-and-front-running-india.md | Governance: insider trading and front-running cases in India |
+| Source file: gov-kingfisher-willful-default.md | Governance: Kingfisher Airlines collapse and wilful default |
 
 ---
 

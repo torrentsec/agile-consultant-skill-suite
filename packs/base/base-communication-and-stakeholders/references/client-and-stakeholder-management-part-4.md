@@ -1,6 +1,13 @@
 # Bundled reference files from the client-and-stakeholder-management skill
 
-Contains: expert-networks-primary-research.md, managing-up.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: expert-networks-primary-research.md | Expert Networks & Primary Research — GLG/AlphaSights/Third Bridge/Guidepoint/Dialectica positioning, Inex One aggregator, MNPI compliance, conjoint/MaxDiff/discrete choice surveys, triangulation methodology |
+| Source file: managing-up.md | Managing up, EM relationship, feedback, promotion conversations, unavailable/chaotic managers |
 
 ---
 

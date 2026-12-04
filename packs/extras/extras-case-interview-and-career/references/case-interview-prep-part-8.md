@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: fit-pei-drill-bank.md, case-pattern-library.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: fit-pei-drill-bank.md | Fit and PEI practice: full question universe, model story skeletons, worked answers, 1–4 self-scoring rubric |
+| Source file: case-pattern-library.md | Canonical case archetypes, solution logic, aha insights, failure modes |
 
 ---
 

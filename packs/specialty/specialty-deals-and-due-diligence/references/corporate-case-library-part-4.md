@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: ma-bofa-merrill-lynch.md, ma-broadcom-qualcomm-national-security-block.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: ma-bofa-merrill-lynch.md | M&A: Bank of America's crisis acquisition of Merrill Lynch |
+| Source file: ma-broadcom-qualcomm-national-security-block.md | M&A: Broadcom's bid for Qualcomm, blocked on national-security grounds |
 
 ---
 

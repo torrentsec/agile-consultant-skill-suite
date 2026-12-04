@@ -1,6 +1,13 @@
 # Bundled reference files from the executive-communication skill
 
-Contains: pyramid-principle-and-scqa.md, storylining.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: pyramid-principle-and-scqa.md | SCQA opening, Pyramid mechanics, bad→good examples, Pyramid audit on a draft |
+| Source file: storylining.md | Storylining, SCR, ghost deck, narrative arc, red thread |
 
 ---
 

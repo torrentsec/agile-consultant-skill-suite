@@ -1,6 +1,13 @@
 # Bundled reference files from the executive-communication skill
 
-Contains: structured-verbal-communication.md, communication-under-pressure.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: structured-verbal-communication.md | Structured verbal communication, BLUF, rule of three |
+| Source file: communication-under-pressure.md | Communication under pressure, hostile Q&A, composure |
 
 ---
 

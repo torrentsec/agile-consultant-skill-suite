@@ -1,6 +1,13 @@
 # Bundled reference files from the problem-solving-and-structuring skill
 
-Contains: strategy-operating-system.md, decision-making-under-uncertainty.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: strategy-operating-system.md | A big decision end to end (market entry, turnaround, major investment): the six-stage backbone, from reframing the question to options, business case, roadmap, risk and the decision memo |
+| Source file: decision-making-under-uncertainty.md | Decision-making under uncertainty, expected value, 70% rule |
 
 ---
 
@@ -11,6 +18,22 @@ Contains: strategy-operating-system.md, decision-making-under-uncertainty.md. Ea
 A reusable engagement backbone: twenty modular strategy plays plus one master mode that chains them. Each play is the set of questions a good strategy partner asks, packaged so you run them deliberately rather than from memory. Pull a single play off the shelf when that is all the problem needs; run the full six-stage cycle when the decision is big enough to earn it — a market entry, a turnaround, a bet-the-quarter investment.
 
 This module is an operating layer on top of the rest of the library. Every play ends with a **Connects to** line pointing at the deeper reference files that expand the framework, the math, or the delivery craft. Treat this file as the spine and those files as the muscle.
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- How to run these plays
+- The engagement backbone
+- DIAGNOSE · Problem-Framing Plays (01–03)
+- MAP · Market & Competitive Intelligence Plays (04–07)
+- CHOOSE · Strategic Choice Plays (08–11)
+- EXECUTE · Execution Plays (12–14)
+- GOVERN · Risk & Value Governance Plays (15–17)
+- COMMUNICATE · Executive Communication Plays (18–20)
+- OPERATE · The Reusable Consulting Operating System (21)
+- Five principles that travel
+- Appendix — paste-ready prompts
 
 ## How to run these plays
 
@@ -587,7 +610,7 @@ These carry across every play, and they are the difference between a structured 
 
 ## Appendix — paste-ready prompts
 
-When a user wants to drive a play themselves (paste straight into a fresh chat), these are the self-contained versions. They are the same plays above, phrased as instructions the user gives Claude. Fill the `[brackets]` and paste real context alongside.
+When a user wants to drive a play themselves (paste straight into a fresh chat), these are the self-contained versions. They are the same plays above, phrased as instructions the user gives an AI assistant (Copilot, Claude or similar). Fill the `[brackets]` and paste real context alongside.
 
 **01 · Problem-Framing** — "Act as a strategy partner. Before solving anything, reframe my problem. Situation: `[what is happening and why it is on the agenda]`. (1) Restate the core problem as ONE specific, decision-oriented question. (2) Separate the presenting symptom from the likely root causes. (3) Define scope — what is in, what we are deliberately leaving out. (4) State the decision this must enable, and who makes it. (5) Tell me what would have to be true for this to be the RIGHT problem to solve. Push back if I have framed it too narrowly, too broadly, or as a solution in disguise."
 

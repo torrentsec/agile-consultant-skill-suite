@@ -6,7 +6,7 @@
 
 Helps design a target operating model (TOM) that a client can actually adopt within its constraints — regulation, legacy technology, existing org structure, budget cycles. The output should read as a credible consulting artefact, not a framework brochure.
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) for your firm's operating-model frameworks, prior TOMs and case studies. Use the firm's design dimensions where they exist; otherwise use the default below.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first** (in the **base-engagement-essentials** pack)) for your firm's operating-model frameworks, prior TOMs and case studies. Use the firm's design dimensions where they exist; otherwise use the default below.
 
 ## Default design dimensions
 

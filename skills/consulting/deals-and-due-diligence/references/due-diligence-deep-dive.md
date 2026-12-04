@@ -1,5 +1,23 @@
 # Due Diligence Deep Dive: M&A & Investment Analysis
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- 1. Commercial Due Diligence (CDD) Framework
+- 2. Operational Due Diligence (ODD)
+- 3. Financial Due Diligence (FDD)
+- 4. Technology Due Diligence (TDD)
+- 5. ESG Due Diligence
+- 5.5 Legal, Regulatory & Consents Due Diligence (LDD)
+- 6. Red Flags by Category
+- 7. PE vs. Strategic Acquirer Due Diligence
+- 8. Vendor Due Diligence (VDD)
+- 8.5 Sell-Side (Vendor) Due Diligence: The Seller's View
+- 9. Due Diligence Work Plans & Implementation
+- 10. Due Diligence Costs & Benchmarks
+- Key Takeaways for Practitioners
+
 ## 1. Commercial Due Diligence (CDD) Framework
 
 ### Definition & Scope

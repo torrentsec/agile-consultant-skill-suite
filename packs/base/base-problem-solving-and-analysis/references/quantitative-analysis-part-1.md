@@ -1,6 +1,13 @@
 # Bundled reference files from the quantitative-analysis skill
 
-Contains: tools-and-analysis.md, quantitative-toolkit.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: tools-and-analysis.md | Financial modeling, data analysis, quantitative work |
+| Source file: quantitative-toolkit.md | Back-of-envelope sizing, unit economics, price waterfall |
 
 ---
 

@@ -24,12 +24,14 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/specialist-roster.md` | specialist-roster.md (from engagement-manager) |
-| `references/handoff-brief.md` | handoff-brief.md (from engagement-manager) |
-| `references/integration-and-qa.md` | integration-and-qa.md (from engagement-manager) |
-| `references/engagement-log.md` | engagement-log.md (from engagement-manager) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/specialist-roster.md` | specialist-roster.md (from engagement-manager) | Deciding who owns a workstream; what each specialist needs; common sequences by engagement type |
+| `references/handoff-brief.md` | handoff-brief.md (from engagement-manager) | Writing a brief to a specialist; checking what comes back |
+| `references/integration-and-qa.md` | integration-and-qa.md (from engagement-manager) | Combining outputs, resolving conflicts, final QA before release |
+| `references/engagement-log.md` | engagement-log.md (from engagement-manager) | Opening or updating the engagement log (charter, workstreams, assumptions, decisions, RAID) |
 
 ## Layers
 

@@ -1,6 +1,13 @@
 # Bundled reference files from the quantitative-analysis skill
 
-Contains: process-mining-operational-intelligence.md, erm-quantitative-risk.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: process-mining-operational-intelligence.md | Process mining: event logs, conformance checking, tool landscape, quantifying the financial impact |
+| Source file: erm-quantitative-risk.md | Enterprise and quantitative risk: ISO 31000/COSO, risk taxonomy, Monte Carlo (P10/P50/P90), VaR/CVaR, stress testing |
 
 ---
 

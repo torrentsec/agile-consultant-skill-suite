@@ -4,7 +4,7 @@
 
 # Transformation delivery
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)).
 
 ## Workflow
 1. Define the programme's outcomes and the case for change.
@@ -13,6 +13,11 @@ First run **knowledge-base-first** (in the **base-engagement-essentials** pack) 
 4. Plan implementation in waves with quick wins and a first-100-days plan (`references/implementation-practitioner.md`).
 5. Lock baselines and build the benefits register, reconciled with Finance (`references/benefits-realization-tracking.md`).
 6. Report honestly (see **steering-report-writer** (in the **base-engagement-essentials** pack)).
+
+## Output
+- **Programme on a page**: outcomes, workstreams, governance stack and cadence, key milestones, top dependencies.
+- **Benefits register**: benefit | owner | baseline (locked, Finance-agreed) | target | measure | realisation date | status.
+- **PMO charter**: what the transformation office tracks, decides and escalates, and its reporting rhythm.
 
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.

@@ -136,7 +136,7 @@ ESG has moved from reporting exercise to core strategic imperative. The best com
 - **Value creation**: Cost reduction (energy efficiency), revenue growth (sustainable products), talent attraction
 - **Cost of capital**: ESG ratings affect access to capital and borrowing costs (green bonds, ESG-linked loans)
 - **Customer demand**: B2B customers increasingly require suppliers to meet ESG standards
-- **Regulatory compliance**: EU taxonomy, CSRD, SEC climate disclosure rules — non-compliance has real costs
+- **Regulatory compliance**: EU taxonomy, CSRD (narrowed in 2026), ISSB-based national rules, California climate disclosure laws — non-compliance has real costs. The US SEC climate rule is not in effect.
 
 ### ESG Strategy Framework
 

@@ -1,6 +1,13 @@
 # Bundled reference files from the client-and-stakeholder-management skill
 
-Contains: change-management.md, behavioral-change-design.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: change-management.md | Change management, ADKAR, Kotter, resistance |
+| Source file: behavioral-change-design.md | COM-B diagnostic, EAST intervention design, habit loop, implementation intentions, behavioral metrics |
 
 ---
 

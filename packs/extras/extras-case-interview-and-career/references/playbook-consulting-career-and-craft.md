@@ -7,7 +7,8 @@
 ## Workflow
 1. Understand the user's situation: level, firm type, goal, timeframe.
 2. Use the relevant reference: career progression (`references/consulting-career-and-craft-part-1.md` (section "Source file: consulting-career.md")), learning habits (`references/consulting-career-and-craft-part-1.md` (section "Source file: learning-flywheel.md")), knowledge management (`references/consulting-career-and-craft-part-2.md` (section "Source file: knowledge-management-pkm.md")), leading a team (`references/consulting-career-and-craft-part-3.md` (section "Source file: managing-analysts.md")), sustaining performance (`references/consulting-career-and-craft-part-2.md` (section "Source file: wellness-resilience.md")), and industry structure changes (`references/consulting-career-and-craft-part-3.md` (section "Source file: pyramid-to-diamond.md")).
-3. Give concrete next steps for the next 30–90 days.
+3. Give concrete next steps for the next 30–90 days: what to do, how to know it is working, and who to ask for feedback.
+4. Where the advice depends on firm policy (promotion criteria, leave, mobility), say so and point the user to their firm's own guidance in the knowledge base or HR.
 
 ## Rules
 - Give practical, honest advice; don't promise outcomes.

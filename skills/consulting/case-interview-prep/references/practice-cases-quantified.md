@@ -6,6 +6,31 @@ Numbers marked **[ILLUSTRATIVE]** are added to demonstrate the quantification pa
 
 ---
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Case 1 — Handheld BP Device: Sales Decline
+- Case 2 — Drone Taxi Service: Pricing & Viability
+- Case 3 — Pharma: Post-Boom Revenue & Market-Share Decline
+- Case 4 — Luxury Jewellery: Market Sizing for Entry
+- Case 5 — Private Equity: Invest / Pass Decision
+- Case 6 — Organisational Capacity Expansion
+- Case 7 — Packaged Snacks: Sizing a New-State Expansion
+- Case 8 — Legacy Foam-Mattress Brand: EBITDA Turnaround After a National Tax Reform
+- Case 9 — Boutique Gym: Enter One City, Then Scale Nationally
+- Case 10 — Commoditised Confectionery: Volume Drop Hiding in the Last Metre of Distribution
+- Case 11 — Cross-Border E-Commerce Entry: Year-1 Break-Even and the Partner Choice
+- Case 12 — Renewable Developer Entering Li-ion Battery-Pack Assembly: Market Size and Entry Mode
+- Case 13 — Low-Cost Carrier In-Flight Wi-Fi: Break-Even Take Rate
+- Case 14 — Access Pricing a Once-a-Year HIV Drug in Emerging Markets
+- Case 15 — B2B Industrial Pricing: A Differentiated Mulch Film Entering North America
+- Case 16 — PE Carve-Out of a Mega-Cap Tech Company's Flagship Smartphone Division
+- Case 17 — Beverage Company: "Revenue Is Falling" Is the Wrong Premise
+- Case 18 — Ambulatory Surgery Centre Chain: +15% Revenue Across Six Service Lines
+- Case 19 — E-Commerce Platform: Cutting a 25% Return Rate
+- How the agent should use this file
+
 ## Case 1 — Handheld BP Device: Sales Decline
 **Archetype:** Demand-side revenue decline → channel + product diagnosis.
 

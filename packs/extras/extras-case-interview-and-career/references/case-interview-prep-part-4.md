@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: case-bank-worked.md, case-bank-interview-classics.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: case-bank-worked.md | 47 compact case drills (A profitability, B entry and launch, C pricing, D deals and contracts, E org and operations) |
+| Source file: case-bank-interview-classics.md | Practice menu by case type plus 17 worked interview classics |
 
 ---
 
@@ -15,6 +22,17 @@ These are re-engineered into native structure/quantification — reason *from* t
 **How to use as an interviewer/coach:** pick a drill, give only the setup, and release each data point when the candidate asks for the right node. Grade the structure against the "opening structure," push toward the "spine," and coach the "trap."
 
 ---
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Part A — Profitability & Turnaround
+- Part B — Market Entry & New Product
+- Part C — Pricing & Commercial Structure
+- Part D — Deals, Defense & Contract Economics
+- Part E — Org, Operations & Abstract / Creative
+- Coaching cross-reference
 
 ## Part A — Profitability & Turnaround
 

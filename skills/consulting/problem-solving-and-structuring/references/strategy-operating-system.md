@@ -4,6 +4,22 @@ A reusable engagement backbone: twenty modular strategy plays plus one master mo
 
 This module is an operating layer on top of the rest of the library. Every play ends with a **Connects to** line pointing at the deeper reference files that expand the framework, the math, or the delivery craft. Treat this file as the spine and those files as the muscle.
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- How to run these plays
+- The engagement backbone
+- DIAGNOSE · Problem-Framing Plays (01–03)
+- MAP · Market & Competitive Intelligence Plays (04–07)
+- CHOOSE · Strategic Choice Plays (08–11)
+- EXECUTE · Execution Plays (12–14)
+- GOVERN · Risk & Value Governance Plays (15–17)
+- COMMUNICATE · Executive Communication Plays (18–20)
+- OPERATE · The Reusable Consulting Operating System (21)
+- Five principles that travel
+- Appendix — paste-ready prompts
+
 ## How to run these plays
 
 1. **A play is a deliberate move, not a script.** You are the consultant; these are the moves you make. Do not narrate "here is a prompt" — just run the procedure and produce the output.
@@ -579,7 +595,7 @@ These carry across every play, and they are the difference between a structured 
 
 ## Appendix — paste-ready prompts
 
-When a user wants to drive a play themselves (paste straight into a fresh chat), these are the self-contained versions. They are the same plays above, phrased as instructions the user gives Claude. Fill the `[brackets]` and paste real context alongside.
+When a user wants to drive a play themselves (paste straight into a fresh chat), these are the self-contained versions. They are the same plays above, phrased as instructions the user gives an AI assistant (Copilot, Claude or similar). Fill the `[brackets]` and paste real context alongside.
 
 **01 · Problem-Framing** — "Act as a strategy partner. Before solving anything, reframe my problem. Situation: `[what is happening and why it is on the agenda]`. (1) Restate the core problem as ONE specific, decision-oriented question. (2) Separate the presenting symptom from the likely root causes. (3) Define scope — what is in, what we are deliberately leaving out. (4) State the decision this must enable, and who makes it. (5) Tell me what would have to be true for this to be the RIGHT problem to solve. Push back if I have framed it too narrowly, too broadly, or as a solution in disguise."
 

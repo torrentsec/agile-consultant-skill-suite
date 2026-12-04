@@ -1,6 +1,13 @@
 # Bundled reference files from the client-and-stakeholder-management skill
 
-Contains: client-management.md, tactical-empathy-trust.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: client-management.md | Client management, pre-wiring, delivering hard messages |
+| Source file: tactical-empathy-trust.md | Tactical empathy, trust-building, managing politics |
 
 ---
 

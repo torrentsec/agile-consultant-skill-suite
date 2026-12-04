@@ -30,16 +30,18 @@ This pack bundles 7 skills as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/maturity-rubric.md` | maturity-rubric.md (from agile-maturity-assessment) |
-| `references/interview-guide.md` | interview-guide.md (from agile-maturity-assessment) |
-| `references/tom-dimensions.md` | tom-dimensions.md (from operating-model-designer) |
-| `references/formats.md` | formats.md (from retrospective-facilitator) |
-| `references/planning-kit.md` | planning-kit.md (from quarterly-planning-facilitator) |
-| `references/splitting-patterns.md` | splitting-patterns.md (from backlog-coach) |
-| `references/metrics-catalogue.md` | metrics-catalogue.md (from agile-metrics-okrs) |
-| `references/question-bank.md` | question-bank.md (from leadership-coaching) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/maturity-rubric.md` | maturity-rubric.md (from agile-maturity-assessment) | Default maturity rubric (1–5) |
+| `references/interview-guide.md` | interview-guide.md (from agile-maturity-assessment) | Diagnostic interview guide (45 minutes) |
+| `references/tom-dimensions.md` | tom-dimensions.md (from operating-model-designer) | TOM design prompts |
+| `references/formats.md` | formats.md (from retrospective-facilitator) | Retrospective formats and health check |
+| `references/planning-kit.md` | planning-kit.md (from quarterly-planning-facilitator) | Quarterly planning kit |
+| `references/splitting-patterns.md` | splitting-patterns.md (from backlog-coach) | Story splitting patterns |
+| `references/metrics-catalogue.md` | metrics-catalogue.md (from agile-metrics-okrs) | Metrics catalogue |
+| `references/question-bank.md` | question-bank.md (from leadership-coaching) | Question bank for agile leadership coaching |
 
 ## Layers
 

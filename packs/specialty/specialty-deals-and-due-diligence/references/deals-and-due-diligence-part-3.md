@@ -1,6 +1,13 @@
 # Bundled reference files from the deals-and-due-diligence skill
 
-Contains: data-room-speed-reading.md, mergers-acquisitions-fundamentals.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: data-room-speed-reading.md | Reading a data room fast: triage, high-signal documents, contradiction log, gap matrix, hot-document escalation |
+| Source file: mergers-acquisitions-fundamentals.md | M&A fundamentals: feasibility gates, deal types and process, integration archetypes, DCF, LBO and accretion/dilution primers |
 
 ---
 

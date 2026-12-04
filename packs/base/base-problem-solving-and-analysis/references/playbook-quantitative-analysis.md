@@ -6,7 +6,7 @@
 
 Get to a defensible number fast, show the working, and sanity-check everything.
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps. If the user has supplied data, analyse that data rather than estimating.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)). If the user has supplied data, analyse that data rather than estimating.
 
 ## Workflow
 1. **Restate the question as a number**: what exactly is being estimated or tested, for what decision, at what precision.
@@ -16,6 +16,9 @@ First run **knowledge-base-first** (in the **base-engagement-essentials** pack) 
 5. **Sanity-check**: compare against a benchmark or a second method; show the range and the sensitivities that matter most.
 6. **Qualitative data**: code transcripts, validate themes, count frequency vs intensity (`references/quantitative-analysis-part-2.md` (section "Source file: qualitative-analysis.md")).
 7. **Answer the "so what"**: what the number means for the decision.
+
+## Output
+Lead with the number and what it means for the decision. Then the equation spine; an assumptions table (assumption | value | source or `[ILLUSTRATIVE]` | sensitivity); the calculation; a cross-check by a second method; and a low/base/high range. If the user wants a model, lay it out as an Excel-ready table: inputs, calculations and outputs on separate blocks, with every input labelled.
 
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
@@ -35,7 +38,7 @@ Open a file only when the task needs it.
 | Coding transcripts, theme validation, affinity mapping | `references/quantitative-analysis-part-2.md` (section "Source file: qualitative-analysis.md") |
 | Business statistics (central tendency, dispersion, distributions, hypothesis tests, z/t/χ²), reading an A/B test readout, sample size; capital budgeting (TVM, NPV, IRR, PI, payback, when they conflict), balance-sheet/cash-flow quick read | `references/quantitative-analysis-part-3.md` (section "Source file: stats-and-capital-budgeting-primer.md") |
 | Market sizing, Fermi estimation, guesstimate | `references/quantitative-analysis-part-3.md` (section "Source file: guesstimation.md") |
-| Commercial DD Market Sizing Shortcuts — Three-source triangulation (top-down adaptation, bottom-up unit economics, public comparables revenue proxy); 10-day timeline; 5 sanity checks; uncertainty disclosure language standard | `references/quantitative-analysis-part-4.md` (section "Source file: commercial-dd-market-sizing-shortcuts.md") |
+| Fast market sizing for commercial DD: three-source triangulation, five sanity checks, uncertainty language | `references/quantitative-analysis-part-4.md` (section "Source file: commercial-dd-market-sizing-shortcuts.md") |
 | SQL for product/analyst questions — joins, GROUP BY/HAVING, PM-lens queries | `references/quantitative-analysis-part-4.md` (section "Source file: sql-for-pm-analysts.md") |
-| Process Mining & Operational Intelligence — Celonis/UiPath Process Mining/SAP Signavio, event log extraction, conformance checking, digital twin methodology, RPA integration, financial impact quantification | `references/quantitative-analysis-part-5.md` (section "Source file: process-mining-operational-intelligence.md") |
-| ERM & Quantitative Risk — ISO 31000/COSO ERM, risk taxonomy, three lines of defense, Monte Carlo simulation (P10/P50/P90), VaR/CVaR, CCAR/DFAST stress testing, Riskonnect/MetricStream platforms | `references/quantitative-analysis-part-5.md` (section "Source file: erm-quantitative-risk.md") |
+| Process mining: event logs, conformance checking, tool landscape, quantifying the financial impact | `references/quantitative-analysis-part-5.md` (section "Source file: process-mining-operational-intelligence.md") |
+| Enterprise and quantitative risk: ISO 31000/COSO, risk taxonomy, Monte Carlo (P10/P50/P90), VaR/CVaR, stress testing | `references/quantitative-analysis-part-5.md` (section "Source file: erm-quantitative-risk.md") |

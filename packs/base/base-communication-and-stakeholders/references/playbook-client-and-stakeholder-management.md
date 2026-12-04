@@ -6,7 +6,7 @@
 
 Most change programmes fail on sponsorship and resistance rather than on method. This skill makes the people side explicit and actionable.
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)).
 
 ## Workflow
 

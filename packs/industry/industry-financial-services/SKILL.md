@@ -21,16 +21,18 @@ This pack bundles 2 skills as playbooks.
 | Playbook | Use when | File |
 |---|---|---|
 | regulated-industry-lens | Stress-tests agile operating models and delivery governance against regulatory and control expectations in regulated industries (UK/EU financial services in depth), and designs risk-and-control integration for agile delivery. Use when designing or reviewing an agile model for a bank, insurer or other regulated client, or when the user mentions accountability regimes, operational resilience, outsourcing, model risk, consumer outcomes, audit or getting Risk comfortable. Not legal advice. | `references/playbook-regulated-industry-lens.md` |
-| industry-intelligence | Sector primers for consultants: economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, plus Indian business houses and India sector primers. Use when the user needs to get up to speed on an industry, sense-check sector benchmarks, or find industry-specific hypotheses. | `references/playbook-industry-intelligence.md` |
+| industry-intelligence | Sector primers: economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, and India. Use to get up to speed on an industry, sense-check sector benchmarks or form sector hypotheses. Not for checking a design against UK/EU financial regulation (use regulated-industry-lens). | `references/playbook-industry-intelligence.md` |
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/uk-eu-financial-services.md` | uk-eu-financial-services.md (from regulated-industry-lens) |
-| `references/industry-heuristics.md` | industry-heuristics.md (from industry-intelligence) |
-| `references/industry-intelligence.md` | industry-intelligence.md (from industry-intelligence) |
-| `references/financial-services.md` | financial-services.md (from industry-intelligence) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/uk-eu-financial-services.md` | uk-eu-financial-services.md (from regulated-industry-lens) | UK / EU financial services — implications for agile operating models |
+| `references/industry-heuristics.md` | industry-heuristics.md (from industry-intelligence) | Industry benchmarks or sector-specific knowledge |
+| `references/industry-intelligence.md` | industry-intelligence.md (from industry-intelligence) | Industry intelligence, rapid orientation for 8 sectors |
+| `references/financial-services.md` | financial-services.md (from industry-intelligence) | Financial services: banking, insurance, asset management, payments; NIM, ROE, CET1, combined ratio; Basel IV / 3.1, PSD3 and PSR, private credit |
 
 ## Layers
 

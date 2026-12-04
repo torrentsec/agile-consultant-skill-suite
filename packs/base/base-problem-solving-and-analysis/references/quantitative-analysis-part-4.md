@@ -1,6 +1,13 @@
 # Bundled reference files from the quantitative-analysis skill
 
-Contains: commercial-dd-market-sizing-shortcuts.md, sql-for-pm-analysts.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: commercial-dd-market-sizing-shortcuts.md | Fast market sizing for commercial DD: three-source triangulation, five sanity checks, uncertainty language |
+| Source file: sql-for-pm-analysts.md | SQL for product/analyst questions — joins, GROUP BY/HAVING, PM-lens queries |
 
 ---
 

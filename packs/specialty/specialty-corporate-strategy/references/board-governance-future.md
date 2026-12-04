@@ -137,7 +137,7 @@ Boards must distinguish between **assurance** (third-party verified) and **aspir
 | GRI (Global Reporting Initiative) | Broad ESG reporting | Third-party verified | Most transparent; adopted by SASB |
 | SASB (Sustainability Accounting Board) | Materiality-driven ESG | Material for investors | Materiality assessment; valuation impact |
 | TCFD (Task Force on Climate-Related Disclosures) | Climate governance & scenario planning | Emerging assurance | Board committees; physical/transition risk |
-| CSRD (Corporate Sustainability Reporting Directive) | EU mandatory ESG disclosure | Assurance required (2024+) | Scope 3 emissions; double materiality |
+| CSRD (Corporate Sustainability Reporting Directive) | EU mandatory ESG disclosure, narrowed by Omnibus I (2026) to >1,000 employees and >€450m turnover | Limited assurance; reasonable-assurance plans dropped | Scope 3 emissions; double materiality |
 
 ### How Boards Oversee ESG (Not Just Compliance)
 

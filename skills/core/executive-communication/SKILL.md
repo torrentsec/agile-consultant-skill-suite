@@ -7,7 +7,7 @@ description: Structures and writes executive communication: pyramid principle an
 
 Senior readers want the answer first, then the reasons, then the evidence. This skill imposes that structure, and the discipline that comes with it, on anything written or presented to executives.
 
-First run **knowledge-base-first** to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first**).
 
 ## Workflow
 
@@ -21,6 +21,14 @@ First run **knowledge-base-first** to pull your firm's own methods, templates an
    - **Board or steerco paper**: decision requested up front, options, recommendation, risks. See `references/board-communication-and-decision-support.md`.
    - **Email**: the answer or ask in the first line; the subject line states the point. See `references/email-written-communication.md`.
    - **Charts**: one message per chart, stated in the title. See `references/data-visualization.md`.
+
+## When the user wants a file (PowerPoint, Word, Excel)
+
+If the host can create Office files, build them from the structure above; if not, give the content in a form the user can paste. Either way:
+- **Deck**: one block per slide with *Action title* (a full sentence), *Body* (3–5 bullets or one chart described by type, data and the message it proves), *Source* and *Speaker notes*. Slide 1 is the answer; the appendix comes last.
+- **Word document or board paper**: headings that read as the pyramid (each heading a statement), the decision requested in the first paragraph, tables for options and risks.
+- **Excel**: inputs, calculations and outputs in separate, labelled blocks; units in headers; no hard-coded numbers inside formulas.
+- Keep `[ILLUSTRATIVE]` and `[TO VERIFY]` labels visible in the file, not only in chat.
 
 ## Action titles
 - A full sentence with a verb that states the "so what", at most two lines.
@@ -54,5 +62,5 @@ Open a file only when the task needs it.
 | Executive presence, gravitas, room-reading, credibility | `references/executive-presence.md` |
 | Micro-skills that build executive presence daily | `references/micro-skills-executive-presence.md` |
 | Holding position under C-suite pressure, recovery protocols, reading the room, challenge response | `references/executive-presence-senior-room.md` |
-| Data visualization, chart selection, McKinsey standards | `references/data-visualization.md` |
+| Data visualisation: chart selection and consulting chart standards | `references/data-visualization.md` |
 | Compact pyramid-principle guide with rendering formats (including articles), action-title rules and an editing checklist | `references/pyramid-writing-quick-guide.md` |

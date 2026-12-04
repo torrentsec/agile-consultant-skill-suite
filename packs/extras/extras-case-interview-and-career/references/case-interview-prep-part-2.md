@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: structured-case-approach.md, case-practice-index.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: structured-case-approach.md | Structured case approach, 5 moves, 2-minute structure |
+| Source file: case-practice-index.md | Choosing the next case or planning study: every case and drill indexed by sector, type and difficulty, plus a four-week ladder |
 
 ---
 
