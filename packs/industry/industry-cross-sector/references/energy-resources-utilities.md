@@ -128,6 +128,12 @@ The energy transition from fossil fuels to renewables and low-carbon sources is 
 - **Payback horizon:** 7-10 years for solar, 8-12 years for onshore wind, longer for offshore wind. Depends on location, capacity factor, and cost of capital.
 - **Capacity factor:** Actual output ÷ theoretical maximum. Solar: 15-25%, onshore wind: 25-40%, offshore wind: 35-45%, hydroelectric: 35-50%. Low capacity factor requires more installed capacity for same output.
 - **Intermittency:** Renewables don't produce on-demand; requires either storage, backup dispatchable capacity, or demand management.
+
+**2025–26 shifts to build into any hypothesis** (as of December 2026 [TO VERIFY before quoting]):
+- **US incentives cut back.** The One Big Beautiful Bill Act (July 2025) ended the consumer and commercial EV credits for vehicles acquired after 30 September 2025, and wind and solar projects lose the technology-neutral production and investment credits (45Y/48E) unless they began construction by 4 July 2026 or are placed in service by the end of 2027. Storage, nuclear, geothermal and some manufacturing credits survive in modified form, with new foreign-entity-of-concern restrictions. Credit transferability largely survives. Re-run any US project economics built on 2023–24 IRA assumptions.
+- **Load growth is back.** Data-centre and AI demand, electrification and reshoring have ended two decades of flat US electricity demand. Interconnection queues, transmission, gas turbines and transformers are now the binding constraints, and firm power (gas, nuclear restarts and uprates, long-duration storage) commands a premium.
+- **Majors have recalibrated.** Several oil majors (for example BP and Shell) scaled back transition spending and some emissions targets in 2023–25 to prioritise shareholder returns. Don't assume "net zero by 2050" commitments translate into capex.
+- **Europe and Asia** continue to build renewables and grids, with cost of capital, permitting and grid connection, not technology cost, as the main levers.
 - **Cost trajectory:** Solar and wind costs have fallen 80-90% over 15 years. Cost reductions continue but at slower pace; other costs (grid connection, storage, balance-of-plant) are becoming larger fraction of total.
 
 **Energy storage and grid:**
@@ -146,7 +152,7 @@ The energy transition from fossil fuels to renewables and low-carbon sources is 
 - Long-life assets: Pipelines, refineries, and utilities with 30-40 year economic lives face uncertainty if demand for their products declines faster than expected.
 
 **Corporate positioning:**
-- Oil majors strategy: All major IOCs have announced energy transition strategies; most are targeting net-zero by 2050. Actual capex allocation still heavily weighted to fossil fuels, but trajectory is clear.
+- Oil majors strategy: Most IOCs announced net-zero-by-2050 ambitions around 2020–21, but several have since cut low-carbon capex and softened interim targets in favour of upstream returns. Capex allocation remains heavily weighted to oil and gas; read each company's latest capital markets day rather than its headline ambition.
 - Utilities strategy: Transitioning to renewable generation, managing declining fossil fuel generation. Capex redirected to renewables and grid modernization.
 - Stranded capital risk: Companies that don't manage transition may face write-downs of reserves, assets, or long-term contracts valued on outdated assumptions.
 

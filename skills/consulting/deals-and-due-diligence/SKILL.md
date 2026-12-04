@@ -5,7 +5,7 @@ description: M&A and transaction work: private equity context and investment the
 
 # Deals and due diligence
 
-First run **knowledge-base-first** to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first**).
 
 ## Workflow
 1. Confirm the deal context: buyer type (strategic vs PE), stage, timeline, and the investment thesis to test.
@@ -13,6 +13,12 @@ First run **knowledge-base-first** to pull your firm's own methods, templates an
 3. **Value**: build and stress-test synergies, cost, revenue and dis-synergies, with phasing and one-off costs (`references/synergy-modeling-validation.md`).
 4. **Integration**: Day 1 readiness, integration management office, 100-day plan (`references/post-merger-integration.md`).
 5. **Distress**: 13-week cash flow, options and stakeholder positions (`references/corporate-restructuring-financial-distress.md`).
+
+## Output
+- **DD question tree** by workstream, with the red flags that would change price or structure ranked first.
+- **Red-flag log**: issue | evidence (document reference) | value impact (range) | mitigation (price, SPA protection, condition, walk away) | owner.
+- **Synergy bridge**: gross → leakage → phasing → one-off costs → net cash, with confidence tiers.
+- **100-day plan**: Day 1 must-haves, first 100 days, owners, interdependencies.
 
 ## Rules
 - Not legal, tax or investment advice: flag where counsel or tax advisers must confirm.
@@ -26,11 +32,11 @@ Open a file only when the task needs it.
 | When | Read |
 |---|---|
 | PE context, CDD, investment thesis, 100-day plan, exit | `references/pe-context.md` |
-| Cross-border deal execution: structuring (share/asset/merger), FDI & antitrust clearances, signing-to-closing, tax, closing formalities; Cross-Border M&A Execution — Deal structuring (share vs. asset vs. statutory merger) tied to where value/risk sit; foreign-investment/national-security screening and merger-control clearance anatomy; sector-regulator and third-party consents; LOI good-faith divergence; signing-to-closing mechanics (conditions precedent, interim covenants, gun-jumping guardrails, long-stop date); tax/consideration structuring; execution formalities; the 12-point cross-border execution diagnostic | `references/cross-border-ma-execution.md` |
-| Negotiating/benchmarking SPA terms: reps & warranties, indemnity caps/baskets/survival, W&I insurance, MAC, locked box vs. completion accounts; SPA Deal-Terms Benchmarking — The purchase agreement as a quantifiable risk-allocation system; reps & warranties scope and knowledge/materiality qualifiers; indemnity limitation architecture (caps, deductible-vs-tipping baskets, de minimis, survival periods) with market ranges; materiality scrape and sandbagging; W&I insurance as market-reshaper; covenants and blue-pencil non-competes; price mechanics (locked box vs. completion accounts, earn-outs, escrows); governing law and arbitration-vs-litigation; Tier 1/2/3 negotiation-capital prioritisation grid | `references/spa-deal-terms-benchmarking.md` |
-| Due Diligence (Deep Dive) — Commercial/Operational/Financial/Technical/ESG DD frameworks, EBITDA quality of earnings, red flags by category, PE vs. strategic acquirer focus, work plan templates; **sell-side DD** (§8.5) — running the diligence on your own asset first to find and fix what a buyer would discount | `references/due-diligence-deep-dive.md` |
-| Data Room Speed-Reading — 5-phase VDR methodology for navigating 800–15,000 documents under compressed DD timelines; triage sort; high-signal document protocols; contradiction log; gap matrix; hot-document escalation | `references/data-room-speed-reading.md` |
-| M&A Fundamentals & Quantitative Toolkit — Deal feasibility gates (strategic fit, affordability, regulatory clearance, integration capacity) screened before any valuation; deal-type taxonomy (merger/acquisition/asset purchase/JV/reverse merger/spin-off); 6-stage deal process; integration communication sequencing; 5 strategic-integration archetypes (vertical/horizontal/conglomerate/concentric/reverse); synergy-by-deal-type framework; DCF, LBO, and accretion-dilution primers with the accretive/dilutive P/E rule of thumb | `references/mergers-acquisitions-fundamentals.md` |
-| Post-Merger Integration — IMO structure, Day 1 readiness, synergy framework (cost/revenue/dis-synergies with benchmarks), cultural integration (McKinsey 3-Cs), IT integration 4-phase model, clean room protocols, TSA/carve-out mechanics, cross-border complexity, synergy tracking governance | `references/post-merger-integration.md` |
-| Synergy Modeling & Validation — Bottom-up initiative-level synergy construction; confidence tiering (High/Medium/Low); phasing waterfalls; one-time cost estimation; cross-sell reality checks; synergy bridge; synergy **flow-through** — tracing a gross synergy through leakage, phasing, one-time cost and tax to the cash that actually reaches the buyer; post-close tracking cadence | `references/synergy-modeling-validation.md` |
-| Corporate Restructuring & Financial Distress — 13-week cash flow model, out-of-court restructuring (RSA, distressed exchange, LMT), Chapter 11 mechanics (DIP financing, 363 sale, pre-pack, plan of reorganization), fulcrum security analysis, waterfall modeling, absolute priority rule, international equivalents (UK Scheme, StaRUG, WHOA) | `references/corporate-restructuring-financial-distress.md` |
+| Cross-border execution: deal structure, FDI and merger-control clearances, signing-to-closing (conditions, interim covenants, gun-jumping), tax and formalities, 12-point diagnostic | `references/cross-border-ma-execution.md` |
+| SPA terms: reps and warranties, indemnity caps, baskets and survival, W&I insurance, MAC, locked box vs completion accounts, earn-outs, negotiation priorities | `references/spa-deal-terms-benchmarking.md` |
+| Due diligence by workstream (commercial, operational, financial, technical, ESG), quality of earnings, red flags, PE vs strategic focus, sell-side DD | `references/due-diligence-deep-dive.md` |
+| Reading a data room fast: triage, high-signal documents, contradiction log, gap matrix, hot-document escalation | `references/data-room-speed-reading.md` |
+| M&A fundamentals: feasibility gates, deal types and process, integration archetypes, DCF, LBO and accretion/dilution primers | `references/mergers-acquisitions-fundamentals.md` |
+| Post-merger integration: IMO, Day 1 readiness, cultural and IT integration, clean rooms, TSAs and carve-outs, synergy tracking | `references/post-merger-integration.md` |
+| Synergy cases: bottom-up build, confidence tiers, phasing, one-off costs, cross-sell reality checks, flow-through to cash | `references/synergy-modeling-validation.md` |
+| Distress: 13-week cash flow, out-of-court options, Chapter 11 and international equivalents (UK schemes and restructuring plans, StaRUG, WHOA), waterfalls and fulcrum security | `references/corporate-restructuring-financial-distress.md` |

@@ -24,13 +24,15 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/genai-enterprise-strategy.md` | genai-enterprise-strategy.md (from ai-and-digital-strategy) |
-| `references/ai-ml-analytics.md` | ai-ml-analytics.md (from ai-and-digital-strategy) |
-| `references/ai-orchestration.md` | ai-orchestration.md (from ai-and-digital-strategy) |
-| `references/product-thinking-digital.md` | product-thinking-digital.md (from ai-and-digital-strategy) |
-| `references/technology-vendor-selection.md` | technology-vendor-selection.md (from ai-and-digital-strategy) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/genai-enterprise-strategy.md` | genai-enterprise-strategy.md (from ai-and-digital-strategy) | GenAI strategy: 2025–26 adoption benchmarks, pilot-to-scale blockers, value × feasibility, the 2026 enterprise stack (models, agents, MCP connectors, evals), build/buy/partner, run-cost and ROI modelling, EU AI Act timeline, agent governance, use-case benchmarks by function |
+| `references/ai-ml-analytics.md` | ai-ml-analytics.md (from ai-and-digital-strategy) | Classic AI/ML and analytics strategy: data foundations, ML use cases and ROI, centralised vs federated AI teams, bias and explainability |
+| `references/ai-orchestration.md` | ai-orchestration.md (from ai-and-digital-strategy) | AI operating model: human-AI team design, AI literacy for leaders, AI risk register and controls, trust calibration |
+| `references/product-thinking-digital.md` | product-thinking-digital.md (from ai-and-digital-strategy) | Product thinking, MVPs and digital delivery |
+| `references/technology-vendor-selection.md` | technology-vendor-selection.md (from ai-and-digital-strategy) | Technology vendor selection: five-phase process, client-designed demo scripts, independent references, commercial terms (escalation caps, data portability), build vs buy |
 
 ## Layers
 

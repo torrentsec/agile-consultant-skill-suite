@@ -1,15 +1,18 @@
 # Playbook: industry-intelligence
 
-> Use when: Sector primers for consultants: economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, plus Indian business houses and India sector primers. Use when the user needs to get up to speed on an industry, sense-check sector benchmarks, or find industry-specific hypotheses.
+> Use when: Sector primers: economics, KPIs, benchmarks, regulation and typical engagements in financial services, healthcare and life sciences, consumer and retail, energy and utilities, TMT, industrials, hospitality and travel, public sector and defence, real estate and infrastructure, and India. Use to get up to speed on an industry, sense-check sector benchmarks or form sector hypotheses. Not for checking a design against UK/EU financial regulation (use regulated-industry-lens).
 
 # Industry intelligence
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps. Prefer your firm's own sector material and recent client work over these general primers.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)). Prefer your firm's own sector material and recent client work over these general primers.
 
 ## Workflow
 1. Identify the sector and sub-sector, and load the matching primer from the table below. Use `references/industry-heuristics.md` and `references/industry-intelligence.md` for cross-sector orientation.
 2. Pull the value chain, the key KPIs and how they're calculated, typical benchmark ranges, the regulators, and the common engagement types.
 3. Turn these into sector-specific hypotheses for the problem at hand.
+
+## Output
+A one-page sector brief: how the industry makes money (value chain and profit pools); the 8–12 KPIs that matter, with formulas and typical ranges (source and date); regulators and live regulatory changes; what's changing now; three to five hypotheses for the client's question; and what to verify with the client's data.
 
 ## Rules
 - Benchmarks and regulation date quickly. Quote ranges with their source and date; mark anything you can't verify `[TO VERIFY]`.
@@ -23,4 +26,4 @@ Open a file only when the task needs it.
 |---|---|
 | Industry benchmarks or sector-specific knowledge | `references/industry-heuristics.md` |
 | Industry intelligence, rapid orientation for 8 sectors | `references/industry-intelligence.md` |
-| Financial Services — Banking (NIM, ROE, CET1), insurance (combined ratio, Solvency II), asset management (AUM, fee compression), fintech/payments (interchange, BNPL, BaaS), Basel IV, CCAR, MiFID II, PSD3 | `references/financial-services.md` |
+| Financial services: banking, insurance, asset management, payments; NIM, ROE, CET1, combined ratio; Basel IV / 3.1, PSD3 and PSR, private credit | `references/financial-services.md` |

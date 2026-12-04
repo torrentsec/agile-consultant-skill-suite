@@ -6,14 +6,14 @@
 
 Use this skill to make advice fit the UK: the right regulators, the right legal triggers, the right public-sector process and UK conventions. It sits on top of the other skills; it doesn't replace them.
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack): your firm's own UK guidance and recent client work beat this general summary.
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first** (in the **base-engagement-essentials** pack)): your firm's own UK guidance and recent client work beat this general summary.
 
 ## Workflow
 
 1. **Locate the work**: private sector, listed company, regulated sector, or public sector (central government, local government, NHS, arm's-length body). Note whether the client also operates in the EU, because EU rules (for example GDPR, DORA, NIS2, the AI Act) may apply in parallel.
 2. **Apply UK conventions** to everything you write (`references/uk-conventions.md`).
 3. **Check legal and regulatory triggers** that change the recommendation (`references/uk-regulation-and-law.md`). The common ones in transformation work:
-   - organisation change affecting 20 or more roles at one establishment → collective consultation duties
+   - proposing 20 or more redundancies at one establishment within 90 days → collective consultation and an HR1 notification (an organisation-wide trigger is being added by the Employment Rights Act 2025)
    - transfers of staff or services → TUPE
    - new uses of personal data or automated decisions → UK GDPR as amended by the Data (Use and Access) Act 2025, and a DPIA
    - listed-company control changes → UK Corporate Governance Code Provision 29

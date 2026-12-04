@@ -6,6 +6,41 @@ Fast, partner-level orientation for twenty-eight Indian sectors: the market shap
 
 **How to read the newer bullets.** *Size & growth* defines the metric, value, as-of date and growth window. *Five forces* rates threat of **E**ntry / **S**upplier power / **B**uyer power / threat of **Sub**stitutes as L, M or H. Rivalry is high in almost every Indian sector, so it is left out: the other four forces are where sectors differ. *Cost vs revenue drivers* separates the lines that move margin from the lines that move the top line. *Key terms* lists the vocabulary to use in the room.
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Overview map
+- Automobile
+- Aviation
+- Cement
+- E-commerce
+- Financial services (ex-banking)
+- Banking
+- FMCG
+- Iron & steel
+- IT / ITES
+- Metals & mining
+- Oil & gas
+- Power
+- Telecommunication
+- Healthcare (hospitals)
+- Retail
+- Hospitality
+- Logistics
+- Defence manufacturing
+- Ed-tech
+- Electric vehicles (four-wheelers)
+- Food & beverage processing
+- Food delivery
+- Insurance
+- Media & entertainment
+- Payments
+- Pharmaceuticals
+- Quick commerce
+- Semiconductors & electronics
+- Sizing traps across sectors
+
 ## Overview map
 
 | Sector | Size (approx., dated) | India's global rank | Structure | Regulator(s) | Forces (E/S/B/Sub) |

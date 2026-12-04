@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: case-facilitation-and-scoring.md, guesstimates-and-frameworks-quantified.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: case-facilitation-and-scoring.md | Running and scoring a mock: interviewer formats, 5-dimension 1–4 rubric, common mistakes, practice loop, case log |
+| Source file: guesstimates-and-frameworks-quantified.md | Guesstimate methods with step-by-step maths, and quantified framework trees |
 
 ---
 

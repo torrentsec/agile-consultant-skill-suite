@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: gov-harshad-mehta-market-manipulation.md, gov-ilfs-shadow-bank-collapse.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: gov-harshad-mehta-market-manipulation.md | Governance: 1992 Indian securities scam and market manipulation |
+| Source file: gov-ilfs-shadow-bank-collapse.md | Governance: IL&FS shadow-bank collapse and contagion |
 
 ---
 

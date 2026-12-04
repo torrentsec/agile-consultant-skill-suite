@@ -1,6 +1,13 @@
 # Bundled reference files from the quantitative-analysis skill
 
-Contains: stats-and-capital-budgeting-primer.md, guesstimation.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: stats-and-capital-budgeting-primer.md | Business statistics (central tendency, dispersion, distributions, hypothesis tests, z/t/χ²), reading an A/B test readout, sample size; capital budgeting (TVM, NPV, IRR, PI, payback, when they conflict), balance-sheet/cash-flow quick read |
+| Source file: guesstimation.md | Market sizing, Fermi estimation, guesstimate |
 
 ---
 

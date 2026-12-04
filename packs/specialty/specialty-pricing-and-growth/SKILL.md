@@ -24,15 +24,17 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/pricing-strategy.md` | pricing-strategy.md (from pricing-growth-and-product) |
-| `references/pricing-architecture-consulting.md` | pricing-architecture-consulting.md (from pricing-growth-and-product) |
-| `references/pricing-revenue-management.md` | pricing-revenue-management.md (from pricing-growth-and-product) |
-| `references/sales-force-effectiveness.md` | sales-force-effectiveness.md (from pricing-growth-and-product) |
-| `references/product-management-toolkit.md` | product-management-toolkit.md (from pricing-growth-and-product) |
-| `references/product-rca-casebank.md` | product-rca-casebank.md (from pricing-growth-and-product) |
-| `references/product-sense-casebank.md` | product-sense-casebank.md (from pricing-growth-and-product) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/pricing-strategy.md` | pricing-strategy.md (from pricing-growth-and-product) | Pricing strategy: willingness to pay, EVC as the price ceiling, price architecture, scarcity and auction pricing, access pricing for reach |
+| `references/pricing-architecture-consulting.md` | pricing-architecture-consulting.md (from pricing-growth-and-product) | Pricing diagnostic for a client (waterfall, segments, architecture, sales behaviour, competitors) and the five architecture design decisions |
+| `references/pricing-revenue-management.md` | pricing-revenue-management.md (from pricing-growth-and-product) | Pocket-price waterfall, pricing research (conjoint, Van Westendorp, Gabor-Granger), SaaS pricing, pricing software, US drug-pricing rules |
+| `references/sales-force-effectiveness.md` | sales-force-effectiveness.md (from pricing-growth-and-product) | Sales force effectiveness: coverage, workload sizing, quotas, compensation, pipeline management, win/loss |
+| `references/product-management-toolkit.md` | product-management-toolkit.md (from pricing-growth-and-product) | Product teardown, PM frameworks (JTBD, CIRCLES, RICE, HEART, AARRR), or PM/analyst interview round patterns |
+| `references/product-rca-casebank.md` | product-rca-casebank.md (from pricing-growth-and-product) | "Metric dropped X%": the five-gate protocol, funnel walk, eight worked root-cause archetypes, signature-to-cause cheat sheet |
+| `references/product-sense-casebank.md` | product-sense-casebank.md (from pricing-growth-and-product) | Product-sense practice: design and improvement prompts, experiment design with sample size, success-metric trees |
 
 ## Layers
 

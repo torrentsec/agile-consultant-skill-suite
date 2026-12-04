@@ -4,7 +4,7 @@
 
 # Strategy and the corporate agenda
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) to pull your firm's own methods, templates and prior work on this topic; use the material in this skill to fill gaps.
+**Firm material first.** Search the connected knowledge sources for your firm's own methods, templates and prior work on this topic, cite what you use, and use this skill's material only to fill gaps (full method: **knowledge-base-first** (in the **base-engagement-essentials** pack)).
 
 ## Workflow
 1. Frame the strategic question and the decision it informs (see **problem-solving-and-structuring** (in the **base-problem-solving-and-analysis** pack)).
@@ -13,6 +13,11 @@ First run **knowledge-base-first** (in the **base-engagement-essentials** pack) 
 4. Show what would have to be true for each option to succeed, and the early signals to watch.
 
 For ESG or climate content, check that disclosure rules and dates are current; they change often.
+
+## Output
+- **Strategic options** table: option | what we would do | what would have to be true | value (range) | risks | reversibility | early signals.
+- **Recommendation** in pyramid form, with the decision needed, by whom and by when.
+- For scenarios: 2×2 or 3–4 named scenarios, their drivers and signposts, and the "no-regret" and "big bet" moves under each.
 
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
@@ -32,9 +37,9 @@ Open a file only when the task needs it.
 | CEO agenda, board governance, capital allocation | `references/ceo-board-agenda.md` |
 | Board skills matrix, governance evolution, future boards | `references/board-governance-future.md` |
 | Emerging markets, global strategy, cross-border entry | `references/emerging-markets.md` |
-| Multi-partner ecosystem deals, alliance strategy; Choosing the alliance structure — contract vs JV vs equity stake vs acquisition — against control needed, capital at risk, reversibility and speed | `references/ecosystem-alliance-strategy.md` |
+| Alliances and ecosystems, and choosing the structure (contract, JV, equity stake, acquisition) | `references/ecosystem-alliance-strategy.md` |
 | Regulatory change tracking, horizon scanning, signal-to-impact translation, positioning options | `references/regulatory-intelligence-horizon-scanning.md` |
-| Mapping a brief to the 5 dominant project archetypes of 2025–2026; Generating a Day 1 project shape hypothesis from industry + trigger; GenAI operating model & governance build (any sector); Sustainable ops, green megaproject, or supply chain decarbonization; AI-augmented PMO or portfolio intelligence layer; Resilience program (supply chain, cyber, crisis simulation); Sector-specific GenAI transformation (healthcare, FS, TMT, consumer) | `references/emerging-demand-archetypes.md` |
+| Shaping a Day 1 project hypothesis from industry and trigger, using the five dominant 2025–26 project archetypes (GenAI operating model, sustainable operations, AI-augmented PMO, resilience, sector GenAI) | `references/emerging-demand-archetypes.md` |
 | Context adaptation — PE, corporate, startup, government | `references/context-adaptation.md` |
 | ESG, sustainability, GRI/SASB/TCFD, scope 1/2/3 | `references/esg-sustainability.md` |
-| Climate Strategy & Net-Zero Implementation — GHG accounting (Scope 1/2/3, GHG Protocol), SBTi methodology, MAC curve construction, internal carbon pricing, EU ETS/VCM carbon markets, decarbonization roadmap methodology, hard-to-abate sector pathways (steel, cement, aviation, shipping), CSRD/CBAM/SEC disclosure rules | `references/climate-netzero-implementation.md` |
+| Climate strategy and net zero: GHG accounting, SBTi, MAC curves, carbon pricing and markets, decarbonisation roadmaps, hard-to-abate sectors, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) | `references/climate-netzero-implementation.md` |

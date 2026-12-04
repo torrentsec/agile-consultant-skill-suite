@@ -1,6 +1,13 @@
 # Bundled reference files from the quantitative-analysis skill
 
-Contains: quantitative-analysis.md, qualitative-analysis.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: quantitative-analysis.md | Data QA protocol, Excel tools, financial diagnostics |
+| Source file: qualitative-analysis.md | Coding transcripts, theme validation, affinity mapping |
 
 ---
 

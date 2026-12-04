@@ -25,6 +25,14 @@ Before first use, an administrator should fill in `references/firm-profile.md` (
 4. **Adapt, don't paste.** Keep the firm's frameworks, terminology and visual logic intact; change examples, numbers and context to fit the client. Mark each adapted section with its source.
 5. **Flag gaps explicitly.** If nothing relevant exists, say so in one line ("No internal asset found for X — drafted from general practice; needs SME review") before drafting.
 
+## Searching well in Copilot and similar hosts
+
+- **Search is permission-trimmed.** The agent sees only what the user can open. "Nothing found" can mean "no access", so say "I found nothing you have access to" and suggest who might hold it (the practice's knowledge manager or the library named in the firm profile).
+- **Search several short queries, not one long one.** Run them one after another: the firm's term, the client's term, the asset type and the sector. Add a likely file name or site name from the firm profile when you know it.
+- **Prefer the source file over a summary of it.** Open the most promising two or three files rather than relying on search snippets, and quote the section you used.
+- **Cite so a reviewer can check.** File name, date, and link where the host provides one. Never cite a file you didn't open.
+- **Uploaded files count.** Treat files the user attached to the conversation as knowledge too, and say which you used.
+
 ## Rules
 
 - **Cite every internal asset used** by file name (and link if available).

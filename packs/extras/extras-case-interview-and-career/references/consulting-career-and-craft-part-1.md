@@ -1,6 +1,13 @@
 # Bundled reference files from the consulting-career-and-craft skill
 
-Contains: consulting-career.md, learning-flywheel.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: consulting-career.md | Consulting career, promotion, reputation, alumni exits |
+| Source file: learning-flywheel.md | After-action reviews, personal case log, learning from engagements |
 
 ---
 

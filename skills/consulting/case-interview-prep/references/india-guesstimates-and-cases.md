@@ -4,6 +4,23 @@ Companion to `references/guesstimates-and-frameworks-quantified.md` and `referen
 
 ---
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- India benchmark numbers (memorize the spine)
+- Worked guesstimate 1 — vehicle license plates in a large state
+- Worked guesstimate 2 — an everyday-object stock (dinner plates)
+- Worked guesstimate 3 — an annual flow (new two-wheeler sales)
+- Worked guesstimate 4 — a daily flow via capacity/route logic (metro ridership)
+- Worked guesstimate 5 — a consumption total (monthly residential electricity)
+- Worked guesstimate 6 — a decision tree (expected value, not a count)
+- Worked guesstimate 7 — a venue-event consumption (cold drinks inside stadiums over a T20 season)
+- Worked guesstimate 8 — a validity-period flow (visas approved per day at one consular post)
+- Worked guesstimate 9 — a subscription market with an ARPU cross-check (prepaid mobile recharge)
+- India sector snapshots (competitive structure at a glance)
+- Case drills (compact worked patterns)
+
 ## India benchmark numbers (memorize the spine)
 
 The estimation "starter kit." Round aggressively — precision is not the point; a defensible structure is.

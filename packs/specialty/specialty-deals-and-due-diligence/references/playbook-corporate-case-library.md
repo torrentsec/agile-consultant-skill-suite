@@ -7,9 +7,13 @@
 Each file in `references/` is a written-up public case. Use them as precedents and teaching examples.
 
 ## Workflow
-1. Find the case or cases closest to the user's question in the table below.
-2. Summarise the relevant facts briefly, then draw out the lesson that applies to the user's situation.
-3. Note where circumstances differ, so the lesson isn't over-applied.
+1. Find the case or cases closest to the user's question in the table below. If none fits, say so and don't stretch one.
+2. Summarise the relevant facts briefly, with dates, then draw out the lesson that applies to the user's situation.
+3. Note where circumstances differ (sector, era, regulation, deal size), so the lesson isn't over-applied.
+4. For client material, list the facts that need checking against primary sources (filings, regulator decisions, court rulings).
+
+## Output
+Precedent | what happened (dated) | why it matters here | what's different | lesson for the client. Keep each precedent to a short paragraph unless the user asks for the full case.
 
 ## Rules
 - These are summaries of public events. Check facts and figures against primary sources before using them in client material, and date them.

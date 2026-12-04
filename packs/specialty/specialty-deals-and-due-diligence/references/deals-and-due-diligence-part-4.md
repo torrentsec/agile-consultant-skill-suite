@@ -1,12 +1,37 @@
 # Bundled reference files from the deals-and-due-diligence skill
 
-Contains: post-merger-integration.md, synergy-modeling-validation.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: post-merger-integration.md | Post-merger integration: IMO, Day 1 readiness, cultural and IT integration, clean rooms, TSAs and carve-outs, synergy tracking |
+| Source file: synergy-modeling-validation.md | Synergy cases: bottom-up build, confidence tiers, phasing, one-off costs, cross-sell reality checks, flow-through to cash |
 
 ---
 
 # Source file: post-merger-integration.md
 
 # Post-Merger Integration: A Principal's Playbook
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Executive Framing: Why PMI Matters More Than Deal Economics
+- The Integration Management Office: The Nerve Center
+- Day 1 Readiness: Non-Negotiable Execution
+- The Synergy Framework: Quantifying the Value
+- Cultural Integration: The Underestimated Variable
+- People and Talent: The Retention Challenge
+- IT Integration: The Longest Lead Time Item
+- Clean Room Protocols: Legal Guardrails
+- Synergy Tracking Governance: Making Numbers Stick
+- Common Consulting Engagements: Where You Add Value
+- The Integration Playbook: Key Principles
+- Carve-Outs and Transition Services Agreements
+- Cross-Border Deal Complexity
 
 ## Executive Framing: Why PMI Matters More Than Deal Economics
 

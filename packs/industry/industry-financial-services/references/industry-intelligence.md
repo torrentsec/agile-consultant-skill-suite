@@ -4,6 +4,27 @@ A consultant's cheat sheet for getting useful context in any industry. The patte
 
 ---
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- 1. FINANCIAL SERVICES
+- 2. HEALTHCARE
+- 3. TECHNOLOGY / SaaS (B2B Focus)
+- 4. CONSUMER GOODS & RETAIL
+- 5. INDUSTRIAL / MANUFACTURING
+- 6. PRIVATE EQUITY PORTFOLIO COMPANIES
+- 7. GOVERNMENT & PUBLIC SECTOR
+- THE FIRST WEEK IN A NEW INDUSTRY: Rapid Orientation Sequence
+- 8. ENERGY & UTILITIES (Oil & Gas, Power, Renewables)
+- 9. MEDIA, ENTERTAINMENT & SPORTS
+- 10. EDUCATION (Higher Ed, K-12, EdTech)
+- 11. REAL ESTATE & CONSTRUCTION
+- 12. LOGISTICS, SUPPLY CHAIN & TRANSPORTATION
+- 13. PROFESSIONAL SERVICES (Law, Accounting, Consulting, Architecture/Engineering)
+- 14. TELECOMMUNICATIONS
+- THE FIRST WEEK IN A NEW INDUSTRY: Rapid Orientation Sequence (Updated)
+
 ## 1. FINANCIAL SERVICES
 
 ### Economics

@@ -8,6 +8,17 @@ These are re-engineered into native structure/quantification — reason *from* t
 
 ---
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Part A — Profitability & Turnaround
+- Part B — Market Entry & New Product
+- Part C — Pricing & Commercial Structure
+- Part D — Deals, Defense & Contract Economics
+- Part E — Org, Operations & Abstract / Creative
+- Coaching cross-reference
+
 ## Part A — Profitability & Turnaround
 
 ### A1. Teak/timber producer — profits are *too high* (is it sustainable?)

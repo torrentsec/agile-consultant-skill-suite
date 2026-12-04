@@ -24,12 +24,14 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/transformation-program-architecture.md` | transformation-program-architecture.md (from transformation-delivery) |
-| `references/implementation-practitioner.md` | implementation-practitioner.md (from transformation-delivery) |
-| `references/implementation-pmo.md` | implementation-pmo.md (from transformation-delivery) |
-| `references/benefits-realization-tracking.md` | benefits-realization-tracking.md (from transformation-delivery) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/transformation-program-architecture.md` | transformation-program-architecture.md (from transformation-delivery) | 8-element transformation program design, workstream architecture, dependency mapping, governance stack |
+| `references/implementation-practitioner.md` | implementation-practitioner.md (from transformation-delivery) | Implementation, 100-day plan, governance, value tracking |
+| `references/implementation-pmo.md` | implementation-pmo.md (from transformation-delivery) | Transformation office, PMO, agile delivery |
+| `references/benefits-realization-tracking.md` | benefits-realization-tracking.md (from transformation-delivery) | Benefits register, baseline locking, RAG governance, finance reconciliation, realization gap |
 
 ## Layers
 

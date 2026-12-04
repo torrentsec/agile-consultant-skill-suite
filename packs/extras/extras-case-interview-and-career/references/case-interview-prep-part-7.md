@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: guesstimate-drill-bank.md, behavioral-fit-interview.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: guesstimate-drill-bank.md | 35 guesstimate drills by method, each with a sanity anchor, plus a pre-answer error checklist |
+| Source file: behavioral-fit-interview.md | Fit interview method: STAR and alternatives, story bank, "why consulting / why us", group discussions |
 
 ---
 
@@ -13,6 +20,18 @@ Thirty-five worked guesstimates, grouped by the **sizing method** each one exerc
 Companion to `guesstimation.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack) (technique catalogue), `references/case-interview-prep-part-6.md` (section "Source file: guesstimates-and-frameworks-quantified.md") (worked math, method decision box) and `references/case-interview-prep-part-9.md` (section "Source file: india-guesstimates-and-cases.md") (India benchmark numbers). All figures are `[ILLUSTRATIVE]` structuring assumptions unless marked otherwise. Anchors marked *verify* are order-of-magnitude reference points to refresh before quoting.
 
 ---
+
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Part 0 — The four methods and when each wins
+- Part A — Top-down demand drills
+- Part B — Ratio / benchmark drills
+- Part C — Supply / bottleneck drills
+- Part D — Two-method reconciliation drills
+- Part E — Physical & geometric estimates
+- Error checklist (run before you say your number)
 
 ## Part 0 — The four methods and when each wins
 

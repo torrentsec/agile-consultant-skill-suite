@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: ma-inbev-anheuser-busch-hostile-takeover.md, ma-kraft-heinz-merger.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: ma-inbev-anheuser-busch-hostile-takeover.md | M&A: InBev's hostile takeover of Anheuser-Busch |
+| Source file: ma-kraft-heinz-merger.md | M&A: Kraft Heinz merger and its aftermath |
 
 ---
 

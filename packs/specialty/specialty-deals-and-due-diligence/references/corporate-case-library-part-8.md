@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: ma-valeant-allergan-hostile-takeover.md, ma-vodafone-mannesmann-hostile-takeover.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: ma-valeant-allergan-hostile-takeover.md | M&A: Valeant's failed hostile bid for Allergan |
+| Source file: ma-vodafone-mannesmann-hostile-takeover.md | M&A: Vodafone's hostile takeover of Mannesmann |
 
 ---
 

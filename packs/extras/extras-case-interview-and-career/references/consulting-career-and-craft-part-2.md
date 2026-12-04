@@ -1,6 +1,13 @@
 # Bundled reference files from the consulting-career-and-craft skill
 
-Contains: wellness-resilience.md, knowledge-management-pkm.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: wellness-resilience.md | Burnout, sustainable performance, scope/workload overload, considering leaving |
+| Source file: knowledge-management-pkm.md | Personal knowledge management, PARA, Zettelkasten |
 
 ---
 

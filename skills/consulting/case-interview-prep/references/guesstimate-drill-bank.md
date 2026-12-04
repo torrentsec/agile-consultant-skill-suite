@@ -6,6 +6,18 @@ Companion to `guesstimation.md` (in the **quantitative-analysis** skill) (techni
 
 ---
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Part 0 — The four methods and when each wins
+- Part A — Top-down demand drills
+- Part B — Ratio / benchmark drills
+- Part C — Supply / bottleneck drills
+- Part D — Two-method reconciliation drills
+- Part E — Physical & geometric estimates
+- Error checklist (run before you say your number)
+
 ## Part 0 — The four methods and when each wins
 
 ```

@@ -1,6 +1,12 @@
 # Bundled reference files from the client-and-stakeholder-management skill
 
-Contains: agile-transformation-stakeholders.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: agile-transformation-stakeholders.md | Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors) |
 
 ---
 

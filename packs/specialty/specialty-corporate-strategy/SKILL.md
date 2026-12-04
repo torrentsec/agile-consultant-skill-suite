@@ -24,20 +24,22 @@ This pack bundles 1 skill as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/corporate-strategy.md` | corporate-strategy.md (from strategy-and-corporate-agenda) |
-| `references/competitive-intelligence.md` | competitive-intelligence.md (from strategy-and-corporate-agenda) |
-| `references/scenario-planning.md` | scenario-planning.md (from strategy-and-corporate-agenda) |
-| `references/ceo-board-agenda.md` | ceo-board-agenda.md (from strategy-and-corporate-agenda) |
-| `references/board-governance-future.md` | board-governance-future.md (from strategy-and-corporate-agenda) |
-| `references/emerging-markets.md` | emerging-markets.md (from strategy-and-corporate-agenda) |
-| `references/ecosystem-alliance-strategy.md` | ecosystem-alliance-strategy.md (from strategy-and-corporate-agenda) |
-| `references/regulatory-intelligence-horizon-scanning.md` | regulatory-intelligence-horizon-scanning.md (from strategy-and-corporate-agenda) |
-| `references/emerging-demand-archetypes.md` | emerging-demand-archetypes.md (from strategy-and-corporate-agenda) |
-| `references/context-adaptation.md` | context-adaptation.md (from strategy-and-corporate-agenda) |
-| `references/esg-sustainability.md` | esg-sustainability.md (from strategy-and-corporate-agenda) |
-| `references/climate-netzero-implementation.md` | climate-netzero-implementation.md (from strategy-and-corporate-agenda) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/corporate-strategy.md` | corporate-strategy.md (from strategy-and-corporate-agenda) | Corporate strategy, parenting advantage, TSR, portfolio |
+| `references/competitive-intelligence.md` | competitive-intelligence.md (from strategy-and-corporate-agenda) | Competitive intelligence, win/loss, positioning maps |
+| `references/scenario-planning.md` | scenario-planning.md (from strategy-and-corporate-agenda) | Scenario planning, war-gaming, Red/Blue teams |
+| `references/ceo-board-agenda.md` | ceo-board-agenda.md (from strategy-and-corporate-agenda) | CEO agenda, board governance, capital allocation |
+| `references/board-governance-future.md` | board-governance-future.md (from strategy-and-corporate-agenda) | Board skills matrix, governance evolution, future boards |
+| `references/emerging-markets.md` | emerging-markets.md (from strategy-and-corporate-agenda) | Emerging markets, global strategy, cross-border entry |
+| `references/ecosystem-alliance-strategy.md` | ecosystem-alliance-strategy.md (from strategy-and-corporate-agenda) | Alliances and ecosystems, and choosing the structure (contract, JV, equity stake, acquisition) |
+| `references/regulatory-intelligence-horizon-scanning.md` | regulatory-intelligence-horizon-scanning.md (from strategy-and-corporate-agenda) | Regulatory change tracking, horizon scanning, signal-to-impact translation, positioning options |
+| `references/emerging-demand-archetypes.md` | emerging-demand-archetypes.md (from strategy-and-corporate-agenda) | Shaping a Day 1 project hypothesis from industry and trigger, using the five dominant 2025–26 project archetypes (GenAI operating model, sustainable operations, AI-augmented PMO, resilience, sector GenAI) |
+| `references/context-adaptation.md` | context-adaptation.md (from strategy-and-corporate-agenda) | Context adaptation — PE, corporate, startup, government |
+| `references/esg-sustainability.md` | esg-sustainability.md (from strategy-and-corporate-agenda) | ESG, sustainability, GRI/SASB/TCFD, scope 1/2/3 |
+| `references/climate-netzero-implementation.md` | climate-netzero-implementation.md (from strategy-and-corporate-agenda) | Climate strategy and net zero: GHG accounting, SBTi, MAC curves, carbon pricing and markets, decarbonisation roadmaps, hard-to-abate sectors, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) |
 
 ## Layers
 

@@ -25,21 +25,23 @@ This pack bundles 2 skills as playbooks.
 
 ## Reference files
 
-| File | Contains |
-|---|---|
-| `references/deals-and-due-diligence-part-1.md` | pe-context.md, cross-border-ma-execution.md (from deals-and-due-diligence) |
-| `references/deals-and-due-diligence-part-2.md` | spa-deal-terms-benchmarking.md, due-diligence-deep-dive.md (from deals-and-due-diligence) |
-| `references/deals-and-due-diligence-part-3.md` | data-room-speed-reading.md, mergers-acquisitions-fundamentals.md (from deals-and-due-diligence) |
-| `references/deals-and-due-diligence-part-4.md` | post-merger-integration.md, synergy-modeling-validation.md (from deals-and-due-diligence) |
-| `references/deals-and-due-diligence-part-5.md` | corporate-restructuring-financial-distress.md (from deals-and-due-diligence) |
-| `references/corporate-case-library-part-1.md` | gov-harshad-mehta-market-manipulation.md, gov-ilfs-shadow-bank-collapse.md (from corporate-case-library) |
-| `references/corporate-case-library-part-2.md` | gov-insider-trading-and-front-running-india.md, gov-kingfisher-willful-default.md (from corporate-case-library) |
-| `references/corporate-case-library-part-3.md` | gov-satyam-accounting-fraud.md, ma-apollo-athene-merger.md (from corporate-case-library) |
-| `references/corporate-case-library-part-4.md` | ma-bofa-merrill-lynch.md, ma-broadcom-qualcomm-national-security-block.md (from corporate-case-library) |
-| `references/corporate-case-library-part-5.md` | ma-inbev-anheuser-busch-hostile-takeover.md, ma-kraft-heinz-merger.md (from corporate-case-library) |
-| `references/corporate-case-library-part-6.md` | ma-mars-kellanova.md, ma-microsoft-activision-blizzard.md (from corporate-case-library) |
-| `references/corporate-case-library-part-7.md` | ma-salesforce-slack.md, ma-takeda-shire.md (from corporate-case-library) |
-| `references/corporate-case-library-part-8.md` | ma-valeant-allergan-hostile-takeover.md, ma-vodafone-mannesmann-hostile-takeover.md (from corporate-case-library) |
+Open only the file (and, in a combined file, only the section) the playbook step needs.
+
+| File | Contains | Use it for |
+|---|---|---|
+| `references/deals-and-due-diligence-part-1.md` | pe-context.md, cross-border-ma-execution.md (from deals-and-due-diligence) | pe-context.md: PE context, CDD, investment thesis, 100-day plan, exit; cross-border-ma-execution.md: Cross-border execution: deal structure, FDI and merger-control clearances, signing-to-closing (conditions, interim covenants, gun-jumping), tax and formalities, 12-point diagnostic |
+| `references/deals-and-due-diligence-part-2.md` | spa-deal-terms-benchmarking.md, due-diligence-deep-dive.md (from deals-and-due-diligence) | spa-deal-terms-benchmarking.md: SPA terms: reps and warranties, indemnity caps, baskets and survival, W&I insurance, MAC, locked box vs completion accounts, earn-outs, negotiation priorities; due-diligence-deep-dive.md: Due diligence by workstream (commercial, operational, financial, technical, ESG), quality of earnings, red flags, PE vs strategic focus, sell-side DD |
+| `references/deals-and-due-diligence-part-3.md` | data-room-speed-reading.md, mergers-acquisitions-fundamentals.md (from deals-and-due-diligence) | data-room-speed-reading.md: Reading a data room fast: triage, high-signal documents, contradiction log, gap matrix, hot-document escalation; mergers-acquisitions-fundamentals.md: M&A fundamentals: feasibility gates, deal types and process, integration archetypes, DCF, LBO and accretion/dilution primers |
+| `references/deals-and-due-diligence-part-4.md` | post-merger-integration.md, synergy-modeling-validation.md (from deals-and-due-diligence) | post-merger-integration.md: Post-merger integration: IMO, Day 1 readiness, cultural and IT integration, clean rooms, TSAs and carve-outs, synergy tracking; synergy-modeling-validation.md: Synergy cases: bottom-up build, confidence tiers, phasing, one-off costs, cross-sell reality checks, flow-through to cash |
+| `references/deals-and-due-diligence-part-5.md` | corporate-restructuring-financial-distress.md (from deals-and-due-diligence) | corporate-restructuring-financial-distress.md: Distress: 13-week cash flow, out-of-court options, Chapter 11 and international equivalents (UK schemes and restructuring plans, StaRUG, WHOA), waterfalls and fulcrum security |
+| `references/corporate-case-library-part-1.md` | gov-harshad-mehta-market-manipulation.md, gov-ilfs-shadow-bank-collapse.md (from corporate-case-library) | gov-harshad-mehta-market-manipulation.md: Governance: 1992 Indian securities scam and market manipulation; gov-ilfs-shadow-bank-collapse.md: Governance: IL&FS shadow-bank collapse and contagion |
+| `references/corporate-case-library-part-2.md` | gov-insider-trading-and-front-running-india.md, gov-kingfisher-willful-default.md (from corporate-case-library) | gov-insider-trading-and-front-running-india.md: Governance: insider trading and front-running cases in India; gov-kingfisher-willful-default.md: Governance: Kingfisher Airlines collapse and wilful default |
+| `references/corporate-case-library-part-3.md` | gov-satyam-accounting-fraud.md, ma-apollo-athene-merger.md (from corporate-case-library) | gov-satyam-accounting-fraud.md: Governance: Satyam accounting fraud; ma-apollo-athene-merger.md: M&A: Apollo and Athene merger |
+| `references/corporate-case-library-part-4.md` | ma-bofa-merrill-lynch.md, ma-broadcom-qualcomm-national-security-block.md (from corporate-case-library) | ma-bofa-merrill-lynch.md: M&A: Bank of America's crisis acquisition of Merrill Lynch; ma-broadcom-qualcomm-national-security-block.md: M&A: Broadcom's bid for Qualcomm, blocked on national-security grounds |
+| `references/corporate-case-library-part-5.md` | ma-inbev-anheuser-busch-hostile-takeover.md, ma-kraft-heinz-merger.md (from corporate-case-library) | ma-inbev-anheuser-busch-hostile-takeover.md: M&A: InBev's hostile takeover of Anheuser-Busch; ma-kraft-heinz-merger.md: M&A: Kraft Heinz merger and its aftermath |
+| `references/corporate-case-library-part-6.md` | ma-mars-kellanova.md, ma-microsoft-activision-blizzard.md (from corporate-case-library) | ma-mars-kellanova.md: M&A: Mars acquisition of Kellanova; ma-microsoft-activision-blizzard.md: M&A: Microsoft's acquisition of Activision Blizzard and the regulatory review |
+| `references/corporate-case-library-part-7.md` | ma-salesforce-slack.md, ma-takeda-shire.md (from corporate-case-library) | ma-salesforce-slack.md: M&A: Salesforce acquisition of Slack; ma-takeda-shire.md: M&A: Takeda's acquisition of Shire |
+| `references/corporate-case-library-part-8.md` | ma-valeant-allergan-hostile-takeover.md, ma-vodafone-mannesmann-hostile-takeover.md (from corporate-case-library) | ma-valeant-allergan-hostile-takeover.md: M&A: Valeant's failed hostile bid for Allergan; ma-vodafone-mannesmann-hostile-takeover.md: M&A: Vodafone's hostile takeover of Mannesmann |
 
 ## Layers
 

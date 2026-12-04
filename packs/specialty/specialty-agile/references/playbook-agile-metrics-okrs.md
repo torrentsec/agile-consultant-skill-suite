@@ -6,6 +6,8 @@
 
 Good measurement tells leaders whether the organisation is delivering value faster and more safely — and drives better decisions. Bad measurement (velocity league tables, utilisation, story-point targets) drives gaming. This skill designs the former and diagnoses the latter.
 
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first** (in the **base-engagement-essentials** pack)) for the firm's or client's existing metric definitions, OKR guidance and dashboards; reuse their definitions so numbers stay comparable over time.
+
 ## Workflow
 
 **A. Design a measurement framework**

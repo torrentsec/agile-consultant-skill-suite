@@ -1,6 +1,13 @@
 # Bundled reference files from the deals-and-due-diligence skill
 
-Contains: pe-context.md, cross-border-ma-execution.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: pe-context.md | PE context, CDD, investment thesis, 100-day plan, exit |
+| Source file: cross-border-ma-execution.md | Cross-border execution: deal structure, FDI and merger-control clearances, signing-to-closing (conditions, interim covenants, gun-jumping), tax and formalities, 12-point diagnostic |
 
 ---
 

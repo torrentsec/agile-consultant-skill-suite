@@ -43,6 +43,17 @@ def split_frontmatter(text):
     return fm, text[end + 4:].lstrip("\n")
 
 
+def ref_summary(skill_dir, stem, body):
+    """What a reference file is for: its row in the skill's reference table, else its title."""
+    m = re.search(r"^\|\s*(.+?)\s*\|\s*`references/" + re.escape(stem) + r"\.md`\s*\|\s*$", body, re.M)
+    if m:
+        return m.group(1).replace("|", "/")
+    for line in (skill_dir / "references" / f"{stem}.md").read_text().splitlines():
+        if line.startswith("# "):
+            return line[2:].strip().replace("|", "/")
+    return stem
+
+
 def load_members(spec):
     members = []
     for m in spec["skills"]:
@@ -57,7 +68,8 @@ def load_members(spec):
             if missing:
                 sys.exit(f"packs.json: {path} has no references {sorted(missing)}")
             refs = [r for r in refs if r in only]
-        members.append(dict(path=path, name=d.name, desc=fm["description"], body=body, refs=refs, dir=d))
+        members.append(dict(path=path, name=d.name, desc=fm["description"], body=body, refs=refs, dir=d,
+                            when={r: ref_summary(d, r, body) for r in refs}))
     return members
 
 
@@ -197,7 +209,11 @@ def build(dest, spec_all):
             for fname, stems in bundles.items():
                 owner = next(m for m in members if stems[0] in m["refs"])
                 parts = [f"# Bundled reference files from the {owner['name']} skill\n\n"
-                         f"Contains: {', '.join(s + '.md' for s in stems)}. Each section starts with \"Source file:\".\n"]
+                         "## Contents\n\n"
+                         "This file combines several reference files. Find the section you need in the table, "
+                         "then go to its heading (\"Source file: <name>.md\") and read only that section.\n\n"
+                         "| Section | Use it for |\n|---|---|\n"
+                         + "".join(f"| Source file: {s}.md | {owner['when'][s]} |\n" for s in stems)]
                 for s in stems:
                     src = (owner["dir"] / "references" / f"{s}.md").read_text()
                     parts.append(f"\n---\n\n# Source file: {s}.md\n\n" + rewrite(src, members, mapping, index, pack, home))
@@ -225,7 +241,9 @@ def router(pack, layer, spec, members, mapping, bundles):
     ]
     for m in members:
         lines.append(f"| {m['name']} | {m['desc'].replace('|', '/')} | `references/playbook-{m['name']}.md` |")
-    lines += ["", "## Reference files", "", "| File | Contains |", "|---|---|"]
+    lines += ["", "## Reference files", "",
+              "Open only the file (and, in a combined file, only the section) the playbook step needs.", "",
+              "| File | Contains | Use it for |", "|---|---|---|"]
     listed = set()
     for m in members:
         for r in m["refs"]:
@@ -233,8 +251,10 @@ def router(pack, layer, spec, members, mapping, bundles):
             if fname in listed:
                 continue
             listed.add(fname)
-            what = ", ".join(s + ".md" for s in bundles[fname]) if bundled else f"{r}.md"
-            lines.append(f"| `references/{fname}` | {what} (from {m['name']}) |")
+            stems = bundles[fname] if bundled else [r]
+            what = ", ".join(s + ".md" for s in stems)
+            use = "; ".join(f"{s}.md: {m['when'][s]}" if bundled else m["when"][s] for s in stems)
+            lines.append(f"| `references/{fname}` | {what} (from {m['name']}) | {use} |")
     lines += ["", "## Layers", "",
               "Agents are built in layers: the three base packs, then one specialty, one industry and one geography pack. "
               "An engagement-manager agent takes the lead pack in place of a specialty and orchestrates specialist agents. "

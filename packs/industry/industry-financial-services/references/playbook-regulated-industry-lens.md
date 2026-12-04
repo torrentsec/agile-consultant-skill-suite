@@ -6,7 +6,7 @@
 
 In regulated firms, agile designs succeed when Risk and Compliance can see that accountability, control and evidence are *at least as strong* as before — ideally stronger, because controls become automated and continuous. This skill stress-tests a design against that bar.
 
-First run **knowledge-base-first** (in the **base-engagement-essentials** pack) for the firm's own regulatory points of view and prior client work. Then load the relevant sector file:
+**Firm material first.** Search the connected knowledge sources (method: **knowledge-base-first** (in the **base-engagement-essentials** pack)) for the firm's own regulatory points of view and prior client work. Then load the relevant sector file:
 - `references/uk-eu-financial-services.md` for UK/EU banks, insurers, payments and investment firms.
 - For other sectors or jurisdictions, use the knowledge base and, if available, web search; say clearly when you are working from general knowledge.
 

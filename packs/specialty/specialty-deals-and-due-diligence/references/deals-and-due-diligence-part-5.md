@@ -1,6 +1,12 @@
 # Bundled reference files from the deals-and-due-diligence skill
 
-Contains: corporate-restructuring-financial-distress.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: corporate-restructuring-financial-distress.md | Distress: 13-week cash flow, out-of-court options, Chapter 11 and international equivalents (UK schemes and restructuring plans, StaRUG, WHOA), waterfalls and fulcrum security |
 
 ---
 

@@ -1,5 +1,23 @@
 # Post-Merger Integration: A Principal's Playbook
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- Executive Framing: Why PMI Matters More Than Deal Economics
+- The Integration Management Office: The Nerve Center
+- Day 1 Readiness: Non-Negotiable Execution
+- The Synergy Framework: Quantifying the Value
+- Cultural Integration: The Underestimated Variable
+- People and Talent: The Retention Challenge
+- IT Integration: The Longest Lead Time Item
+- Clean Room Protocols: Legal Guardrails
+- Synergy Tracking Governance: Making Numbers Stick
+- Common Consulting Engagements: Where You Add Value
+- The Integration Playbook: Key Principles
+- Carve-Outs and Transition Services Agreements
+- Cross-Border Deal Complexity
+
 ## Executive Framing: Why PMI Matters More Than Deal Economics
 
 The hard truth that separates experienced acquirers from serial destroyers: the deal economics you negotiate are almost irrelevant if you fail at integration. McKinsey and KPMG studies consistently document that 70-80% of M&A transactions destroy shareholder value, and—critically—this destruction happens predominantly during integration, not during the initial deal valuation phase. This is not a data point to note abstractly. This means if your client overpays by 15%, they can still create value through brilliant integration. Conversely, a well-priced deal with mediocre integration will destroy hundreds of millions in shareholder value.

@@ -1,6 +1,13 @@
 # Bundled reference files from the client-and-stakeholder-management skill
 
-Contains: client-political-mapping.md, stakeholder-mapping.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: client-political-mapping.md | Formal vs. actual power maps, hidden stakeholders, influence network, disposition assessment, 5 navigation strategies |
+| Source file: stakeholder-mapping.md | Stakeholder mapping, power/interest, coalition building |
 
 ---
 

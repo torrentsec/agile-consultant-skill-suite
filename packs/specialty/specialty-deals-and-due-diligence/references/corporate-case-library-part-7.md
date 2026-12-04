@@ -1,6 +1,13 @@
 # Bundled reference files from the corporate-case-library skill
 
-Contains: ma-salesforce-slack.md, ma-takeda-shire.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: ma-salesforce-slack.md | M&A: Salesforce acquisition of Slack |
+| Source file: ma-takeda-shire.md | M&A: Takeda's acquisition of Shire |
 
 ---
 

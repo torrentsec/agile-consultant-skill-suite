@@ -127,8 +127,8 @@ You don't need to code. You do need mental models.
 
 **Large Language Models (LLMs):**
 - Pattern-matching systems trained on billions of words. Incredibly good at synthesis; prone to confabulation.
-- Token limits: every LLM has a maximum context window (GPT-4: 128k tokens ≈ 100 pages). Design workflows to stay within limits.
-- Temperature & sampling: higher temperature = more creative but less reliable. Use low (0.3) for client work.
+- Context windows: every LLM has a maximum context window. Frontier models in 2026 commonly accept hundreds of thousands to a million or more tokens (a 200k-token window is roughly 150,000 words), but quality, cost and latency still degrade with very long inputs. Retrieve the relevant material rather than pasting everything in, and check the specific model's limits.
+- Sampling: higher temperature means more varied, less repeatable output. Many current reasoning models fix or limit sampling settings, so reliability comes mainly from good instructions, grounding in source documents, structured outputs and evaluation on real cases, not from tuning temperature.
 
 **Machine Learning Models:**
 - Supervised learning (labeled data): high accuracy but requires labeled training sets. Expensive to create.
@@ -156,9 +156,12 @@ You don't need to code. You do need mental models.
 - Data minimization: collect only what's necessary
 - Avoid "automated decision-making" without human review for decisions affecting individuals
 
-**EU AI Act (2024):**
-- High-risk systems (recruitment, credit scoring, law enforcement): require impact assessments, human oversight, transparency
-- Prohibited: social credit systems, subliminal manipulation
+**EU AI Act** (in force August 2024; phased application, as amended by the 2026 Digital Omnibus on AI):
+- Prohibited practices (for example social scoring, manipulative techniques, untargeted facial-image scraping) and AI-literacy duties: from 2 February 2025
+- General-purpose AI model obligations: from 2 August 2025
+- High-risk systems (for example recruitment, credit scoring, education): risk management, data governance, documentation, human oversight and conformity assessment, from 2 December 2027 for stand-alone (Annex III) systems and 2 August 2028 for AI in regulated products (Annex I)
+- Deployers of some high-risk systems (including banks and insurers using AI for creditworthiness or life/health pricing) must also run a fundamental-rights impact assessment
+- Check the current timetable with legal before quoting dates to a client
 - As a consultant, you must assess client AI system risk classifications and design governance accordingly
 
 **US Landscape (fragmented by sector):**
@@ -285,7 +288,7 @@ AI deployments attract attackers. Data breaches cost millions in fines and reput
 | **Credential Hardcoding** | Attackers find API keys in source code repos | Employee commits AWS key to GitHub; attacker mines crypto | Use secrets manager (AWS Secrets Manager, HashiCorp Vault) |
 | **Model Inversion** | Attackers reconstruct training data from model outputs | Attacker queries ML model repeatedly to recover customer records | Add differential privacy, limit query rates |
 | **Prompt Injection** | Attacker manipulates AI agent via malicious input | User inputs SQL injection into chatbot; agent executes query | Input validation, sandboxed execution, prompt shields |
-| **Data Exfiltration via AI** | Employee uses public ChatGPT with client data | Analyst pastes contract into ChatGPT for analysis; OpenAI trains on it | Data use agreements, on-prem LLMs, redaction before AI |
+| **Data Exfiltration via AI** | Employee uses a consumer AI tool with client data | Analyst pastes a client contract into a personal AI account whose terms allow training on inputs or retain data outside the firm's control | Data use agreements, on-prem LLMs, redaction before AI |
 | **Model Poisoning** | Attacker corrupts training data to degrade model | Competitor injects biased data into your churn model | Data validation, model versioning, monitoring |
 
 ### Data Governance Frameworks

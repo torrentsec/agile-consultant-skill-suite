@@ -1,6 +1,13 @@
 # Bundled reference files from the case-interview-prep skill
 
-Contains: case-bank-unconventional.md, case-cracking-drills.md. Each section starts with "Source file:".
+## Contents
+
+This file combines several reference files. Find the section you need in the table, then go to its heading ("Source file: <name>.md") and read only that section.
+
+| Section | Use it for |
+|---|---|
+| Source file: case-bank-unconventional.md | Unconventional prompts (U1–U8: talent, no-capex operations, AI business cases, location matrices, subscription break-even) and social-sector cases |
+| Source file: case-cracking-drills.md | Reflex drills: case maths, exhibit reading, 90-second structures, error hunt (D1–D16), decomposition and reconciliation (E1–E6) |
 
 ---
 
