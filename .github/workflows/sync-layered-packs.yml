@@ -1,0 +1,53 @@
+name: Rebuild layered packs
+
+# Keeps the layered-packs branch in step with main automatically, so nobody
+# has to run anything locally. When main changes, this merges main into
+# layered-packs, regenerates the packs, checks them, and pushes the result.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-layered-packs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: layered-packs
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Merge main into layered-packs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          if ! git merge --no-edit origin/main; then
+            echo "::error::main could not be merged into layered-packs automatically. A maintainer needs to resolve the conflict on the layered-packs branch."
+            exit 1
+          fi
+      - name: Rebuild packs from the skills
+        run: python3 scripts/build_packs.py
+      - name: Check skills, provenance and packs
+        run: |
+          python3 scripts/validate_skills.py skills
+          python3 scripts/check_provenance.py
+          python3 scripts/build_packs.py --check
+          python3 scripts/validate_skills.py packs
+      - name: Commit and push
+        run: |
+          git add -A packs
+          if ! git diff --cached --quiet; then
+            git commit -m "Rebuild packs from main"
+          fi
+          git push origin layered-packs
