@@ -1,5 +1,7 @@
 # Negotiations & Deal-Making
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Consultants negotiate constantly — vendor contracts, M&A terms, engagement SOWs, partnership agreements, internal resource battles. This reference covers the full toolkit: theory, tactics, and deal-specific playbooks.
 
 ## Table of Contents

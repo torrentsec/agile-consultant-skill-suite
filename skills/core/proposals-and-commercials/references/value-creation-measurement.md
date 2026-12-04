@@ -1,5 +1,7 @@
 # Value Creation Measurement Framework
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 **Audience:** Principal and Director-level consultants (9-13 years experience)
 **Purpose:** Quantify consulting impact for client boards, PE sponsors, and future business development
 **Last Updated:** 2026-04-01

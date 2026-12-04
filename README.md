@@ -81,8 +81,8 @@ copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
 └── agents/                    6 recipes of up to 8 skills each
 docs/              install guide, evals, frameworks and case-study guides
-examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
-scripts/           validate_skills.py
+examples/          demo deliverables (PDF, Excel, HTML) and eval fixtures; not part of any skill
+scripts/           validate_skills.py, eval_routing.py (routing tests), check_provenance.py
 ```
 
 ## Branches

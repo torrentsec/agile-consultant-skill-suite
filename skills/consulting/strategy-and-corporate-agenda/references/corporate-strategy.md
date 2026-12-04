@@ -1,5 +1,7 @@
 # Corporate Strategy & Portfolio Management
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Corporate strategy answers a different question than business unit strategy. Business unit strategy asks: how do we compete in this market? Corporate strategy asks: which markets should we be in, and does it make sense to own them together?
 
 ---

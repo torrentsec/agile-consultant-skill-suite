@@ -1,5 +1,7 @@
 # Product-Sense Casebank — Design, Improve, Favourite Product, Unconventional, Deck Blueprint
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Worked product-interview cases rewritten as reusable patterns. Each one follows the same shape: **prompt → who and what matters → prioritised solution → metric → the upgrade a strong candidate adds → trap**. The file also covers the **"favourite product"** question and a slide-by-slide **product case-competition deck blueprint**.
 
 Companion to `references/product-management-toolkit.md` (frameworks), `india-pm-cases.md` (in the **case-interview-prep** skill) (CIRCLES/HEART diagrams, teardowns) and `references/product-rca-casebank.md` (metric-drop diagnoses). Numbers are `[ILLUSTRATIVE]` unless marked *verify*.

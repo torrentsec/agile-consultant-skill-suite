@@ -1,5 +1,7 @@
 # Quarterly planning kit
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Readiness checklist
 **Strategy & priorities**
 - [ ] Vision / strategic themes for the quarter agreed by leadership

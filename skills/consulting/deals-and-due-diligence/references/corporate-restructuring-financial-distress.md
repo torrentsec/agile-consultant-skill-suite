@@ -1,5 +1,7 @@
 # Corporate Restructuring & Financial Distress
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Why It Matters: The Restructuring Imperative
 
 Corporate distress is not a moral failing—it is a structural misalignment between the business's operating economics and its capital structure that, if left unaddressed, destroys shareholder value within 12–18 months. The restructuring function exists to separate the viable business from the broken financial claims around it, and to execute that separation faster and cheaper than a court-ordered liquidation. In 2023–2024, distressed companies executed $347B in transactions globally (Deloitte Distressed M&A report), with out-of-court restructurings capturing 71% of volume, up from 58% in 2019. This shift reflects a structural improvement in how sophisticated stakeholders manage distress: early engagement, transparency, and coordinated negotiation rather than adversarial litigation. Understanding when and how to restructure—and when restructuring masks operational failure that must be addressed in parallel—is a core Principal-level capability.

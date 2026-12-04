@@ -1,6 +1,6 @@
 ---
 name: operating-model-designer
-description: Designs target operating models for agile and product-based delivery — team topologies, value streams, release trains, roles, decision rights, funding and governance — including options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies, etc.), org design options or a transition plan. Do not use for a single team's process questions.
+description: Designs agile and product-based target operating models — team topologies, value streams, release trains, roles, decision rights, funding and governance — with options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies), org design options or a transition plan. Not for cost-led spans-and-layers redesign (use cost-operations-and-org-design) or one team's process (use retrospective-facilitator).
 ---
 
 # Operating model designer
@@ -30,10 +30,20 @@ Use `references/tom-dimensions.md` for prompts under each.
 1. **Frame the problem**: current pain points, strategic objective, constraints (regulatory, structural, budget, political), non-negotiables. Ask for missing constraints rather than assuming them — they shape everything.
 2. **Design principles**: 5–8 principles agreed with the client (e.g. "teams are aligned to customer journeys, not systems"). Every later choice should trace to a principle.
 3. **Options**: develop 2–3 genuine options (not a straw man and a favourite). For each: description, what changes, pros, cons, risks, cost/effort, fit with constraints.
-4. **Appraisal**: score options against weighted criteria agreed with the client. Show the weighting so the recommendation is auditable.
+4. **Appraisal**: score options against weighted criteria agreed with the client. Show the weighting so the recommendation is auditable:
+
+   | Criterion | Weight | Option A | Option B | Option C |
+   |---|---|---|---|---|
+   | … | % | score (1–5) and one-line reason | … | … |
+   | **Weighted total** | 100% | | | |
 5. **Recommended model**: describe it across the design dimensions; include a structure picture (describe it for a slide: boxes, groupings, interactions).
-6. **Transition roadmap**: waves (pilot → expand → embed), with entry/exit criteria per wave, quick wins in the first 90 days, and dependencies (HR consultation, finance cycle, regulatory notification if any).
+6. **Transition roadmap**: waves (pilot → expand → embed), with entry/exit criteria per wave, quick wins in the first 90 days, and dependencies (HR consultation, finance cycle, regulatory notification if any):
+
+   | Wave | Scope | Timing | Entry criteria | Exit criteria | Dependencies |
+   |---|---|---|---|---|---|
 7. **Risks & mitigations**, including people impact.
+
+**What good looks like:** `references/example-operating-model-designer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 

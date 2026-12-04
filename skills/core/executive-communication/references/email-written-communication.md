@@ -1,5 +1,7 @@
 # Email & Written Communication for Consultants
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The average senior executive receives 150+ emails a day. Your email will be skimmed in 8 seconds or less. If your point isn't in the first two lines, it may never be read.
 
 ---

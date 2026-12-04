@@ -1,0 +1,47 @@
+name: Routing evals
+
+# Checks that skill descriptions still route the prompts in docs/evals.md to the
+# right skill. The coverage check runs offline on every change. The model-based
+# check runs only when the repository has an ANTHROPIC_API_KEY secret.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/**/SKILL.md'
+      - 'docs/evals.md'
+      - 'scripts/eval_routing.py'
+  pull_request:
+    paths:
+      - 'skills/**/SKILL.md'
+      - 'docs/evals.md'
+      - 'scripts/eval_routing.py'
+  workflow_dispatch:
+
+jobs:
+  routing:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Every skill has a routing prompt
+        run: python3 scripts/eval_routing.py --coverage
+      - name: Route every prompt with a model
+        if: env.ANTHROPIC_API_KEY != ''
+        run: |
+          pip install anthropic
+          python3 scripts/eval_routing.py --report routing-report.md
+      - name: Explain the skipped model check
+        if: env.ANTHROPIC_API_KEY == ''
+        run: echo "::notice::Model-based routing eval skipped. Add an ANTHROPIC_API_KEY repository secret to run it."
+      - name: Keep the report
+        if: always() && env.ANTHROPIC_API_KEY != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: routing-report
+          path: routing-report.md
+          if-no-files-found: ignore

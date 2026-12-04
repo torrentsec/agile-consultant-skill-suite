@@ -1,5 +1,7 @@
 # Story splitting patterns
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 | Pattern | Split by | Example |
 |---|---|---|
 | Workflow steps | Steps in a user journey | Apply for loan → (1) enter details, (2) upload documents, (3) submit |

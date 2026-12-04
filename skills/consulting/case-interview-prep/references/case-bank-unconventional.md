@@ -1,5 +1,7 @@
 # Case Bank — Unconventional Cases (People, Operations, Technology, Social)
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 A drill bank for the cases that do **not** fit a profitability, market-entry, pricing or M&A template: hiring and attrition, plant capacity with every obvious lever banned, IT integration of an acquired site, digitisation on a fixed budget, an AI service business case, location choice, a subscription break-even, and public or social outcomes. Same compact format as `case-bank-worked.md` (**Setup / Structure / Spine / Aha / Trap**), plus an **Error fixed** callout wherever a common calculation or logic slip needs correcting, and a **Pairs with** line pointing to the deeper reference.
 
 ## What makes a case "unconventional", and why candidates fail it

@@ -1,5 +1,7 @@
 # Stakeholder Interviewing & Workshop Facilitation
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The ability to extract insight from people — through interviews, workshops, and facilitated sessions — is one of the most underrated consulting skills. Analysis tells you what happened; people tell you why. This reference covers how to design, run, and synthesize qualitative research at a professional level.
 
 ## Table of Contents

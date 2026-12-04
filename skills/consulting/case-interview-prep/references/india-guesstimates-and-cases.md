@@ -1,5 +1,7 @@
 # India Guesstimates, Benchmarks & Case Drills
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 Companion to `references/guesstimates-and-frameworks-quantified.md` and `references/case-bank-worked.md`, tuned to the **Indian market**: worked guesstimates drawn as segment trees, a benchmark-numbers cheat sheet, compact sector snapshots, and case drills A–S (profitability, market entry, pricing, growth, operations and public sector). Every figure here is an **approximate, directional benchmark** for structuring — label anything you compute on top as `[ILLUSTRATIVE]` and sanity-check the arithmetic before presenting.
 
 ---

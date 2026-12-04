@@ -1,5 +1,7 @@
 # Analytical Tools & Quantitative Methods
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 This reference covers the quantitative toolkit every management consultant needs: financial analysis, data analysis, modeling, and the math behind common consulting analyses.
 
 ## Table of Contents

@@ -24,6 +24,21 @@ Senior stakeholders read status reports to answer three questions: *Are we on tr
 5. **Top risks and issues** (max 5): impact, likelihood, mitigation, owner, date. Escalate anything that needs steerco action.
 6. **Next period**: 3–5 key activities.
 
+## Output shape
+
+One page, in this order (full template and RAG definitions in `references/template.md`):
+
+```
+[RAG]: <headline sentence: status + the one thing that matters>
+Decisions / asks:      # | ask | why now | owner | by        (or "None this period")
+Workstreams:           workstream | RAG | trend ↑→↓ | one-line reason
+Outcomes:              measure | baseline | target | current | change since last
+Top risks and issues:  type | description | impact | likelihood | mitigation | owner | date   (max 5)
+Next period:           3–5 activities
+```
+
+**What good looks like:** `references/example-steering-report-writer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 
 - **Honest RAG.** Never report green when a milestone or outcome is at risk. If the inputs suggest a worse status than the user proposes, say so and explain why; the user decides.

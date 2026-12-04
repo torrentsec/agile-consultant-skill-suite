@@ -1,5 +1,7 @@
 # Cross-Border M&A Execution — Structuring, Clearances, and Signing-to-Closing
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 > **When to read this.** You are advising on, diligencing, or modeling a private acquisition that crosses at least one border — or a domestic deal in an unfamiliar jurisdiction. This file is the *execution* layer that sits underneath valuation, synergy, and integration work. It answers: *How is the deal actually done here, what can stop it, and how long does it take?* For the negotiation of the purchase agreement itself, read `spa-deal-terms-benchmarking.md`. For diligence mechanics, read `due-diligence-deep-dive.md` and `data-room-speed-reading.md`. For after-close, read `post-merger-integration.md`.
 
 Cross-border private M&A rewards people who treat *legal and regulatory execution as a workstream with its own critical path*, not as paperwork that follows the deal. Deals rarely die on price. They die on a foreign-investment veto, a merger-control Phase II, a failure to transfer a key contract or licence, a withholding-tax surprise, or a closing mechanic nobody sequenced. The elite operator builds the execution map on Day 1 alongside the valuation model.

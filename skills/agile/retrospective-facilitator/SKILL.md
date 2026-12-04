@@ -31,6 +31,8 @@ The point of a retrospective is one or two improvements the team actually makes,
 
 **C. Health check** (if asked) — use the team health dimensions in `references/formats.md`; show trends if prior results exist.
 
+**What good looks like:** `references/example-retrospective-facilitator.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 
 - Blameless: refer to systems and processes, never named individuals, in write-ups.

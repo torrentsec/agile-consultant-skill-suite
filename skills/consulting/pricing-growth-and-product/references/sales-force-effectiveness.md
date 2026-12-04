@@ -1,5 +1,7 @@
 # Sales Force Effectiveness & Commercial Excellence
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## The Commercial Excellence Imperative
 
 Revenue growth is the primary objective of every commercial organization, yet most companies systematically underperform their revenue potential not because of product gaps or market conditions, but because of structural deficiencies in how they have organized, incented, and equipped their sales forces. Research from Gartner consistently finds that approximately 60% of salespeople perform below their potential — not because they lack talent, but because the system around them (territory design, quota allocation, compensation structure, pipeline management discipline) constrains their performance.

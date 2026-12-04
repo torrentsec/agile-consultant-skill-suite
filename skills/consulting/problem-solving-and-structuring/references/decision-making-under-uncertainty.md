@@ -1,5 +1,7 @@
 # Decision-Making Under Uncertainty
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## The Core Reality
 
 You will never have perfect information. Your job isn't to wait for certainty — certainty isn't coming. Your job is to make the best possible decision given what you know right now, and to be honest about what you don't. That's what clients pay for. They're paying for your ability to navigate ambiguity, not to freeze in it.

@@ -1,5 +1,7 @@
 # Logic and Synthesis: Building Arguments That Hold
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 You'll spend three years learning two things that look different but are actually the same: how to build logically sound arguments, and how to see the pattern across findings that isn't visible in any single piece of analysis. These separate a good analyst from a consultant.
 
 ## Logic vs. Evidence — Knowing the Difference

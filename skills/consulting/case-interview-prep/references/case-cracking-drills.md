@@ -1,5 +1,7 @@
 # Case-Cracking Drills — Math, Exhibits & Structuring
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The five reflexes that separate a clean case from a shaky one: **fast accurate math** (Part A), **reading an exhibit for the "so what" in seconds** (Part B), **structuring a novel prompt cold** (Part C), **catching a flawed number before it reaches the answer** (Part D), and **decomposing and reconciling a change** (Part E). This file is a drill ground for all five, in native, reusable form. Use it to *build reflexes* — not to memorise answers.
 
 Pairs with: `guesstimation.md` and `guesstimates-and-frameworks-quantified.md` (market sizing), `quantitative-toolkit.md` (unit economics, price waterfall), `data-visualization.md` (building charts — the inverse skill), `case-bank-interview-classics.md` (full cases to apply these on), `case-facilitation-and-scoring.md` (how these are scored).

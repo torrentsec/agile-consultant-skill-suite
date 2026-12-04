@@ -1,5 +1,7 @@
 # Pyramid writing quick guide (first agile-suite version)
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 > The full text of the `pyramid-executive-writing` skill from the first version of this suite, kept word for word (skill names updated) because it was later merged into this skill. Contains the compact pyramid-principle guide: governing thought, SCQA, key line, rendering formats including articles, action-title rules and an editing checklist.
 
 # Pyramid executive writing

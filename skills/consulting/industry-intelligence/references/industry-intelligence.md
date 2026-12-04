@@ -1,5 +1,7 @@
 # Industry Intelligence: Quick Reference for Fast Orientation
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 A consultant's cheat sheet for getting useful context in any industry. The patterns repeat; recognizing them saves weeks.
 
 ---

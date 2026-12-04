@@ -1,5 +1,7 @@
 # Managing Analysts: A Reference for First-Time Senior Associates
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## The Mindset Shift: From Doing to Enabling
 
 When you move from analyst to senior associate, your job changes from "produce the best analysis" to "help someone else produce good analysis." This sounds simple. It's not.

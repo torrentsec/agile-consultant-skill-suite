@@ -1,5 +1,7 @@
 # The Micro-Skills System: Building Executive Presence Through Daily Habits
 
+> Last reviewed: 2026-04 (date from the original author's note at the end). Re-check dated figures before client use.
+
 **A Management Consulting Masterclass**
 *The granular, daily habits that build credibility, professional presence, and operational excellence*
 

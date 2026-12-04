@@ -1,5 +1,7 @@
 # Consulting Career: Thriving Inside the Firm
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The skills that get you into consulting aren't the same skills that get you promoted. Case performance and analytical rigor earn you the job. Client impact, team leadership, and business development sustain and advance your career.
 
 ---

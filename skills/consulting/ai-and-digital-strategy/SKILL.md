@@ -1,6 +1,6 @@
 ---
 name: ai-and-digital-strategy
-description: AI, GenAI and digital strategy: use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for agile delivery coaching (use the agile skills).
+description: AI, GenAI and digital strategy: use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for AI regulation in financial services (use regulated-industry-lens) or agile delivery coaching (use backlog-coach).
 ---
 
 # AI and digital strategy
@@ -23,6 +23,8 @@ AI regulation and vendor landscapes change quickly: verify dates, rules and prod
 - **Roadmap** in three waves with exit criteria, and a governance one-pager (decision forums, inventory, approval points).
 - For a board or steerco, an exec summary first (see **executive-communication**).
 
+**What good looks like:** `references/example-ai-and-digital-strategy.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -40,3 +42,4 @@ Open a file only when the task needs it.
 | AI operating model: human-AI team design, AI literacy for leaders, AI risk register and controls, trust calibration | `references/ai-orchestration.md` |
 | Product thinking, MVPs and digital delivery | `references/product-thinking-digital.md` |
 | Technology vendor selection: five-phase process, client-designed demo scripts, independent references, commercial terms (escalation caps, data portability), build vs buy | `references/technology-vendor-selection.md` |
+| A worked example of good output | `references/example-ai-and-digital-strategy.md` |

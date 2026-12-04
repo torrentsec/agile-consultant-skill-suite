@@ -1,5 +1,7 @@
 # Governance Failure Case Study: The IL&FS Collapse
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

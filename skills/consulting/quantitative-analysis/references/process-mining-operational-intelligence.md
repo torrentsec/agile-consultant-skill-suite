@@ -1,5 +1,7 @@
 # Process Mining & Operational Intelligence
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 **Skill Level:** Partner / Director (9-13 years experience)
 **Domain:** Operations Excellence, Digital Transformation, Automation Strategy
 **Updated:** 2026

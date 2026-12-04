@@ -1,5 +1,7 @@
 # Specialist roster and routing
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 > Who owns what on a multi-specialist engagement, how to route a workstream to the right specialist, and the order specialists usually work in. For the engagement manager (EM).
 
 ---

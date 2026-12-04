@@ -1,6 +1,6 @@
 ---
 name: cost-operations-and-org-design
-description: Cost transformation, operations and organisation design: problem-type playbooks, functional deep dives (procurement, supply chain, IT, HR), cost restructuring, zero-based and spans-and-layers design, decision rights (RAPID, DACI), operating model translation and capability assessment. Use when the user is cutting cost, redesigning an organisation, clarifying decision rights or assessing capabilities. For agile or product operating models, use operating-model-designer.
+description: Cost transformation, operations and organisation design: problem-type playbooks, functional deep dives (procurement, supply chain, IT, HR), cost restructuring, zero-based and spans-and-layers design, decision rights (RAPID, DACI), operating model translation and capability assessment. Use when the user is cutting cost, redesigning an organisation, clarifying decision rights or assessing capabilities. Not for agile or product operating models (use operating-model-designer).
 ---
 
 # Cost, operations and organisation design
@@ -25,6 +25,8 @@ description: Cost transformation, operations and organisation design: problem-ty
 - Every number is sourced, from the user's data or labelled `[ILLUSTRATIVE]`.
 - Headcount changes name the consultation and communication steps.
 
+**What good looks like:** `references/example-cost-operations-and-org-design.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -45,3 +47,4 @@ Open a file only when the task needs it.
 | Decision rights: RAPID, DARE and DACI, decision inventory workshop, broken patterns, escalation paths | `references/decision-rights-architecture.md` |
 | Turning a design into a full operating model across six components, and communicating it | `references/operating-model-translation.md` |
 | Strategy-to-capability translation, Build/Buy/Borrow/Bridge, 3-dimension assessment, capability roadmap | `references/capability-assessment-talent.md` |
+| A worked example of good output | `references/example-cost-operations-and-org-design.md` |

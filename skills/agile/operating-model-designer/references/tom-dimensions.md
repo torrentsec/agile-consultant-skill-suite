@@ -1,5 +1,7 @@
 # TOM design prompts
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 **Value streams & products**
 - What are the customer journeys, products or platforms that create value? Which are operational vs development value streams?
 - Where do the biggest hand-offs sit today?

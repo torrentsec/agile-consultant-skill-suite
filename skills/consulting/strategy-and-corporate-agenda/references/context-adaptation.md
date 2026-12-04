@@ -1,5 +1,7 @@
 # Context Adaptation: Consulting Across Different Client Types
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Management consulting isn't one thing. The frameworks are the same; everything else changes. A PE-backed portfolio company, a Fortune 500 corporation, a venture-backed startup, a government agency, a nonprofit, a family business—each requires a fundamentally different approach. You need to adapt before you arrive, not after you realize your playbook doesn't fit.
 
 ## 1. Private Equity / PE-Backed Portfolio Companies

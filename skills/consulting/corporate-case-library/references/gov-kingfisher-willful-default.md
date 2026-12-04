@@ -1,5 +1,7 @@
 # Governance Failure Case Study: Kingfisher Airlines and Willful Default
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

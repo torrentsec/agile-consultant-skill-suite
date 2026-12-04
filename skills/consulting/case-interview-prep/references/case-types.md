@@ -1,5 +1,7 @@
 # Case Type Playbooks
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Every consulting case falls into a handful of archetypes. This reference gives you the playbook for each: the standard structure, key questions, common traps, and what "great" looks like.
 
 ## Table of Contents

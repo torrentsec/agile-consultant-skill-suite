@@ -1,5 +1,7 @@
 # Workshop Facilitation Reference
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 *For the working session leader. Not theory—just what works.*
 
 ---

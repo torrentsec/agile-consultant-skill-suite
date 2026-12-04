@@ -1,5 +1,7 @@
 # Data Visualization for Consultants
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The chart is not the insight. The insight is the insight. The chart is just the fastest way to transfer it.
 
 ---

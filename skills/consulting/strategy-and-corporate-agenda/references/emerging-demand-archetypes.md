@@ -1,5 +1,7 @@
 # Emerging Demand Archetypes — Pattern-First Project Mapping
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 ## What This File Does
 
 Most consulting briefs are underspecified at arrival. A client says "we need to think about AI" or "help us on supply chain" — and the undiscerning consultant treats it as a blank slate. The elite move is to pattern-match immediately: which of the five dominant demand archetypes does this map to? Each archetype has a known project shape, a standard cast of workstreams, common risks, and proven levers. Using this file, you should be able to walk into any brief and generate a credible Day 1 hypothesis about what the engagement will actually look like — before you've done a single interview.

@@ -1,5 +1,7 @@
 # Enterprise Risk Management & Quantitative Risk Analysis
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## 1. Enterprise Risk Management Framework
 
 ### ISO 31000 & COSO ERM

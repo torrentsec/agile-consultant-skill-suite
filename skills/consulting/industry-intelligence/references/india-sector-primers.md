@@ -1,5 +1,7 @@
 # India Sector Primers — Market Structure at a Glance
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 Fast, partner-level orientation for twenty-eight Indian sectors: the market shape, who leads, the value chain, the KPIs to speak in, the regulator, and the recurring case tension. Use immediately after problem framing on any India engagement or case, alongside `references/india-corporate-houses.md` (who the incumbents are) and `references/industry-heuristics.md` / `references/industry-intelligence.md` (global sector economics). Companion to `references/industry-heuristics.md`.
 
 **All figures are approximate, directional benchmarks** for structuring, not sourced facts — market sizes and growth rates move, so refresh before quoting to a client and label anything you extrapolate `[ILLUSTRATIVE]`. **Figures are dated** (mostly ~FY25–FY26 or CY2025, as stated next to each number; FY = April–March) and go stale within a year, so re-check the latest release before any client use. Every size is only as good as its metric: read the **Size & growth** bullet (what is measured, as of when, over which window) before quoting it, and run the checks in [Sizing traps across sectors](#sizing-traps-across-sectors).

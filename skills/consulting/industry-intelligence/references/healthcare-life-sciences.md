@@ -1,5 +1,7 @@
 # Healthcare & Life Sciences: MBB Consulting Reference
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 ## Executive Overview
 
 The healthcare and life sciences sector represents approximately 18% of US GDP (~$4.8 trillion annually) and operates across distinct but interconnected value chains: hospital/health systems, pharmaceutical manufacturers, medical devices, payers (insurance), pharmacy benefit managers, and specialized service providers. Each segment operates under distinct economic models, regulatory frameworks, and strategic imperatives. This reference synthesizes financial benchmarks, regulatory pathways, key performance indicators, and structural dynamics essential for conducting partner-level engagements.

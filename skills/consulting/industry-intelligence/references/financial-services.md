@@ -1,5 +1,7 @@
 # Financial Services Consulting Reference
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 ## 1. Banking Sector Economics
 
 ### Core Performance Metrics

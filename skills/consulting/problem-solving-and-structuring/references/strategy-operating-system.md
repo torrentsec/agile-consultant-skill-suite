@@ -1,5 +1,7 @@
 # The Strategy Operating System — Diagnose → Map → Choose → Execute → Govern → Communicate
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 A reusable engagement backbone: twenty modular strategy plays plus one master mode that chains them. Each play is the set of questions a good strategy partner asks, packaged so you run them deliberately rather than from memory. Pull a single play off the shelf when that is all the problem needs; run the full six-stage cycle when the decision is big enough to earn it — a market entry, a turnaround, a bet-the-quarter investment.
 
 This module is an operating layer on top of the rest of the library. Every play ends with a **Connects to** line pointing at the deeper reference files that expand the framework, the math, or the delivery craft. Treat this file as the spine and those files as the muscle.

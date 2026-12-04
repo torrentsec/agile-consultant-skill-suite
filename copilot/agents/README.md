@@ -20,4 +20,5 @@ Every recipe includes **knowledge-base-first**, so the agent looks in your firm'
 1. Create the agent and paste `copilot/instructions-template.md` into **Instructions**, with the brackets filled in.
 2. Add your knowledge base under **Knowledge** (for example a SharePoint library of methods, templates and case studies).
 3. Zip each skill in the recipe the Microsoft way (see [docs/install.md](../../docs/install.md)) and upload it under **Skills**.
-4. Try the recipe's test prompts. In the activity or reasoning view, check that the expected skill was used.
+4. Paste the recipe's **guardrails** block at the end of the instructions (specialist recipes) and run its failure-mode tests.
+5. Try the recipe's test prompts. In the activity or reasoning view, check that the expected skill was used.

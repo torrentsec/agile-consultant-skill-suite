@@ -1,5 +1,7 @@
 # Communication Under Pressure: MBB Consultant Reference
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## 1. When a Client Challenges Your Analysis
 
 A partner says: "I don't buy that number." Your instinct is to defend. Don't.
