@@ -237,6 +237,7 @@ def router(pack, layer, spec, members, mapping, bundles):
             lines.append(f"| `references/{fname}` | {what} (from {m['name']}) |")
     lines += ["", "## Layers", "",
               "Agents are built in layers: the three base packs, then one specialty, one industry and one geography pack. "
+              "An engagement-manager agent takes the lead pack in place of a specialty and orchestrates specialist agents. "
               "See `copilot/agents/README.md` in the repository.", ""]
     return "\n".join(lines)
 

@@ -1,6 +1,6 @@
 # Consulting Skills for Copilot
 
-**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 27 skills, bundled into 14 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
+**Consulting skills for Microsoft Copilot agents, packaged in layers.** Every agent gets the same base packs; you add one specialty, one industry and one geography. 28 skills, bundled into 15 packs, that plug into your firm's own knowledge base. Built to the [Agent Skills](https://agentskills.io) standard, so the same skills also work in GitHub Copilot and Claude.
 
 > Based on [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry. This fork restructures that knowledge base into Copilot-sized skills and adds an agile transformation suite. See `NOTICE`.
 
@@ -20,6 +20,8 @@ Every skill is built to Microsoft's limits (under 20,000 characters of instructi
 | 4. Geography | One | UK (others coming) |
 
 That's 6 skills per agent, within Agent Builder's limit of 8. Example: an agile consultant for UK banks = 3 base + `specialty-agile` + `industry-financial-services` + `geo-uk`. More examples in [`copilot/agents/`](copilot/agents/).
+
+**Engagement manager agent.** To run engagements that cross specialisms, build one specialist agent per specialty and an engagement-manager agent that orchestrates them: 3 base packs + `lead-engagement-manager` + one industry + one geography, with the specialists connected in Copilot Studio. You uncomment the specialists in play in its instructions. See [`copilot/agents/engagement-manager.md`](copilot/agents/engagement-manager.md).
 
 ## Quick start (Copilot Studio or Agent Builder)
 
@@ -41,6 +43,7 @@ Use packs for layered agents and wherever the 8-skill limit applies. Use individ
 | Skill | Use it for | Files |
 |---|---|---|
 | [`client-and-stakeholder-management`](skills/core/client-and-stakeholder-management/SKILL.md) | Stakeholder maps, comms plans, change impact, difficult clients | 10 |
+| [`engagement-manager`](skills/core/engagement-manager/SKILL.md) | Orchestrate specialist agents: workstreams, handoff briefs, integration and QA, engagement log | 4 |
 | [`executive-communication`](skills/core/executive-communication/SKILL.md) | Pyramid principle, exec summaries, storylines, board papers | 12 |
 | [`knowledge-base-first`](skills/core/knowledge-base-first/SKILL.md) | Search your firm's own material first, cite it, flag gaps | 1 |
 | [`proposals-and-commercials`](skills/core/proposals-and-commercials/SKILL.md) | Proposals, RFP responses, SoWs, pricing and scope control | 10 |
@@ -97,21 +100,22 @@ The `scripts/` folder is for the repository's own maintenance. GitHub runs those
 ## Repo layout
 
 ```
-skills/            the source: 27 individual skills
-├── core/          6 skills any consultant uses
+skills/            the source: 28 individual skills
+├── core/          7 skills any consultant uses
 ├── agile/         8 agile and transformation skills
 ├── consulting/   12 management consulting skills
 └── geo/           1 geography skill (UK)
 packs/             generated layered packs (don't edit by hand)
 ├── packs.json     which skills go in which pack
 ├── base/          3 packs every agent gets
+├── lead/          1 pack for an engagement-manager agent
 ├── specialty/     7 packs, choose one
 ├── industry/      2 packs, choose one
 ├── geo/           1 pack, choose one
 └── extras/        1 optional pack
 copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
-└── agents/                    how to build a layered agent, with examples
+└── agents/                    how to build a layered agent, and an engagement-manager agent
 docs/              install guide, evals, frameworks and case-study guides
 examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
 scripts/           maintenance checks that GitHub runs automatically (not needed to use the skills)
