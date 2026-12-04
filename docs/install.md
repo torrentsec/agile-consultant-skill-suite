@@ -46,7 +46,7 @@ Check: open the zip. You should see one folder named after the skill, with `SKIL
 4. Test with the prompts in `docs/evals.md` and check the activity view to see which skill or pack fired.
 
 ### Agent Builder (Microsoft 365 Copilot)
-Same as Copilot Studio, but an agent can have **at most 8 skills**. Use the layered packs: 3 base + 1 specialty + 1 industry + 1 geography = 6 (see `copilot/agents/README.md`).
+Same as Copilot Studio, but an agent can have **at most 8 skills**. Use the layered packs: 3 base + 1 specialty + 1 industry + 1 geography = 6 (see `copilot/agents/README.md`). Agent Builder can't connect agents to each other, so an engagement-manager agent there is a single agent with up to two specialty packs (see `copilot/agents/engagement-manager.md`).
 
 ### Copilot Chat (personal)
 Home → **Agents** → **More agents** → **Add → Upload skill**, then upload a skill's zip or its `SKILL.md`. Needs a Microsoft 365 Copilot licence.

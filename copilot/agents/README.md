@@ -8,6 +8,7 @@ Every consultant agent gets the same foundation, then you choose what makes it s
 | 2. Specialty | **One** | `specialty-agile`, `specialty-operating-model-and-org`, `specialty-tech-and-ai-strategy`, `specialty-corporate-strategy`, `specialty-pricing-and-growth`, `specialty-deals-and-due-diligence`, `specialty-transformation-delivery` |
 | 3. Industry | **One** | `industry-financial-services`, `industry-cross-sector` (all other sectors until they get their own pack) |
 | 4. Geography | **One** | `geo-uk` |
+| Lead (engagement manager only) | **Instead of a specialty** | `lead-engagement-manager` |
 | Optional | Any | `extras-case-interview-and-career` |
 
 That's **6 skills per agent**, inside Agent Builder's limit of 8, leaving room for a second specialty or the extras pack. Copilot Studio allows up to 100 skills, so there you can add more specialties.
@@ -23,6 +24,10 @@ The packs are in `packs/<layer>/<pack>/`. Each is one skill: a short router (`SK
 | Tech and AI strategy, UK insurers | 3 base + `specialty-tech-and-ai-strategy` + `industry-financial-services` + `geo-uk` |
 | Deals adviser, UK mid-market | 3 base + `specialty-deals-and-due-diligence` + `industry-cross-sector` + `geo-uk` |
 | Transformation lead with agile depth, UK bank (Copilot Studio) | 3 base + `specialty-transformation-delivery` + `specialty-agile` + `industry-financial-services` + `geo-uk` |
+
+## Engagement manager agent
+
+A specialist agent goes deep in one specialty. For engagements that cross specialisms, add an **engagement-manager agent** that frames the question, briefs the specialist agents, and reconciles their answers into one. It takes the `lead-engagement-manager` pack in place of a specialty, and its instructions have a block per specialist that you uncomment for the ones in play. The full recipe, including descriptions for each specialist agent and the return contract they follow, is in [engagement-manager.md](engagement-manager.md).
 
 ## Setting it up
 

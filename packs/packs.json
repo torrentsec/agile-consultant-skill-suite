@@ -17,6 +17,13 @@
       "skills": ["core/executive-communication", "core/client-and-stakeholder-management", "core/workshop-designer"]
     }
   },
+  "lead": {
+    "lead-engagement-manager": {
+      "title": "Lead pack: engagement manager",
+      "description": "Runs a consulting engagement across several specialisms: frames the client question, splits it into workstreams, routes each to the right specialist agent or pack, writes handoff briefs, then integrates, reconciles and quality-checks the outputs into one answer, keeping an engagement log. Use for running, planning or pulling together an engagement that spans two or more specialisms. Lead layer: for an engagement-manager agent; add to the three base packs instead of a specialty pack.",
+      "skills": ["core/engagement-manager"]
+    }
+  },
   "specialty": {
     "specialty-agile": {
       "title": "Specialty pack: agile transformation",

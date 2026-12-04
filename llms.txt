@@ -1,6 +1,6 @@
 # Consulting Skills for Copilot
 
-> Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude, packaged in layers (base, specialty, industry, geography) to fit an 8-skill agent. 27 skills: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, executive communication, stakeholders, workshops, proposals, steering reports) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep) and UK geography context. Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
+> Agent Skills for consultants, built for Microsoft Copilot agents and compatible with GitHub Copilot and Claude, packaged in layers (base, specialty, industry, geography) to fit an 8-skill agent. 28 skills: agile transformation (maturity assessment, operating model design, retrospectives, planning, backlog, metrics, coaching, regulated-industry checks), core consulting (knowledge-base-first, engagement manager orchestrating specialist agents, executive communication, stakeholders, workshops, proposals, steering reports) and management consulting (problem solving, quantitative analysis, strategy, AI, pricing, deals, cost and org design, transformation delivery, industry primers, case interview prep) and UK geography context. Apache 2.0. Based on claude-skill-management-consultant-B1 by DogInfantry.
 
 ## Core
 
@@ -8,6 +8,7 @@
 - [Install guide](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/docs/install.md): Microsoft Copilot, GitHub Copilot and Claude, including zip layouts
 - [Layered packs](https://github.com/torrentsec/consulting-skills-for-copilot/tree/main/packs): Base, specialty, industry and geography packs generated from the skills
 - [Building an agent](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/copilot/agents/README.md): How to choose packs
+- [Engagement manager agent](https://github.com/torrentsec/consulting-skills-for-copilot/blob/main/copilot/agents/engagement-manager.md): An orchestrator agent that briefs and combines specialist agents
 - [Skills](https://github.com/torrentsec/consulting-skills-for-copilot/tree/main/skills): All skills by collection
 
 ## Optional
