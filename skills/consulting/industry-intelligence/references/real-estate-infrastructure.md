@@ -1,5 +1,18 @@
 # Real Estate & Infrastructure: A Principal's Reference
 
+## Contents
+
+This is a long file. Find the section you need here and read only that section.
+
+- 1. Real Estate Fundamentals and Asset Economics
+- 2. Property Types and Sector Analysis
+- 3. Real Estate Private Equity and Investment Structures
+- 4. REITs: Structure, Metrics, and Consulting Implications
+- 5. Infrastructure: Asset Classes and Economics
+- 6. PPP/PFI Mechanics and Risk Allocation
+- 7. Proptech and Digital Transformation in Real Estate
+- 8. Common Consulting Engagements in Real Estate and Infrastructure
+
 ## 1. Real Estate Fundamentals and Asset Economics
 
 The foundation of real estate investment analysis rests on the capitalization rate framework. The cap rate, defined as NOI divided by property value, represents the unlevered return on a fully paid property and serves as the primary valuation metric in real estate. This metric exhibits an inverse relationship with prevailing interest rates due to its role as a risk-adjusted discount rate. When the Federal Reserve raises policy rates, cap rates typically expand (rise) as investors demand higher yields to compensate for increased cost of capital and macro uncertainty. Conversely, in low-rate environments, cap rates compress as the required yield threshold decreases. The current market environment as of Q1 2026 reflects the following illustrative ranges by asset class: multifamily residential assets trade in the 4.5–5.5% cap rate range for stabilized, Class A properties with strong demographic tailwinds, while Class A office assets (trophy buildings in gateway CBDs) command cap rates of 6–8% due to secular headwinds from hybrid work. Industrial and logistics properties, benefiting from sustained e-commerce penetration, price in the 4.5–5.5% range despite construction headwinds. Retail assets trade at 6.5–8%, with significant variation between grocery-anchored and discretionary retail, and hospitality assets remain volatile, pricing in the 7–9% range as the sector stabilizes post-pandemic.

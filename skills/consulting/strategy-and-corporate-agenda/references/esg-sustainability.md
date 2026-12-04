@@ -12,7 +12,7 @@ Not all ESG issues are equally relevant to every business. Materiality assessmen
 - **Financial materiality (outside-in):** Which ESG issues create financial risk or opportunity for the business? Climate physical risks to supply chains, water scarcity affecting manufacturing, carbon pricing affecting cost structures — these affect enterprise value.
 - **Impact materiality (inside-out):** Which of the company's activities have significant positive or negative effects on society and environment? Labor practices in the supply chain, GHG emissions, product safety — these represent the company's footprint in the world.
 
-Double materiality (used in EU reporting frameworks) requires disclosing both. Financial materiality is required in the US under SEC rules.
+Double materiality (used in EU reporting frameworks) requires disclosing both. In the US, financial materiality is the lens of SEC disclosure generally (the SEC's dedicated 2024 climate rule is not in effect; the SEC stopped defending it in 2025).
 
 **Running a materiality assessment:**
 1. Identify all potentially relevant ESG topics (use GRI's topic list as a starting point — 40+ categories)
@@ -64,15 +64,15 @@ The broadest and most widely used. Covers all three dimensions comprehensively. 
 Industry-specific. 77 industry standards identifying the financially material ESG topics for each sector. Audience: investors. Approach: financially material metrics that affect enterprise value. Best for investor-focused disclosure and integration with financial reporting.
 
 **TCFD (Task Force on Climate-related Financial Disclosures):**
-Climate-specific. Four pillars: Governance (board oversight of climate risk), Strategy (how climate affects strategy), Risk Management (how climate risk is identified and managed), Metrics & Targets (KPIs and targets). Now mandatory in many jurisdictions and integrated into IFRS S2.
+Climate-specific. Four pillars: Governance (board oversight of climate risk), Strategy (how climate affects strategy), Risk Management (how climate risk is identified and managed), Metrics & Targets (KPIs and targets). The TCFD disbanded in 2023 after handing its work to the ISSB; its four pillars live on inside IFRS S2, so new work should cite IFRS S2 (or the local adoption of it) rather than TCFD.
 
 **CSRD/ESRS (EU Corporate Sustainability Reporting Directive):**
-New EU mandatory framework effective 2024+. Requires double materiality assessment. More comprehensive than anything previously required. Affects EU companies and many non-EU companies operating in the EU.
+EU mandatory framework, phased in from financial year 2024 and then narrowed by the Omnibus I directive (2026): mandatory scope is now EU companies with more than 1,000 employees and €450m turnover, plus large non-EU groups with significant EU turnover; companies not yet reporting start with FY2027. Requires a double materiality assessment against the (simplified) ESRS. Check whether the client is actually in scope before scoping work [TO VERIFY current thresholds].
 
 **ISSB/IFRS S1 and S2:**
 Global baseline standards for sustainability disclosure. S1 covers general sustainability disclosures; S2 covers climate specifically. Increasingly adopted by countries as the regulatory standard.
 
-**Practical advice:** Use SASB to identify your material issues. Use TCFD structure to report on climate. Use GRI for comprehensive stakeholder disclosure. Report against ISSB/CSRD as regulatory requirements apply.
+**Practical advice:** Use SASB to identify your material issues. Use TCFD structure to report on climate. Use GRI for comprehensive stakeholder disclosure. Report against ISSB (or its local adoption, such as UK SRS) and CSRD where the client is in scope.
 
 ---
 

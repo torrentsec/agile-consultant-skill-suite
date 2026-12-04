@@ -26,7 +26,7 @@ Zip the **contents** of the skill folder, not the folder itself.
 
 Check: open the zip. You should see `SKILL.md` straight away, not a folder.
 
-A skill without a `references/` folder can be uploaded as `SKILL.md` on its own.
+A skill without a `references/` folder can be uploaded as `SKILL.md` on its own in Copilot Studio and Copilot Chat. Agent Builder needs a zip.
 
 ## Zipping for Claude (folder at the root)
 
@@ -75,6 +75,8 @@ Copy skill folders (without the collection level) into `.github/skills/` in a re
 | Companion files | Up to 20 per skill, 10 MB per skill | Copilot Cowork |
 | Directory depth | Maximum 3 | Agent Builder |
 | Skills per agent | 8 | Agent Builder |
+| Files across all of an agent's skills | 350 | Agent Builder |
+| Zip size | 50 MB | Agent Builder |
 | Skills per agent | 100 | Copilot Studio |
 | `name` | 1–64 lowercase letters, digits, hyphens; matches folder | All |
 | `description` | Up to 1,024 characters | All |

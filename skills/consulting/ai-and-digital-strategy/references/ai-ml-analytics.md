@@ -116,13 +116,13 @@ A common failure mode: companies jump to use cases (Layer 3) without fixing the 
 ### Build vs. Buy vs. Partner Decision
 - **Build**: Core differentiator, proprietary data advantage, have the talent
 - **Buy**: Commodity capability, speed matters, vendor market is mature (e.g., fraud detection APIs, NLP infrastructure)
-- **Partner / API**: Access cutting-edge capabilities (GPT-4, Claude, Gemini) without building from scratch; good for experimentation
+- **Partner / API**: Access frontier models (from providers such as Anthropic, OpenAI and Google, directly or through cloud platforms) without building from scratch; the default for most generative AI use cases
 - **Hybrid**: Use open-source (Hugging Face, scikit-learn) + fine-tune on proprietary data
 
 ### Centralized vs. Federated AI Organization
 - **Centralized CoE**: Single AI team serves the entire organization. Good for: consistency, platform investment, talent density. Bad for: slow, disconnected from business.
 - **Federated**: AI talent embedded in business units. Good for: speed, domain relevance. Bad for: duplication, inconsistent standards.
-- **Hybrid (Hub and Spoke)**: Central platform + governance team, with embedded data scientists in each business unit. This is the MBB recommendation for most large enterprises.
+- **Hybrid (Hub and Spoke)**: Central platform + governance team, with embedded data scientists in each business unit. This is the most common choice for large enterprises.
 
 ### The Data Flywheel
 The most important AI moat: more users → more data → better models → better product → more users.
@@ -252,7 +252,7 @@ Typical productivity findings: Knowledge workers save 20-40% of time on writing-
 - **Bias and fairness**: ML models can perpetuate or amplify historical biases (hiring, lending, healthcare). Must test for disparate impact across demographic groups.
 - **Explainability**: Can you explain why the model made a decision? Required for regulated industries (credit, healthcare, insurance). SHAP values, LIME, attention maps help.
 - **Privacy**: Training on personal data raises GDPR, CCPA, HIPAA compliance issues. Federated learning, differential privacy as mitigations.
-- **EU AI Act (2024+)**: Risk-tiered regulation. High-risk AI (hiring, credit, healthcare, law enforcement) requires conformity assessments, documentation, human oversight.
+- **EU AI Act** (in force 2024, phased to 2028): Risk-tiered regulation. High-risk AI (hiring, credit, healthcare, law enforcement) requires conformity assessments, documentation and human oversight; after the 2026 Digital Omnibus these duties apply from December 2027 (stand-alone) and August 2028 (embedded in regulated products). See `references/genai-enterprise-strategy.md` for the timeline.
 
 ### The AI Ethics Framework
 1. **Fairness**: Does the system treat all groups equitably?

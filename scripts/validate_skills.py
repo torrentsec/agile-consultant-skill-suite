@@ -17,6 +17,7 @@ The rules are the strictest common denominator of the platforms' published limit
   - file names: lowercase letters, digits, hyphens, underscores, dots; no spaces
   - text files are UTF-8 with LF line endings
   - every `references/`, `assets/` or `scripts/` path mentioned in a skill's .md files exists
+  - (warning) reference files over 45 KB have a "## Contents" list, so the agent can navigate them
   - <= 20 skills per collection, so a collection fits one Cowork plugin package
 
 Usage: python3 scripts/validate_skills.py [skills_dir]     Exit code 1 on any error.
@@ -27,6 +28,7 @@ import sys
 
 MAX_FILES, MAX_FILE_BYTES, MAX_SKILL_BYTES = 20, 5 * 1024 * 1024, 10 * 1024 * 1024
 MAX_BODY_CHARS, MAX_BODY_LINES, MAX_PER_COLLECTION = 20_000, 500, 20
+LONG_FILE_BYTES = 45_000  # long references need a contents list (warning only)
 ALLOWED_EXT = {".md", ".txt", ".csv", ".json", ".py"}
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FILE_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
@@ -96,6 +98,9 @@ def check_skill(skill, errors, warnings):
             errors.append(f"{tag}: {rel} is not UTF-8")
         if b"\r\n" in raw:
             errors.append(f"{tag}: {rel} has Windows (CRLF) line endings; use LF")
+        if p.suffix == ".md" and p != md and p.stat().st_size > LONG_FILE_BYTES:
+            if not re.search(r"^## (Contents|Table of contents)", p.read_text(encoding="utf-8"), re.M | re.I):
+                warnings.append(f"{tag}: {rel} is over {LONG_FILE_BYTES // 1000} KB; add a '## Contents' list near the top so the agent can go straight to a section")
         if p.suffix == ".md":
             for ref in set(re.findall(r"`((?:references|assets|scripts)/[^`\s]+)`", p.read_text(encoding="utf-8"))):
                 if not (skill / ref).is_file():

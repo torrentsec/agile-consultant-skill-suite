@@ -35,6 +35,20 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 - Lowercase file names with hyphens; UTF-8; LF line endings.
 - Mention each reference file in `SKILL.md` at the step where it's needed, as `` `references/<file>.md` ``. To point to a file in another skill, name the skill instead of using a path.
 
+## Writing skills that load well in Copilot
+
+Copilot (Studio, Agent Builder, Copilot Chat and GitHub Copilot) loads skills in stages, and each stage has a different cost:
+
+1. **Every turn:** the `name` and `description` of every installed skill sit in the agent's context, and the orchestrator picks a skill from them alone. Keep descriptions short (aim for under 500 characters; a description that is too long can stop a skill loading, silently). Put the words people actually type first, and finish with a "Not for … (use X)" clause so neighbouring skills don't compete.
+2. **When selected:** the `SKILL.md` body loads. Keep it to procedure (steps, rules, output shape). Trigger logic belongs in the description, and background belongs in references.
+3. **When a step needs it:** the agent opens a reference file by its path. Name the file at the step that needs it, and say in a few words what it's for, so the agent can choose without opening it. Give long files (over about 45 KB) a `## Contents` list near the top so the agent can go straight to a section.
+
+Also:
+- **Make each skill work on its own.** A skill can suggest using another skill, but Copilot can't be made to load it. Say what to do inline (for example "search the connected knowledge sources first") and name the other skill as the fuller method.
+- **Assume permission-trimmed knowledge.** Copilot's knowledge search returns only what the user can open, so "nothing found" may mean "no access".
+- **Specify output shapes that map to Office files.** Copilot can often create Word, PowerPoint and Excel files. A slide-by-slide spec (action title, body, source, notes) or a table with fixed columns converts cleanly.
+- **Check routing after every description change** with the prompts in `docs/evals.md`, and look at the activity view to see which skill or pack fired.
+
 ## Writing good skills
 
 - Keep each skill to one job. Several focused skills route better than one big one.
@@ -120,17 +134,11 @@ Before submitting, check your file against these:
 
 ---
 
-## What We Won't Accept
-
-- Files that are just framework lists without benchmarks or engagement context
-- Copied or paraphrased content from published firm materials (legal risk)
-- Files under 3,000 words (too shallow to be useful)
-- Content that duplicates an existing reference file without clear differentiation
-
 ## What we won't accept
 
 - Files that are just framework lists without benchmarks or engagement context
-- Copied or closely paraphrased content from published firm materials or paid sources
+- Copied or closely paraphrased content from published firm materials or paid sources (legal risk)
+- Industry or topic primers under about 3,000 words (too shallow to be useful)
 - Confidential client information of any kind
 - Content that duplicates an existing file without clear differentiation
 - Instructions that tell the agent to hide sources or present others' work as its own
