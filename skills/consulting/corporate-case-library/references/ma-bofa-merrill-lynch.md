@@ -1,5 +1,7 @@
 # M&A Case Study: Bank of America's Acquisition of Merrill Lynch
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

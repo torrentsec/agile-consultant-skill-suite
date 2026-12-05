@@ -31,6 +31,8 @@ A good client workshop has one clear purpose, tangible outputs, and a design tha
 6. **Logistics & materials**: room/board setup, pre-read (1 page), templates, roles (lead facilitator, co-facilitator, scribe).
 7. **Follow-up plan**: write-up within 48 hours, owner for each action, how outputs feed the next step.
 
+**What good looks like:** `references/example-workshop-designer.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 
 - Senior-heavy groups: use silent writing before discussion (e.g. 1-2-4-All) so hierarchy doesn't drive outcomes.
@@ -48,3 +50,4 @@ Open a file only when the task needs it.
 | Facilitation method library by purpose, group size and time | `references/methods.md` |
 | Workshop facilitation, design, group dynamics | `references/workshop-facilitation.md` |
 | Crisis decision-making facilitation, 7-phase arc, situation room under time pressure | `references/situation-room-facilitation.md` |
+| A worked example of good output | `references/example-workshop-designer.md` |

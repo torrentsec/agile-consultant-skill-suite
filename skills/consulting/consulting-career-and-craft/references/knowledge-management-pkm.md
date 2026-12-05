@@ -1,4 +1,7 @@
 # Personal Knowledge Management for Consultants
+
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## The Consultant's Second Brain: From Fragmentation to Digital Vault
 
 ---

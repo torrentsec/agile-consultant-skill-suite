@@ -1,5 +1,7 @@
 # Diagnostic interview guide (45 minutes)
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 **Opening (5 min)**
 - Purpose, confidentiality (non-attributable), how the input will be used.
 - "Tell me about your role and how your work connects to customers."

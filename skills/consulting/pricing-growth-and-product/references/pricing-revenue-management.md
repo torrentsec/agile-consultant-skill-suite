@@ -1,4 +1,7 @@
 # Pricing & Revenue Management
+
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 ## Management Consulting Reference Guide
 
 ---

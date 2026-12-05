@@ -1,5 +1,7 @@
 # Retrospective formats and health check
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 | Situation | Format | How it works |
 |---|---|---|
 | Default / new team | Start, Stop, Continue | Three columns; quick and familiar |

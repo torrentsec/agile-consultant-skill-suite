@@ -1,5 +1,7 @@
 # The Structured Case Approach
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 You probably learned case structure for interviews. It turns out it's not just for interviews — it's how you actually work as a consultant. When a client drops a question in a meeting, when a partner asks for your view cold, when you're asked to "think through" something on the spot, you're running the same playbook. The only difference is pace: 30 minutes in an interview, days or weeks in the real world. But the moves are identical.
 
 ## The Five Moves

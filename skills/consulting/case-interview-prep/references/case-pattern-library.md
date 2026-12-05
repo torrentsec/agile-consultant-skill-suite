@@ -1,5 +1,7 @@
 # Case Pattern Library — Canonical Archetypes and Solution Logic
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 This file provides a pattern library of consulting case archetypes — not a list of frameworks, but a map of *what actually drives the answer* in each case type. Use it to shortcut to the right analysis, anticipate the "aha" insight, and coach candidates away from common failure modes.
 
 This file complements `references/case-interview.md` (which covers the candidate playbook, scoring rubrics, and interview formats) and `references/case-types.md` (which covers framework selection). This file goes one level deeper: for each major case type, it provides archetypal sub-patterns with their diagnosis logic, critical analysis paths, and the insight that closes the case.

@@ -1,6 +1,6 @@
 ---
 name: executive-communication
-description: Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board and steerco papers, emails to senior clients, chart choice, and handling tough questions in the room. Use when the user asks to make something more executive, tighten a storyline, write action titles or an exec summary, prepare a board paper, or rehearse hostile Q&A. Not for facilitation design or raw data analysis.
+description: Structures and writes executive communication: pyramid principle and SCQA, exec summaries, deck storylines with action titles, board papers, emails to senior clients, chart choice, and handling tough questions in the room. Use to make something more executive, tighten a storyline, write action titles or an exec summary, prepare a board paper or rehearse hostile Q&A. Not for recurring status or steerco reports (use steering-report-writer) or workshop design (use workshop-designer).
 ---
 
 # Executive communication
@@ -45,6 +45,8 @@ If the host can create Office files, build them from the structure above; if not
 
 For a compact version of this method, including the article format, see `references/pyramid-writing-quick-guide.md`.
 
+**What good looks like:** `references/example-executive-communication.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Reference files
 
 Open a file only when the task needs it.
@@ -64,3 +66,4 @@ Open a file only when the task needs it.
 | Holding position under C-suite pressure, recovery protocols, reading the room, challenge response | `references/executive-presence-senior-room.md` |
 | Data visualisation: chart selection and consulting chart standards | `references/data-visualization.md` |
 | Compact pyramid-principle guide with rendering formats (including articles), action-title rules and an editing checklist | `references/pyramid-writing-quick-guide.md` |
+| A worked example of good output | `references/example-executive-communication.md` |

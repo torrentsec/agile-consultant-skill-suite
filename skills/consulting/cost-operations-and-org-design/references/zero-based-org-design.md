@@ -1,5 +1,7 @@
 # Zero-Based Organization Design
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 This file covers the clean-sheet approach to organizational design — starting from first principles rather than incrementally restructuring what currently exists. It is distinct from the gap analysis, benchmarking, and structural framework content in `references/org-design-workforce.md` (which covers incremental org redesign diagnostics), and from the decision rights content in `references/decision-rights-architecture.md` (which covers the governance layer of an operating model). This file covers the methodology for designing an organization from scratch — or as close to scratch as the political and operational constraints of the client allow.
 
 Zero-based org design (ZBOD) is used in three principal contexts: greenfield entity design (joint ventures, spin-offs, new market entries), major transformation programs where the existing structure is fundamentally unsuited to the future strategy, and post-merger integration where neither legacy structure should be preserved as the template for the combined entity.

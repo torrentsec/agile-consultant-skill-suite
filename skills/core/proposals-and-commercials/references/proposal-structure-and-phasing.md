@@ -1,5 +1,7 @@
 # Proposal structure and phasing patterns
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Standard proposal outline
 1. Executive summary (1 page)
 2. Our understanding of your situation

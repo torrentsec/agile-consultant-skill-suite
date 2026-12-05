@@ -1,5 +1,7 @@
 # Energy, Resources & Utilities Sector
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 The energy, resources, and utilities sector spans the value chain from resource extraction through transformation to end-user delivery. Understanding this sector requires grasp of commodity market dynamics, regulatory frameworks, capital intensity, and the structural transition reshaping the industry.
 
 ---

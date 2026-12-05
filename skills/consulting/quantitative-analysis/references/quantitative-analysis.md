@@ -1,5 +1,7 @@
 # Quantitative Analysis Reference: Working Consultant's Guide
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 This is how you actually do the quantitative work of consulting. Direct, practical, built from three years of client engagements. Not theoretical. Real protocols, real tools, real mistakes to avoid.
 
 ---

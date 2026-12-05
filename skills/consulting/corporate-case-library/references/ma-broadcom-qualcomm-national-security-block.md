@@ -1,5 +1,7 @@
 # M&A Case Study: Broadcom's Blocked Bid for Qualcomm — When the State Is the Deciding Party
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

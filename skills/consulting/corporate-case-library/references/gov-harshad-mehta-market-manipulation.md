@@ -1,5 +1,7 @@
 # Governance Failure Case Study: The Harshad Mehta Securities Scam
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

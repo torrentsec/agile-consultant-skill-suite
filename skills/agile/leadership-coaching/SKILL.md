@@ -37,6 +37,8 @@ Provide 3–4 questions per stage tailored to the topic, plus `references/questi
 **D. Reflection** (after a session)
 - What happened, what shifted, what you noticed about your own stance, agreed actions, what to explore next time.
 
+**What good looks like:** `references/example-leadership-coaching.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Respect confidentiality: coaching notes about individuals stay private; never put them into client-facing reports.
 - Coaching is not therapy. If wellbeing or mental-health issues surface, suggest appropriate professional or HR support.

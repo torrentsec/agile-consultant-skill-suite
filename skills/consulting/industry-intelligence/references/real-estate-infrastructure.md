@@ -1,5 +1,7 @@
 # Real Estate & Infrastructure: A Principal's Reference
 
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 ## Contents
 
 This is a long file. Find the section you need here and read only that section.

@@ -1,4 +1,7 @@
 # Product Thinking and Digital Transformation Delivery
+
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## A Consulting Director's Guide to Leading Digital Programs
 
 **Version:** 2.0

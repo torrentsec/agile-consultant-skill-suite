@@ -1,5 +1,7 @@
 # Expert Networks & Primary Research Intelligence
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Table of Contents
 1. [Expert Network Ecosystem](#expert-network-ecosystem)
 2. [Expert Network Platforms & Positioning](#expert-network-platforms--positioning)

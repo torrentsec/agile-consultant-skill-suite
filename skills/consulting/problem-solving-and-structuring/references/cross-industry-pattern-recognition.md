@@ -1,5 +1,7 @@
 # Cross-Industry Pattern Recognition: The Consultant's Competitive Moat
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Table of Contents
 1. Why This Matters
 2. The Pattern Transfer Methodology

@@ -1,5 +1,7 @@
 # Consulting Business Development
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 BD is how consulting firms grow. This covers everything from building client relationships and spotting opportunities, to writing winning proposals, to managing engagements so clients come back. Understanding this helps you think like a partner, not just a project delivery machine.
 
 ## Table of Contents

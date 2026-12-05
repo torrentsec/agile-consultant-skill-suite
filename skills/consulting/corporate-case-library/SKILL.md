@@ -16,6 +16,8 @@ Each file in `references/` is a written-up public case. Use them as precedents a
 ## Output
 Precedent | what happened (dated) | why it matters here | what's different | lesson for the client. Keep each precedent to a short paragraph unless the user asks for the full case.
 
+**What good looks like:** `references/example-corporate-case-library.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - These are summaries of public events. Check facts and figures against primary sources before using them in client material, and date them.
 - Describe allegations accurately: distinguish proven findings from allegations.
@@ -42,3 +44,4 @@ Open a file only when the task needs it.
 | M&A: Takeda's acquisition of Shire | `references/ma-takeda-shire.md` |
 | M&A: Valeant's failed hostile bid for Allergan | `references/ma-valeant-allergan-hostile-takeover.md` |
 | M&A: Vodafone's hostile takeover of Mannesmann | `references/ma-vodafone-mannesmann-hostile-takeover.md` |
+| A worked example of good output | `references/example-corporate-case-library.md` |

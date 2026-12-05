@@ -19,9 +19,15 @@ The rules are the strictest common denominator of the platforms' published limit
   - every `references/`, `assets/` or `scripts/` path mentioned in a skill's .md files exists
   - (warning) reference files over 45 KB have a "## Contents" list, so the agent can navigate them
   - <= 20 skills per collection, so a collection fits one Cowork plugin package
+Routing and currency checks (skipped with --packs, because generated packs differ):
+  - (warning) the description has a "Not for ... (use <other-skill>)" clause naming another
+    skill, so neighbouring skills don't compete for the same request
+  - (warning) every reference file carries a "> Last reviewed: YYYY-MM" line, or
+    "> Last reviewed: not yet"; dates older than 18 months are flagged as stale
 
-Usage: python3 scripts/validate_skills.py [skills_dir]     Exit code 1 on any error.
+Usage: python3 scripts/validate_skills.py [skills_dir] [--packs]     Exit code 1 on any error.
 """
+import datetime
 import pathlib
 import re
 import sys
@@ -32,6 +38,9 @@ LONG_FILE_BYTES = 45_000  # long references need a contents list (warning only)
 ALLOWED_EXT = {".md", ".txt", ".csv", ".json", ".py"}
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 FILE_RE = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
+EXCLUSION_RE = re.compile(r"\b(not for|not use|don't use|do not use)\b", re.I)
+REVIEW_RE = re.compile(r"^> Last reviewed: (\d{4})-(\d{2})\b|^> Last reviewed: not yet\b", re.M)
+STALE_MONTHS = 18
 
 
 def frontmatter(text):
@@ -46,6 +55,29 @@ def frontmatter(text):
         if m:
             data[m.group(1)] = m.group(2).strip().strip("'\"")
     return data, text[end + 4:].lstrip("\n")
+
+
+def months_since(year, month, today=None):
+    today = today or datetime.date.today()
+    return (today.year - year) * 12 + today.month - month
+
+
+def check_routing_and_currency(skill, tag, desc, all_names, warnings, unreviewed):
+    """Warnings that keep routing sharp and dated content honest (skills/ only)."""
+    others = [n for n in all_names if n != skill.name and re.search(r"\b" + re.escape(n) + r"\b", desc)]
+    if not EXCLUSION_RE.search(desc) or not others:
+        warnings.append(f"{tag}: description should end with a 'Not for ... (use <other-skill>)' clause naming the skill to use instead")
+    for p in sorted((skill / "references").glob("*.md")):
+        text = p.read_text(encoding="utf-8")
+        marks = list(REVIEW_RE.finditer(text))
+        if not marks:
+            warnings.append(f"{tag}: references/{p.name} has no '> Last reviewed: YYYY-MM' (or 'not yet') line under its title")
+            continue
+        for m in marks:
+            if m.group(1) is None:
+                unreviewed.append(f"{tag}/references/{p.name}")
+            elif months_since(int(m.group(1)), int(m.group(2))) > STALE_MONTHS:
+                warnings.append(f"{tag}: references/{p.name} was last reviewed {m.group(1)}-{m.group(2)}, over {STALE_MONTHS} months ago; re-check its dated facts")
 
 
 def check_skill(skill, errors, warnings):
@@ -109,8 +141,10 @@ def check_skill(skill, errors, warnings):
 
 
 def main():
-    root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "skills")
-    errors, warnings, names, count = [], [], {}, 0
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    packs_mode = "--packs" in sys.argv[1:]
+    root = pathlib.Path(args[0] if args else "skills")
+    errors, warnings, names, count, unreviewed = [], [], {}, 0, []
     for collection in sorted(p for p in root.iterdir() if p.is_dir()):
         skills = sorted(p for p in collection.iterdir() if p.is_dir())
         if len(skills) > MAX_PER_COLLECTION:
@@ -120,6 +154,11 @@ def main():
             name = check_skill(skill, errors, warnings)
             if name:
                 names.setdefault(name, []).append(f"{collection.name}/{skill.name}")
+    if not packs_mode:
+        for name, where in names.items():
+            skill = root / where[0]
+            desc = frontmatter((skill / "SKILL.md").read_text(encoding="utf-8"))[0].get("description", "")
+            check_routing_and_currency(skill, where[0], desc, names, warnings, unreviewed)
     for name, where in names.items():
         if len(where) > 1:
             errors.append(f"duplicate skill name '{name}' in {where}")
@@ -127,6 +166,8 @@ def main():
         print(f"WARN  {w}")
     for e in errors:
         print(f"ERROR {e}")
+    if unreviewed:
+        print(f"NOTE  {len(unreviewed)} reference files are marked 'Last reviewed: not yet'; the agent treats their dated facts as [TO VERIFY]")
     print(f"{count} skills checked: {len(errors)} errors, {len(warnings)} warnings")
     sys.exit(1 if errors else 0)
 

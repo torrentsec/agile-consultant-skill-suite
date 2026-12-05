@@ -1,5 +1,7 @@
 # Status / steering report template
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 **[Programme] — status report, [period]**
 **Overall: [RAG] [trend]** — [one-sentence headline]
 

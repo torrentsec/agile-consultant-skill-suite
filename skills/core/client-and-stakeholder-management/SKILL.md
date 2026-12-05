@@ -30,6 +30,8 @@ Most change programmes fail on sponsorship and resistance rather than on method.
 
 For interviews and primary research, use `references/stakeholder-interviewing.md` and `references/research-and-interviewing.md`.
 
+**What good looks like:** `references/example-client-and-stakeholder-management.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Write stakeholder assessments as if the stakeholder might read them. Assess positions and interests, not personalities.
 - Keep sensitive personal information about named individuals out of shared documents.
@@ -53,3 +55,4 @@ Open a file only when the task needs it.
 | Change management, ADKAR, Kotter, resistance | `references/change-management.md` |
 | COM-B diagnostic, EAST intervention design, habit loop, implementation intentions, behavioral metrics | `references/behavioral-change-design.md` |
 | Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors) | `references/agile-transformation-stakeholders.md` |
+| A worked example of good output | `references/example-client-and-stakeholder-management.md` |

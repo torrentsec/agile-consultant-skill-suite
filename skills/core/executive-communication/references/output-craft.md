@@ -1,5 +1,7 @@
 # Output Craft
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The quality of the output is a signal of the quality of the thinking. Client-ready doesn't just mean well-formatted — it means the logic is airtight, the message is clear, and the reader can act on it.
 
 ---

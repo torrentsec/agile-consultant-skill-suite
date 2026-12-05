@@ -1,5 +1,7 @@
 # Implementation: A Practitioner's Reference
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## The Strategy-to-Execution Gap
 
 The gap between a brilliant strategy deck and actual change is where most transformation work dies. After 3-4 years, you learn the pattern: the sponsor loved the strategy in June, the PowerPoint was elegant, the ROI was compelling. By September, nothing fundamental has changed. The organization is back to its baseline behaviors.

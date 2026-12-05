@@ -1,5 +1,7 @@
 # Emerging Markets & Global Strategy
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 Emerging markets represent the majority of future global growth. This reference covers how to think about cross-border strategy, entry sequencing, operating model adaptation, currency and political risk, and the specific dynamics of the world's most important high-growth markets.
 
 ## Table of Contents

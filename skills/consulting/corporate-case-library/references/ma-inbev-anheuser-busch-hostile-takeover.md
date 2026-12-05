@@ -1,5 +1,7 @@
 # M&A Case Study: InBev's Hostile Takeover of Anheuser-Busch
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Snapshot
 
 | | |

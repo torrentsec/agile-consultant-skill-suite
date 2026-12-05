@@ -1,5 +1,7 @@
 # Client and Stakeholder Management
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The best analysis in the world fails if you can't get it accepted and acted on. Managing clients and stakeholders is not soft — it's core consulting work.
 
 ---

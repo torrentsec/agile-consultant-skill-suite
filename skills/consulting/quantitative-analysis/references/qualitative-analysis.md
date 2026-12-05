@@ -1,5 +1,7 @@
 # Qualitative Analysis: From Interviews to Defensible Findings
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## Why Qualitative Needs Rigor
 
 You've heard this before: qualitative findings are easy to dismiss as "just anecdotes." The antidote isn't to avoid qualitative work—it's to do it rigorously.

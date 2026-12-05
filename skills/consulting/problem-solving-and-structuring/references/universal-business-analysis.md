@@ -1,5 +1,7 @@
 # Universal Business Analysis: The Decoder
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 This is your foundation. Every business in the world—regardless of industry, geography, or size—can be decoded through the same first-principles questions. If you can answer these questions, you can start doing useful consulting work in a completely unfamiliar industry within 2-3 days.
 
 ## The Five Questions That Decode Any Business

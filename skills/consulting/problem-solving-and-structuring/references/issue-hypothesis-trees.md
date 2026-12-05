@@ -1,5 +1,7 @@
 # Issue Trees & Hypothesis Trees
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 The single most important analytical tool in consulting. Everything else — frameworks, analyses, decks — is downstream of the tree. If your tree is wrong, your work is wrong.
 
 ---

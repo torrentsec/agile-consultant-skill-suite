@@ -1,4 +1,7 @@
 # Board Governance and the Future Board Skills Matrix
+
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
+
 *Governance Advisory Reference for Senior Consultants*
 
 **Version:** 2.0 | **Classification:** Governance Advisory | **Last Updated:** April 2026

@@ -1,5 +1,7 @@
 # Proposal Writing for Management Consultants
 
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
+
 ## What a Consulting Proposal Actually Does
 
 Your proposal is not a description of work. It's a demonstration of how you think.
