@@ -1,6 +1,6 @@
 # ESG & Sustainability: Integration into Business Strategy
 
-> **Last reviewed:** 2026-12, partial (CSRD and CSDDD scope, SEC climate rule, TCFD and IFRS S2 checked). Check other dated figures and rules before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 ESG has moved from a reporting exercise to a strategic imperative. Regulators are mandating disclosure. Investors are pricing ESG risk into valuations. Customers and employees increasingly make choices based on ESG credentials. The question is no longer whether ESG matters — it's how to integrate it into strategy without making it separate from strategy.
 

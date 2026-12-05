@@ -1,6 +1,6 @@
 # Stats & Capital-Budgeting Primer — Reading an A/B Test and Judging an Investment
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Two numeracy toolkits that analyst, PM and consulting interviews test directly:
 1. **Business statistics**, framed around what you actually do with it: read an experiment result and say whether to ship.

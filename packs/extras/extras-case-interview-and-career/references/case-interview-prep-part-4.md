@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Case Bank — Compact Worked Drills (Breadth Companion)
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 A wide, sector-diverse bank of case drills in **compact form** — the breadth companion to `practice-cases-quantified.md` (which carries a smaller set of full-length, deeply worked cases). Each drill gives: the **setup**, the **opening structure** that cracks it, the **quantified spine or key lever**, the **"aha"** that closes it, and the **trap** most people fall into.
 
@@ -620,7 +620,7 @@ New ≈ 120 + 48 + 20 + 20 = 208x  → ~47% cut, mostly from resizing the base a
 
 # Case Bank — Interview Classics (Practice Menu + Worked Exemplars)
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A curated bank of the **classic interview-case archetypes** that recur across published MBA casebooks and firm prep materials — re-engineered into native structure and rewritten in this skill's own voice. This is the *interview-flavoured* companion to `case-bank-worked.md` (compact sector drills) and `practice-cases-quantified.md` (a few full-length, deeply worked cases). Where those emphasise real-world business texture, this file preserves the **feel of a live interview case** — the evocative one-line prompt, the firm's house style, the single exhibit, the "so what" at the end.
 

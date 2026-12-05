@@ -34,6 +34,8 @@ For a large decision (market entry, turnaround, major investment), run the full 
 ## Handling ambiguity
 State assumptions and test their sensitivity; use ranges, not point estimates; say what data would resolve the uncertainty; don't let uncertainty paralyse you; build in checkpoints. See `references/problem-solving-and-structuring-part-6.md` (section "Source file: decision-making-under-uncertainty.md").
 
+**What good looks like:** `references/problem-solving-and-structuring-part-8.md` (section "Source file: example-problem-solving-and-structuring.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -62,3 +64,4 @@ Open a file only when the task needs it.
 | Decision-making under uncertainty, expected value, 70% rule | `references/problem-solving-and-structuring-part-6.md` (section "Source file: decision-making-under-uncertainty.md") |
 | Converting findings into decisions; decision log, action plan, resistance map, from-to behavior spec | `references/problem-solving-and-structuring-part-7.md` (section "Source file: insight-to-action-translation.md") |
 | Full original consulting operating model: identity and standards, five markers of elite consulting, stress absorber principle, demand archetypes (Step 0), detailed steps 1–7, communication standards, heuristics and original routing tables | `references/problem-solving-and-structuring-part-7.md` (section "Source file: consulting-operating-model.md") |
+| A worked example of good output | `references/problem-solving-and-structuring-part-8.md` (section "Source file: example-problem-solving-and-structuring.md") |

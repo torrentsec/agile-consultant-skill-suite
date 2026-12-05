@@ -1,6 +1,6 @@
 # Consulting Negotiation and Fee Anchoring
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the mechanics of fee structuring, scope anchoring, and value-based pricing in live consulting negotiations — the commercial conversations that determine whether a firm captures fair economics for its work. It is distinct from `references/negotiations.md` (which covers deal and client negotiation in a general commercial context), `references/commercial-contracting.md` (which covers contract terms and legal protections), and `references/engagement-management.md` (which covers scoping methodology and work planning). This file covers specifically the pricing, anchoring, and negotiation techniques used in the partner-level commercial conversations that open, reprice, and extend consulting engagements.
 

@@ -1,6 +1,6 @@
 # Hypothesis Invalidation Discipline
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the discipline of designing analysis to disprove rather than confirm hypotheses — the "kill the hypothesis" methodology that separates rigorous consulting analysis from confirmation bias masquerading as analytical work. It is distinct from `references/issue-hypothesis-trees.md` (which covers the construction and structuring of hypothesis trees — how to generate and organize hypotheses) and `references/frameworks.md` (which covers the application of analytical frameworks to business problems). This file covers specifically the intellectual discipline of hypothesis invalidation — why it is structurally different from hypothesis testing, how to design analysis that genuinely attempts to disprove, how to recognize and correct confirmation bias in mid-engagement, and how to communicate findings when the evidence does not support the initial hypothesis.
 

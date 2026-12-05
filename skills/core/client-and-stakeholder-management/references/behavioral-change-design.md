@@ -1,6 +1,6 @@
 # Behavioral Change Design: COM-B, EAST, and Nudge Architecture
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the behavioral science layer of transformation and change management. It is distinct from the ADKAR and Kotter content in `references/change-management.md` (which covers the organizational sequence and individual readiness model) and the resistance mapping aspects of `references/stakeholder-mapping.md`. Where ADKAR tells you what stage a person is stuck at, behavioral science tells you *why* they remain stuck there and *what specific intervention design* will move them.
 

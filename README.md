@@ -117,8 +117,8 @@ copilot/
 ├── instructions-template.md   agent instructions to paste into Copilot
 └── agents/                    how to build a layered agent, and an engagement-manager agent
 docs/              install guide, evals, frameworks and case-study guides
-examples/          demo deliverables (PDF, Excel, HTML); not part of any skill
-scripts/           maintenance checks that GitHub runs automatically (not needed to use the skills)
+examples/          demo deliverables (PDF, Excel, HTML) and eval fixtures; not part of any skill
+scripts/           validate_skills.py, eval_routing.py (routing tests), check_provenance.py, build_packs.py; GitHub runs them, and they are not needed to use the skills
 ```
 
 ## Branches

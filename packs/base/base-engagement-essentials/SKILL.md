@@ -20,7 +20,7 @@ This pack bundles 3 skills as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| knowledge-base-first | Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill needs firm material. Not for public real-world precedents (use corporate-case-library) or conversational questions that need no firm material. | `references/playbook-knowledge-base-first.md` |
+| knowledge-base-first | Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill in this suite needs source material. Not for conversational questions that need no firm material, or general sector facts (use industry-intelligence). | `references/playbook-knowledge-base-first.md` |
 | proposals-and-commercials | Drafts proposals, RFP responses, statements of work and pitch narratives, and handles engagement commercials: win themes, approach and phasing, team, outcomes, assumptions, pricing models, fee negotiation and scope-creep control. Use when the user is responding to an RFP, writing a proposal or SoW, shaping a pitch, pricing an engagement, or managing a change request. Not for internal status reporting (use steering-report-writer). | `references/playbook-proposals-and-commercials.md` |
 | steering-report-writer | Writes steering committee packs, weekly/monthly status reports, sponsor updates and RAID summaries for transformation programmes, with honest RAG status and clear decisions requested. Use when the user needs a steerco paper, status update, programme report, sponsor email or RAID log summary. Do not use for proposals (use proposals-and-commercials) or thought-leadership articles. | `references/playbook-steering-report-writer.md` |
 
@@ -31,6 +31,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | File | Contains | Use it for |
 |---|---|---|
 | `references/firm-profile.md` | firm-profile.md (from knowledge-base-first) | Firm profile — fill this in for your organisation |
+| `references/example-knowledge-base-first.md` | example-knowledge-base-first.md (from knowledge-base-first) | Worked example: searching the firm's material first |
 | `references/proposal-structure-and-phasing.md` | proposal-structure-and-phasing.md (from proposals-and-commercials) | Standard proposal outline, phasing patterns for transformation engagements, team shapes, assumptions to state |
 | `references/business-development.md` | business-development.md (from proposals-and-commercials) | Consulting BD, proposals, SOWs, pricing engagements |
 | `references/proposal-writing.md` | proposal-writing.md (from proposals-and-commercials) | Proposal writing, scoping, fee structures, common mistakes |
@@ -42,7 +43,9 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/engagement-management.md` | engagement-management.md (from proposals-and-commercials) | Engagement management, scoping, workplan, scope creep |
 | `references/value-creation-measurement.md` | value-creation-measurement.md (from proposals-and-commercials) | Value creation measurement, definite vs derived value, ROI |
 | `references/agile-transformation-proposals.md` | agile-transformation-proposals.md (from proposals-and-commercials) | Proposal guidance specific to agile and product transformation engagements |
+| `references/example-proposals-and-commercials.md` | example-proposals-and-commercials.md (from proposals-and-commercials) | A worked example of good output |
 | `references/template.md` | template.md (from steering-report-writer) | Status / steering report template |
+| `references/example-steering-report-writer.md` | example-steering-report-writer.md (from steering-report-writer) | Worked example: honest steerco update |
 
 ## Layers
 

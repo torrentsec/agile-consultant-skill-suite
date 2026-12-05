@@ -1,6 +1,6 @@
 # SQL for PM & Analyst Interviews — Cheat Sheet & PM Lens
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A last-mile SQL reference for product/analyst case and interview prep: the high-frequency syntax, the join logic that gets tested, and how SQL maps to PM work. Use with `quantitative-toolkit.md` and `product-management-toolkit.md`.
 

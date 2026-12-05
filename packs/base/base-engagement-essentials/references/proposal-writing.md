@@ -1,6 +1,6 @@
 # Proposal Writing for Management Consultants
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## What a Consulting Proposal Actually Does
 

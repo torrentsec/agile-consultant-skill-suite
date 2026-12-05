@@ -20,7 +20,7 @@ This pack bundles 2 skills as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| operating-model-designer | Designs target operating models for agile and product-based delivery — team topologies, value streams, release trains, roles, decision rights, funding and governance — with options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies) or a transition plan. Not for cost-led org redesign or spans and layers (use cost-operations-and-org-design) or one team's process (use backlog-coach). | `references/playbook-operating-model-designer.md` |
+| operating-model-designer | Designs agile and product-based target operating models — team topologies, value streams, release trains, roles, decision rights, funding and governance — with options appraisal and transition roadmaps. Use when the user asks for a TOM, north star, product operating model, scaling approach (SAFe, LeSS, team topologies), org design options or a transition plan. Not for cost-led spans-and-layers redesign (use cost-operations-and-org-design) or one team's process (use retrospective-facilitator). | `references/playbook-operating-model-designer.md` |
 | cost-operations-and-org-design | Cost transformation, operations and organisation design: problem-type playbooks, functional deep dives (procurement, supply chain, IT, HR), cost restructuring, zero-based and spans-and-layers design, decision rights (RAPID, DACI), operating model translation and capability assessment. Use when the user is cutting cost, redesigning an organisation, clarifying decision rights or assessing capabilities. Not for agile or product operating models (use operating-model-designer). | `references/playbook-cost-operations-and-org-design.md` |
 
 ## Reference files
@@ -30,6 +30,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | File | Contains | Use it for |
 |---|---|---|
 | `references/tom-dimensions.md` | tom-dimensions.md (from operating-model-designer) | TOM design prompts |
+| `references/example-operating-model-designer.md` | example-operating-model-designer.md (from operating-model-designer) | Worked example: TOM options for a 300-person IT function |
 | `references/problem-playbooks.md` | problem-playbooks.md (from cost-operations-and-org-design) | Cost transformation, growth, org design, turnaround, etc. |
 | `references/functional-deep-dives.md` | functional-deep-dives.md (from cost-operations-and-org-design) | Supply chain, procurement, IT/HR transformation |
 | `references/cost-restructuring-anatomy.md` | cost-restructuring-anatomy.md (from cost-operations-and-org-design) | Cost restructuring: cost anatomy, P&L-to-driver diagnostic, bottom-up savings with confidence tiers, phasing, one-off costs, savings tracking |
@@ -38,6 +39,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/decision-rights-architecture.md` | decision-rights-architecture.md (from cost-operations-and-org-design) | Decision rights: RAPID, DARE and DACI, decision inventory workshop, broken patterns, escalation paths |
 | `references/operating-model-translation.md` | operating-model-translation.md (from cost-operations-and-org-design) | Turning a design into a full operating model across six components, and communicating it |
 | `references/capability-assessment-talent.md` | capability-assessment-talent.md (from cost-operations-and-org-design) | Strategy-to-capability translation, Build/Buy/Borrow/Bridge, 3-dimension assessment, capability roadmap |
+| `references/example-cost-operations-and-org-design.md` | example-cost-operations-and-org-design.md (from cost-operations-and-org-design) | A worked example of good output |
 
 ## Layers
 

@@ -20,7 +20,7 @@ This pack bundles 1 skill as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| ai-and-digital-strategy | AI, GenAI and digital strategy: use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for agile delivery coaching (use the agile skills). | `references/playbook-ai-and-digital-strategy.md` |
+| ai-and-digital-strategy | AI, GenAI and digital strategy: use-case prioritisation, scaling past pilots, AI operating models and governance, human-AI team design, ML analytics, product thinking and MVPs, and technology vendor selection including build vs buy. Use when the user is shaping an AI or digital strategy, assessing use cases, designing AI governance, or selecting a technology vendor. Not for AI regulation in financial services (use regulated-industry-lens) or agile delivery coaching (use backlog-coach). | `references/playbook-ai-and-digital-strategy.md` |
 
 ## Reference files
 
@@ -33,6 +33,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/ai-orchestration.md` | ai-orchestration.md (from ai-and-digital-strategy) | AI operating model: human-AI team design, AI literacy for leaders, AI risk register and controls, trust calibration |
 | `references/product-thinking-digital.md` | product-thinking-digital.md (from ai-and-digital-strategy) | Product thinking, MVPs and digital delivery |
 | `references/technology-vendor-selection.md` | technology-vendor-selection.md (from ai-and-digital-strategy) | Technology vendor selection: five-phase process, client-designed demo scripts, independent references, commercial terms (escalation caps, data portability), build vs buy |
+| `references/example-ai-and-digital-strategy.md` | example-ai-and-digital-strategy.md (from ai-and-digital-strategy) | A worked example of good output |
 
 ## Layers
 

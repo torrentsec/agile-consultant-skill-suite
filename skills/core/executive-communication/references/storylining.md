@@ -1,6 +1,6 @@
 # Storylining: From Analysis to Argument
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 You've run the analysis. You have 200 data points, three workstreams of findings, and a pile of supporting evidence. Now you need to turn that into something a client can *act on*. That's storylining.
 

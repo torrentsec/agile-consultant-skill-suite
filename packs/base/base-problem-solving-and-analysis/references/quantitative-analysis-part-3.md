@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Stats & Capital-Budgeting Primer — Reading an A/B Test and Judging an Investment
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Two numeracy toolkits that analyst, PM and consulting interviews test directly:
 1. **Business statistics**, framed around what you actually do with it: read an experiment result and say whether to ship.
@@ -190,7 +190,7 @@ For deeper diagnostics see `references/quantitative-analysis-part-2.md` (section
 
 # Guesstimation: Structured Estimation Under Uncertainty
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Why This Actually Matters
 

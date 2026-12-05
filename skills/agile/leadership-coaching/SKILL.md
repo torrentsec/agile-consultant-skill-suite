@@ -43,6 +43,8 @@ Provide 3–4 questions per stage tailored to the topic, plus `references/questi
 - **Difficult-conversation prep**: one page with the headings in C.
 - **Reflection notes**: the headings in D. Keep these private: never paste them into client-facing material.
 
+**What good looks like:** `references/example-leadership-coaching.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Respect confidentiality: coaching notes about individuals stay private; never put them into client-facing reports.
 - Coaching is not therapy. If wellbeing or mental-health issues surface, suggest appropriate professional or HR support.

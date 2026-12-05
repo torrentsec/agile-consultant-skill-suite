@@ -21,7 +21,7 @@ Common fixes: technical tasks disguised as stories, missing "so that" (value), s
 **B. Write acceptance criteria**
 Use Given / When / Then for behaviour; checklist style for non-functional and regulatory criteria. Include edge cases, error states, accessibility and, in regulated settings, the control or evidence requirement.
 
-**C. Split large items** using the patterns in `references/splitting-patterns.md`. Prefer vertical slices that deliver end-to-end value over horizontal (layer) splits. Show 2–3 alternative splits and recommend one.
+**C. Split large items** using the patterns in `references/backlog-coach-references.md` (section "Source file: splitting-patterns.md"). Prefer vertical slices that deliver end-to-end value over horizontal (layer) splits. Show 2–3 alternative splits and recommend one.
 
 **D. Prioritise**
 - **WSJF** = (business value + time criticality + risk reduction/opportunity enablement) ÷ job size, using relative (Fibonacci) scoring. Show the table and the resulting order.
@@ -38,6 +38,8 @@ Size of backlog vs throughput (months of work), age of items, % of items with cl
 - **Splits**: 2–3 options (option | slices | pattern used | trade-off), with the recommended one marked.
 - **Prioritisation**: item | scores per factor | job size | WSJF (or cost of delay / MoSCoW) | rank, plus two lines on where judgement should override the score.
 - **Health check**: measure | value | healthy range | action.
+
+**What good looks like:** `references/backlog-coach-references.md` (section "Source file: example-backlog-coach.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - Keep the product owner's intent; flag when you've changed meaning.

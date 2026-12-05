@@ -1,6 +1,6 @@
 # Problem-Type Playbooks
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Each playbook reflects how an experienced consultant actually approaches these problems — not the textbook version, but the one that works under time pressure with real clients.
 

@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Sustainable Performance: Helping Consultants Not Break Down
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 When a consultant talks to you about being exhausted, overwhelmed, or considering leaving — this is active coaching, not information delivery. Your job is to diagnose what's actually happening and help them move, not to recite burnout statistics at them.
 
@@ -181,7 +181,7 @@ This context matters when someone is deciding whether to move firms — but don'
 
 # Personal Knowledge Management for Consultants
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## The Consultant's Second Brain: From Fragmentation to Digital Vault
 

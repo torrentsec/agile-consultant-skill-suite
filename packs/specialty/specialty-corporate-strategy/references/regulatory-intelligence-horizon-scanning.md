@@ -1,6 +1,6 @@
 # Regulatory Intelligence and Horizon Scanning
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers how to systematically track, interpret, and translate regulatory change into strategic and operational implications for clients — the discipline that sits between policy research and business advisory. It is distinct from `erm-quantitative-risk.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack) (which covers operational and enterprise risk frameworks) and `due-diligence-deep-dive.md` (from the deals-and-due-diligence skill; in the **specialty-deals-and-due-diligence** pack) (which covers regulatory risk as one DD workstream). This file covers the ongoing intelligence function: how to scan for regulatory signals before they become compliance requirements, how to assess materiality for a specific client, how to structure regulatory intelligence into actionable management briefings, and how to advise clients on positioning ahead of regulatory change rather than reacting to it.
 

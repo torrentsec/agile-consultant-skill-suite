@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Executive Presence for Consultants
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Executive presence is not charisma. It's not being tall or having a deep voice. It's the set of signals — verbal, physical, and behavioral — that cause senior people to treat you as a credible peer rather than a junior resource.
 
@@ -139,7 +139,7 @@ Stay slow. Slow your speaking pace. Lower your volume slightly. Don't mirror the
 
 # The Micro-Skills System: Building Executive Presence Through Daily Habits
 
-> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-04 (date from the original author's note at the end). Re-check dated figures before client use.
 
 **A Management Consulting Masterclass**
 *The granular, daily habits that build credibility, professional presence, and operational excellence*

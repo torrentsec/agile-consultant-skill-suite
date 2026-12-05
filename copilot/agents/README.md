@@ -49,7 +49,8 @@ A specialist agent goes deep in one specialty. For engagements that cross specia
 1. Create the agent and paste [`copilot/instructions-template.md`](../instructions-template.md) into **Instructions**, with the brackets filled in.
 2. Add your firm's knowledge base under **Knowledge**.
 3. Zip each chosen pack the Microsoft way (`SKILL.md` at the root of the zip; see [docs/install.md](../../docs/install.md)) and upload it under **Skills**.
-4. Test with the prompts in [docs/evals.md](../../docs/evals.md) and check which pack loaded.
+4. Paste the recipe's **guardrails** block (in the specialist recipes in this folder) at the end of the instructions, and run its failure-mode tests.
+5. Test with the prompts in [docs/evals.md](../../docs/evals.md) and check which pack loaded.
 
 ## Packs or individual skills?
 

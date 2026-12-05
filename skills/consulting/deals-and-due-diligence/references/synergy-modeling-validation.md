@@ -1,6 +1,6 @@
 # Synergy Modeling and Validation
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the financial mechanics of building, risk-adjusting, and defending synergy estimates in M&A strategy and post-merger integration contexts. It is distinct from the red-flag and commercial due diligence content in `references/due-diligence-deep-dive.md` (which covers what to look for in a target) and the integration governance in `references/post-merger-integration.md` (which covers IMO structure and 100-day execution). This file covers the specific analytical craft of synergy quantification — the bridge between deal rationale and a credible financial model.
 

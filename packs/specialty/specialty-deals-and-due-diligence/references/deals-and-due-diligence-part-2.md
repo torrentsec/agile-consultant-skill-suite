@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # SPA Deal-Terms Benchmarking — What's Market, What's Aggressive, and How It Varies
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 > **When to read this.** You are negotiating, reviewing, or advising on the risk-allocation terms of a private acquisition agreement (SPA/APA), or you need to judge whether a proposed term is "market." This is the negotiation layer that sits on top of execution mechanics (`cross-border-ma-execution.md`) and diligence (`due-diligence-deep-dive.md`). It turns the purchase agreement from a black box into a set of *negotiable risk dials* you can benchmark and prioritise.
 
@@ -208,7 +208,7 @@ You cannot win every point, and trying signals inexperience. Prioritise by *mate
 
 # Due Diligence Deep Dive: M&A & Investment Analysis
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 ## Contents
 

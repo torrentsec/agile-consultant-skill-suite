@@ -10,7 +10,7 @@ Produces a defensible, evidence-based view of where a client is today, so recomm
 
 ## Default dimensions (use if no firm model is found)
 
-Score each 1–5 using `references/maturity-rubric.md`.
+Score each 1–5 using `references/agile-maturity-assessment-part-1.md` (section "Source file: maturity-rubric.md").
 
 1. Strategy & portfolio — how work is chosen, funded and stopped
 2. Product & value — product ownership, outcomes, customer focus
@@ -26,7 +26,7 @@ Score each 1–5 using `references/maturity-rubric.md`.
 **A. Scoping** (when the user is planning a diagnostic)
 - Confirm scope: whole enterprise, a division, or a single train/value stream; number of teams; timebox.
 - Propose a sample: senior sponsors, product owners, delivery leads, engineers, risk/compliance, finance/PMO, HR. Aim for 12–25 interviews for a division.
-- Produce an interview plan (who, why, which dimensions) and a 45-minute interview guide from `references/interview-guide.md`, tailored to each role.
+- Produce an interview plan (who, why, which dimensions) and a 45-minute interview guide from `references/agile-maturity-assessment-part-1.md` (section "Source file: interview-guide.md"), tailored to each role.
 - Optionally produce a survey (10–20 Likert items + 2 open questions) mapped to dimensions.
 
 **B. Analysis** (when the user provides notes, transcripts or survey data)
@@ -38,10 +38,15 @@ Score each 1–5 using `references/maturity-rubric.md`.
 
 ## Outputs
 
-- **Heatmap table**: dimension | score | confidence | headline evidence | implication
+- **Heatmap table**:
+
+  | Dimension | Score (1–5) | Confidence (H/M/L) | Headline evidence (role-attributed) | Implication |
+  |---|---|---|---|---|
 - **Findings** written as action titles (full-sentence "so what" headlines) — see executive-communication.
 - **Prioritised recommendations**: each with impact, effort, owner type, and dependency. Group into "next 90 days" vs "6–12 months".
 - **Evidence appendix**: anonymised quotes, attributed only to role.
+
+**What good looks like:** `references/agile-maturity-assessment-part-2.md` (section "Source file: example-agile-maturity-assessment.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 

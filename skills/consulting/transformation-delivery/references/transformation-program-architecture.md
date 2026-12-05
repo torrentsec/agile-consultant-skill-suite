@@ -1,6 +1,6 @@
 # Transformation Program Architecture
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the design of large-scale transformation programs — how to structure a program that is complex enough to require multiple workstreams, governance layers, and a multi-year timeline, while remaining manageable and delivering results before momentum is lost. It is distinct from `change-management.md` (in the **client-and-stakeholder-management** skill) (which covers the behavioral and adoption side of transformation) and `post-merger-integration.md` (in the **deals-and-due-diligence** skill) (which covers M&A-specific transformation). This file covers transformation program architecture as a consulting deliverable — the structural design of how a major transformation is organized, governed, sequenced, and measured across its full lifecycle.
 

@@ -1,6 +1,6 @@
 # Pricing Strategy: The Full Toolkit
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Pricing is the highest-leverage lever in any P&L. A 1% improvement in price typically generates 3-5x more EBITDA impact than a 1% improvement in volume or a 1% reduction in variable costs. Yet it's systematically underinvested in most companies.
 

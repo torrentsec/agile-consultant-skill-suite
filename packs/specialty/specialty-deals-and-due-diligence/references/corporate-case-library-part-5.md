@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: InBev's Hostile Takeover of Anheuser-Busch
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -101,7 +101,7 @@ The transferable lesson here is genuinely uncomfortable, and worth sitting with 
 
 # M&A Case Study: The Kraft Heinz Merger
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

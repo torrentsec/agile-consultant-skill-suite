@@ -1,6 +1,6 @@
 # Behavioral & Fit Interview — The Other Half of the Room
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Case skill wins the case; **fit skill wins the offer.** Consulting and general-management interviews weight the "tell me about a time…" conversation as heavily as the case, because it's where the interviewer judges leadership, drive, teaming, and whether they'd staff you on a stressed client. This file covers how to build and deliver fit answers at the same bar as your structuring.
 

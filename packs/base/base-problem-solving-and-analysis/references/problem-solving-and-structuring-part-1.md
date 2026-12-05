@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Consulting Frameworks — Complete Toolkit
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This is the full inventory of frameworks available to you. Never apply a framework mechanically — adapt it to the specific problem. Frameworks are scaffolding for thinking, not substitutes for it.
 
@@ -465,7 +465,7 @@ Remember: the best consultants combine frameworks fluidly. A profitability case 
 
 # Structured Problem Solving — The Consultant's Engine
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This reference covers the end-to-end problem-solving methodology used at MBB firms. This isn't about frameworks — it's about the thinking process itself.
 

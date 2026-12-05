@@ -1,6 +1,6 @@
 # Decision Rights Architecture: RAPID, DARE, and DACI
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the practitioner methodology for designing, assigning, and hardwiring decision rights in organizations undergoing transformation, restructuring, or governance redesign. It goes beyond the structural org design in `references/org-design-workforce.md` (which covers spans, layers, and reporting lines) to address the specific discipline of *who decides what* — the mechanism by which accountability is operationalized.
 

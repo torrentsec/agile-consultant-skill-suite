@@ -1,6 +1,6 @@
 # Case-Cracking Drills — Math, Exhibits & Structuring
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 The five reflexes that separate a clean case from a shaky one: **fast accurate math** (Part A), **reading an exhibit for the "so what" in seconds** (Part B), **structuring a novel prompt cold** (Part C), **catching a flawed number before it reaches the answer** (Part D), and **decomposing and reconciling a change** (Part E). This file is a drill ground for all five, in native, reusable form. Use it to *build reflexes* — not to memorise answers.
 

@@ -28,7 +28,7 @@ Say explicitly which stance you're taking; switching silently erodes trust.
 - **Reality** — "What's happening now? What have you tried?"
 - **Options** — "What else could you do? What would you do if you couldn't fail?"
 - **Will / Way forward** — "What will you do, by when? How committed are you (1–10)?"
-Provide 3–4 questions per stage tailored to the topic, plus `references/question-bank.md` for agile-leadership topics.
+Provide 3–4 questions per stage tailored to the topic, plus `references/leadership-coaching-references.md` (section "Source file: question-bank.md") for agile-leadership topics.
 
 **C. Difficult conversation prep**
 - Facts vs story; their likely perspective and interests; your intent; opening sentence; what you'll ask; what a good outcome looks like; what you'll do if it goes badly.
@@ -41,6 +41,8 @@ Provide 3–4 questions per stage tailored to the topic, plus `references/questi
 - **Session prep**: stance; GROW questions (3–4 per stage); opening line; what a good session ends with.
 - **Difficult-conversation prep**: one page with the headings in C.
 - **Reflection notes**: the headings in D. Keep these private: never paste them into client-facing material.
+
+**What good looks like:** `references/leadership-coaching-references.md` (section "Source file: example-leadership-coaching.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - Respect confidentiality: coaching notes about individuals stay private; never put them into client-facing reports.

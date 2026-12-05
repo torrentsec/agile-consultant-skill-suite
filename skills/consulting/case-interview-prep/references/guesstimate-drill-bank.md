@@ -1,6 +1,6 @@
 # Guesstimate Drill Bank — Organised by Method, With the Classic Errors Fixed
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 Thirty-five worked guesstimates, grouped by the **sizing method** each one exercises (Parts A–D) or, for physical and geometric prompts, by the formula that constrains them (Part E), not by topic. Every drill shows the tree, the math, a sanity check against an outside anchor, and, where the "obvious" answer goes wrong, an **Error fixed** callout. Those callouts are the point of this file: most candidates lose guesstimates on a logic slip, not on arithmetic.
 

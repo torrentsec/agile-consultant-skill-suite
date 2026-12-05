@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Insight to Action Translation
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the discipline of converting analytical findings into decisions and actions — the last-mile problem of consulting. It is distinct from `pyramid-principle-and-scqa.md` (from the executive-communication skill; in the **base-communication-and-stakeholders** pack) (which covers the structure and communication of analytical work), `executive-presence-senior-room.md` (from the executive-communication skill; in the **base-communication-and-stakeholders** pack) (which covers the behavioral dynamics of presenting to senior executives), and `references/problem-solving-and-structuring-part-4.md` (section "Source file: hypothesis-invalidation-discipline.md") (which covers the rigor of the analytical process itself). This file covers the specific translational work required to move from "here is what the analysis shows" to "here is what we are going to do, who is going to do it, and by when" — the moment where consulting value is either captured or lost.
 
@@ -184,7 +184,7 @@ If the engagement scope cannot be expanded to include translation work, the anal
 
 # The original consulting operating model (full text)
 
-> **Last reviewed:** 2026-12, partial (CSRD, Basel 3.1, PSD3, US clean-energy credits, international development checked). Check other dated figures and rules before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 > This is the complete instructions file (`skill/SKILL.md`) from the original project, [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry, kept here in full so nothing is lost after the split into separate skills. Edits: file paths now point to the skill that holds each file; the rule that told the agent to hide where practice material came from has been replaced with an honesty rule; and in December 2026 a few outdated regulatory references (CSRD, US clean-energy credits, USAID, Basel and PSD naming) were updated. The original text is on the `original-upstream` branch.
 >

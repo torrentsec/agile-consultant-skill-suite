@@ -1,6 +1,6 @@
 # India Corporate Houses — Business-House Intelligence
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Deep, partner-level knowledge of India's major promoter-led business groups (the "houses"). Use this when a problem, deal, or interview touches an Indian conglomerate: an engagement inside a group company, a competitor/partner assessment, a general-management or leadership-programme interview, or any market-entry/M&A case where a house is the incumbent, acquirer, or gatekeeper.
 

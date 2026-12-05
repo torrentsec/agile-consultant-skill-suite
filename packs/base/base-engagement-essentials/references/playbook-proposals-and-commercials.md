@@ -23,6 +23,8 @@ Proposals win when they show the consultant understands this client's problem, o
 
 Mid-engagement scope changes: `references/scope-creep-advanced-governance.md`. Negotiation: `references/negotiation-practitioner.md`.
 
+**What good looks like:** `references/example-proposals-and-commercials.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Mirror the RFP's structure and terminology so evaluators can score easily.
 - Lead with the client's outcomes; present any method or framework as a means.
@@ -47,3 +49,4 @@ Open a file only when the task needs it.
 | Engagement management, scoping, workplan, scope creep | `references/engagement-management.md` |
 | Value creation measurement, definite vs derived value, ROI | `references/value-creation-measurement.md` |
 | Proposal guidance specific to agile and product transformation engagements | `references/agile-transformation-proposals.md` |
+| A worked example of good output | `references/example-proposals-and-commercials.md` |

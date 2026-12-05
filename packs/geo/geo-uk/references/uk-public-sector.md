@@ -1,6 +1,6 @@
 # UK public sector: buying, business cases and assurance
 
-> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
 
 > For consulting to, or bidding for, UK public bodies. Last reviewed December 2026. Rules differ in Scotland, Wales and Northern Ireland; check which apply.
 

@@ -8,7 +8,6 @@ on:
       - 'packs/**'
       - 'scripts/**'
       - 'docs/provenance.md'
-      - 'docs/evals.json'
       - 'docs/evals.md'
   pull_request:
     paths:
@@ -16,7 +15,6 @@ on:
       - 'packs/**'
       - 'scripts/**'
       - 'docs/provenance.md'
-      - 'docs/evals.json'
       - 'docs/evals.md'
 
 jobs:
@@ -34,4 +32,4 @@ jobs:
       - name: Check packs are generated from the current skills and cover all of them
         run: python3 scripts/build_packs.py --check
       - name: Validate packs against Copilot limits
-        run: python3 scripts/validate_skills.py packs
+        run: python3 scripts/validate_skills.py packs --packs

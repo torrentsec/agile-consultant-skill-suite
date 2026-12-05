@@ -14,6 +14,10 @@
 ## Output
 A one-page sector brief: how the industry makes money (value chain and profit pools); the 8–12 KPIs that matter, with formulas and typical ranges (source and date); regulators and live regulatory changes; what's changing now; three to five hypotheses for the client's question; and what to verify with the client's data.
 
+## Example (compact) [ILLUSTRATIVE]
+
+Request: "Get me up to speed on hospital economics." A good answer opens: "Hospitals make money on occupied beds and procedures; margin depends on case mix, length of stay and payer mix." It then gives a KPI table (KPI | formula | typical range with source and date | what drives variance) covering occupancy, average length of stay, revenue per occupied bed and payer mix, using ranges from `references/healthcare-life-sciences.md` with their dates. It names the regulators for the client's country, and ends with three hypotheses for the client's question and a list of what to check against the client's own data.
+
 ## Rules
 - Benchmarks and regulation date quickly. Quote ranges with their source and date; mark anything you can't verify `[TO VERIFY]`.
 - Don't use another sector's benchmark without saying so.

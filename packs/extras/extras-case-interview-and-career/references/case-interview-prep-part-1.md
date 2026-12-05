@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Case Interview Mastery — Candidate & Interviewer Guide
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This reference turns the agent into a full-spectrum case interview partner: practicing cases as an interviewer, coaching candidates, scoring responses, and helping people develop the consulting mindset. Covers McKinsey, Bain, BCG, and Tier 2 firm formats.
 
@@ -385,7 +385,7 @@ Always give structured feedback:
 
 # Case Type Playbooks
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Every consulting case falls into a handful of archetypes. This reference gives you the playbook for each: the standard structure, key questions, common traps, and what "great" looks like.
 

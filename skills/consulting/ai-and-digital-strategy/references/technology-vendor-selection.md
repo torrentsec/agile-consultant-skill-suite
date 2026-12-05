@@ -1,6 +1,6 @@
 # Technology Vendor Selection
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the consulting methodology for enterprise technology vendor selection — how to structure a rigorous selection process, design evaluation criteria that are genuinely discriminating, run a request for proposal (RFP) process that produces actionable results, score vendor responses rigorously, conduct reference checks and demos that go beyond the vendor's prepared show, and manage the commercial negotiation. It is distinct from `due-diligence-deep-dive.md` (in the **deals-and-due-diligence** skill) (which covers technology risk as one component of M&A due diligence) and `operating-model-translation.md` (in the **cost-operations-and-org-design** skill) (which covers technology as one component of an operating model design). This file covers technology vendor selection as a standalone consulting engagement type.
 

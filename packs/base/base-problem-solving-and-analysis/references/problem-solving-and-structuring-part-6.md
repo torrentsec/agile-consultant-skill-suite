@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # The Strategy Operating System — Diagnose → Map → Choose → Execute → Govern → Communicate
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 A reusable engagement backbone: twenty modular strategy plays plus one master mode that chains them. Each play is the set of questions a good strategy partner asks, packaged so you run them deliberately rather than from memory. Pull a single play off the shelf when that is all the problem needs; run the full six-stage cycle when the decision is big enough to earn it — a market entry, a turnaround, a bet-the-quarter investment.
 
@@ -662,7 +662,7 @@ When a user wants to drive a play themselves (paste straight into a fresh chat),
 
 # Decision-Making Under Uncertainty
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## The Core Reality
 

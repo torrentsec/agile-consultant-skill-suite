@@ -31,6 +31,8 @@ Work only with the specialists that are actually in play. The agent's instructio
 
 You don't need a specialist for: framing and issue trees, workplans, synthesis, executive summaries, stakeholder maps and comms plans, workshop design, status reporting and simple sizing. Those are core skills every agent should have (the base packs, if the agent is built from packs). Call a specialist when the answer depends on domain depth: a diagnostic method, benchmarks, a regulatory regime, a valuation or a design pattern.
 
+**What good looks like:** `references/example-engagement-manager.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 
 - **One voice.** The client sees one answer, not a stapled set of specialist outputs. Credit specialists in the engagement log, not in the client deliverable, unless the user asks.
@@ -55,3 +57,4 @@ Open a file only when the step needs it.
 | Writing a brief to a specialist; checking what comes back | `references/handoff-brief.md` |
 | Combining outputs, resolving conflicts, final QA before release | `references/integration-and-qa.md` |
 | Opening or updating the engagement log (charter, workstreams, assumptions, decisions, RAID) | `references/engagement-log.md` |
+| A worked example of good output | `references/example-engagement-manager.md` |
