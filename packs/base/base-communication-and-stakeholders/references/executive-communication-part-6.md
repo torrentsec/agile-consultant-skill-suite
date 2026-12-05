@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Executive Presence in the Senior Room
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the specific micro-behaviors, positioning techniques, and recovery protocols required to hold position effectively in a room of skeptical C-suite executives under pressure. It is distinct from `references/executive-communication-part-5.md` (section "Source file: executive-presence.md") (which covers executive presence as a general professional development concept) and `references/executive-communication-part-3.md` (section "Source file: communication-under-pressure.md") (which covers individual communication behaviors under stress). This file covers the senior room specifically — the particular demands of presenting analysis, defending recommendations, and maintaining credibility when the people in the room are significantly more experienced, operationally authoritative, and sometimes actively adversarial than the consultant delivering the work.
 
@@ -166,7 +166,7 @@ A specific executive — often one who was not the primary audience for the enga
 
 # Data Visualization for Consultants
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 The chart is not the insight. The insight is the insight. The chart is just the fastest way to transfer it.
 

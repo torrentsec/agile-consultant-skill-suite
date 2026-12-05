@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Mental Models: The Shortcuts Smart Consultants Use
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Experience builds intuition — which is really just pattern recognition compressed into a fast-acting library. A 10-year consultant walks into a business and within 30 minutes has a strong hypothesis about what's wrong and why. They're not psychic. They've seen the same pattern in six other industries, and their brain has learned to recognize it faster than conscious thought.
 
@@ -243,7 +243,7 @@ The consultants who compound their effectiveness over time are the ones who trea
 
 # Hypothesis Invalidation Discipline
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the discipline of designing analysis to disprove rather than confirm hypotheses — the "kill the hypothesis" methodology that separates rigorous consulting analysis from confirmation bias masquerading as analytical work. It is distinct from `references/problem-solving-and-structuring-part-2.md` (section "Source file: issue-hypothesis-trees.md") (which covers the construction and structuring of hypothesis trees — how to generate and organize hypotheses) and `references/problem-solving-and-structuring-part-1.md` (section "Source file: frameworks.md") (which covers the application of analytical frameworks to business problems). This file covers specifically the intellectual discipline of hypothesis invalidation — why it is structurally different from hypothesis testing, how to design analysis that genuinely attempts to disprove, how to recognize and correct confirmation bias in mid-engagement, and how to communicate findings when the evidence does not support the initial hypothesis.
 

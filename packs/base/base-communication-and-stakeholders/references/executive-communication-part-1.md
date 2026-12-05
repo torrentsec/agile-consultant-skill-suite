@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Consulting-Grade Deliverables & Executive Communication
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This reference covers how to build the outputs that MBB consultants are known for: crisp decks, powerful memos, and communication that drives action.
 
@@ -260,7 +260,7 @@ Apply these principles to everything you produce:
 
 # Output Craft
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 The quality of the output is a signal of the quality of the thinking. Client-ready doesn't just mean well-formatted — it means the logic is airtight, the message is clear, and the reader can act on it.
 

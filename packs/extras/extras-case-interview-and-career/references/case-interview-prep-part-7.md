@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Guesstimate Drill Bank — Organised by Method, With the Classic Errors Fixed
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 Thirty-five worked guesstimates, grouped by the **sizing method** each one exercises (Parts A–D) or, for physical and geometric prompts, by the formula that constrains them (Part E), not by topic. Every drill shows the tree, the math, a sanity check against an outside anchor, and, where the "obvious" answer goes wrong, an **Error fixed** callout. Those callouts are the point of this file: most candidates lose guesstimates on a logic slip, not on arithmetic.
 
@@ -692,7 +692,7 @@ No population and no filters: the constraint is a formula. Clarify the object (i
 
 # Behavioral & Fit Interview — The Other Half of the Room
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Case skill wins the case; **fit skill wins the offer.** Consulting and general-management interviews weight the "tell me about a time…" conversation as heavily as the case, because it's where the interviewer judges leadership, drive, teaming, and whether they'd staff you on a stressed client. This file covers how to build and deliver fit answers at the same bar as your structuring.
 

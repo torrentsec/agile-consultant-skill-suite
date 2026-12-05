@@ -1,6 +1,6 @@
 # Engagement log
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 > The engagement manager's running record of one engagement: what was asked, who is doing what, which numbers everyone uses, what has been decided and what is open. A template plus the rules for keeping it.
 

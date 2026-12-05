@@ -1,6 +1,6 @@
 # Pricing Architecture for Consulting Clients
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers how to analyze, diagnose, and redesign a client's pricing model as a consulting engagement — the methodologies for understanding price realization, identifying structural pricing problems, designing pricing architecture changes, and managing the implementation of pricing strategy shifts. It is distinct from `commercial-dd-market-sizing-shortcuts.md` (in the **quantitative-analysis** skill) (which covers market sizing in a due diligence context) and `consulting-negotiation-fee-anchoring.md` (in the **proposals-and-commercials** skill) (which covers the fee negotiation of the consulting engagement itself). This file covers pricing as a client deliverable — the substantive consulting work of helping a client improve how they price their own products and services.
 

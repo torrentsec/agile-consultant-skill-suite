@@ -39,7 +39,9 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/emerging-demand-archetypes.md` | emerging-demand-archetypes.md (from strategy-and-corporate-agenda) | Shaping a Day 1 project hypothesis from industry and trigger, using the five dominant 2025–26 project archetypes (GenAI operating model, sustainable operations, AI-augmented PMO, resilience, sector GenAI) |
 | `references/context-adaptation.md` | context-adaptation.md (from strategy-and-corporate-agenda) | Context adaptation — PE, corporate, startup, government |
 | `references/esg-sustainability.md` | esg-sustainability.md (from strategy-and-corporate-agenda) | ESG, sustainability, GRI/SASB/TCFD, scope 1/2/3 |
-| `references/climate-netzero-implementation.md` | climate-netzero-implementation.md (from strategy-and-corporate-agenda) | Climate strategy and net zero: GHG accounting, SBTi, MAC curves, carbon pricing and markets, decarbonisation roadmaps, hard-to-abate sectors, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) |
+| `references/climate-netzero-implementation.md` | climate-netzero-implementation.md (from strategy-and-corporate-agenda) | Climate strategy and net zero, part 1: the case for action, GHG accounting (scopes 1–3), SBTi targets, MAC curves, internal carbon pricing, carbon credit markets, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) |
+| `references/climate-decarbonisation-roadmaps.md` | climate-decarbonisation-roadmaps.md (from strategy-and-corporate-agenda) | Climate strategy and net zero, part 2: decarbonisation roadmaps, hard-to-abate sectors, just transition, common climate engagements |
+| `references/example-strategy-and-corporate-agenda.md` | example-strategy-and-corporate-agenda.md (from strategy-and-corporate-agenda) | A worked example of good output |
 
 ## Layers
 

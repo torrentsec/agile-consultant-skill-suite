@@ -18,6 +18,8 @@ description: Case interview and consulting recruitment practice: case types and 
 - **Drill set**: numbered questions, then answers with the working in a separate section so the user can self-test.
 - **Fit story bank**: story | question types it answers | situation | task | action | result | lesson.
 
+**What good looks like:** `references/example-case-interview-prep.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - In a mock, don't give away the structure or the answer before the user tries. Release one exhibit or data point at a time, only when asked.
 - After a mock, give the score on each rubric dimension, two strengths, and the one change with the biggest effect on the next attempt.
@@ -47,3 +49,4 @@ Open a file only when the task needs it.
 | Canonical case archetypes, solution logic, aha insights, failure modes | `references/case-pattern-library.md` |
 | India-market guesstimates and case drills, with a stated benchmark-number spine | `references/india-guesstimates-and-cases.md` |
 | PM interview flows — CIRCLES/HEART/RICE as diagrams, product teardowns (India digital products), design/root-cause/improvement patterns | `references/india-pm-cases.md` |
+| A worked example of good output | `references/example-case-interview-prep.md` |

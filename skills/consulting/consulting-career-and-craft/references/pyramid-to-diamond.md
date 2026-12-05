@@ -1,6 +1,6 @@
 # The Pyramid-to-Diamond Shift: Survival Guide for Consulting Careers
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 **A Reference for the Consulting Industry's Structural Transformation**
 

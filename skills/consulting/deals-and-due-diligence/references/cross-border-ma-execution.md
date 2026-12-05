@@ -1,6 +1,6 @@
 # Cross-Border M&A Execution — Structuring, Clearances, and Signing-to-Closing
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 > **When to read this.** You are advising on, diligencing, or modeling a private acquisition that crosses at least one border — or a domestic deal in an unfamiliar jurisdiction. This file is the *execution* layer that sits underneath valuation, synergy, and integration work. It answers: *How is the deal actually done here, what can stop it, and how long does it take?* For the negotiation of the purchase agreement itself, read `spa-deal-terms-benchmarking.md`. For diligence mechanics, read `due-diligence-deep-dive.md` and `data-room-speed-reading.md`. For after-close, read `post-merger-integration.md`.
 

@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Logic and Synthesis: Building Arguments That Hold
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 You'll spend three years learning two things that look different but are actually the same: how to build logically sound arguments, and how to see the pattern across findings that isn't visible in any single piece of analysis. These separate a good analyst from a consultant.
 
@@ -152,7 +152,7 @@ An insight changes what someone does. Everything else is just analysis.
 
 # First-Principles Thinking
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Most business thinking is analogical: "This is like what worked at Company X, so let's do that." First-principles thinking strips away analogies and asks: what do we actually know to be true, and what can we build from there?
 

@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Cross-Industry Pattern Recognition: The Consultant's Competitive Moat
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Table of Contents
 1. Why This Matters
@@ -166,7 +166,7 @@ Start building now.
 
 # Universal Business Analysis: The Decoder
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This is your foundation. Every business in the world—regardless of industry, geography, or size—can be decoded through the same first-principles questions. If you can answer these questions, you can start doing useful consulting work in a completely unfamiliar industry within 2-3 days.
 

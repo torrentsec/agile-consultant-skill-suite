@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Structured Verbal Communication
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## The Core Pattern: Answer First
 
@@ -152,7 +152,7 @@ Continuing to explain after the person has what they need. When you've answered 
 
 # Communication Under Pressure: MBB Consultant Reference
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## 1. When a Client Challenges Your Analysis
 

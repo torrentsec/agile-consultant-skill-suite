@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Process Mining & Operational Intelligence
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 **Skill Level:** Partner / Director (9-13 years experience)
 **Domain:** Operations Excellence, Digital Transformation, Automation Strategy
@@ -1068,7 +1068,7 @@ End of Process Mining & Operational Intelligence Reference File
 
 # Enterprise Risk Management & Quantitative Risk Analysis
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## 1. Enterprise Risk Management Framework
 

@@ -1,6 +1,6 @@
 # Board Governance and the Future Board Skills Matrix
 
-> **Last reviewed:** 2026-12, partial (CSRD scope checked). Check other dated figures and rules before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 *Governance Advisory Reference for Senior Consultants*
 

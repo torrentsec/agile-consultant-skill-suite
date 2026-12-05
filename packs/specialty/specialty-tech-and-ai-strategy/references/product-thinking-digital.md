@@ -1,6 +1,6 @@
 # Product Thinking and Digital Transformation Delivery
 
-> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## A Consulting Director's Guide to Leading Digital Programs
 

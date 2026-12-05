@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Analytical Tools & Quantitative Methods
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This reference covers the quantitative toolkit every management consultant needs: financial analysis, data analysis, modeling, and the math behind common consulting analyses.
 
@@ -309,7 +309,7 @@ Price Elasticity = % Change in Quantity / % Change in Price
 
 # Quantitative Toolkit for Management Consulting
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A sharp 3-4 year MBB consultant's practical guide to the math that shows up on nearly every engagement.
 

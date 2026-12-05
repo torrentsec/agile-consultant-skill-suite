@@ -1,6 +1,6 @@
 # Scope Creep Advanced Governance
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the mid-engagement discipline of managing scope expansion, protecting economics, and resetting client expectations when a project has already begun. It is distinct from `references/engagement-management.md` (which covers upfront scoping, staffing, and work planning before the engagement starts) and `client-management.md` (in the **client-and-stakeholder-management** skill) (which covers the relationship dimension of client interactions). This file covers the specific protocols for identifying scope creep early, triggering a change order conversation, structuring the fee conversation, and managing the client relationship through a scope reset — the operational challenge that most junior and mid-level consultants are least prepared for.
 

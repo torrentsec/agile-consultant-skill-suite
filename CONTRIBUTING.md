@@ -34,6 +34,11 @@ These are the strictest common limits across Microsoft Copilot, GitHub Copilot a
 - **No scripts or executable code in skills.** Corporate environments block them, and the skills must work without running anything. Content is Markdown (`.md`); plain `.txt`, `.csv` and `.json` data files are allowed. No PDFs, Office files or images inside skills; put demo material in `examples/`.
 - Lowercase file names with hyphens; UTF-8; LF line endings.
 - Mention each reference file in `SKILL.md` at the step where it's needed, as `` `references/<file>.md` ``. To point to a file in another skill, name the skill instead of using a path.
+- Every reference file has a review line under its title: `> Last reviewed: YYYY-MM` once someone has checked its dated facts against current sources, or `> Last reviewed: not yet`. Update the date whenever you check the facts. The agent treats `not yet` and dates over 12 months old as `[TO VERIFY]`; the validator warns when a date is over 18 months old.
+- Each skill has a worked example, `references/example-<skill-name>.md`: one typical request and a good answer in the skill's output shape, with every figure labelled `[ILLUSTRATIVE]`. The skill name in the file name keeps it unique when packs combine skills. Exception: `industry-intelligence` keeps its example inline, because the industry packs include only listed reference files.
+- If you add a reference file to `industry-intelligence`, also add it to `packs/packs.json` on the `layered-packs` branch, or the pack sync fails.
+
+The validator **warns** (and CI shows the warning) when a description has no "Not for … (use X)" clause naming another skill, or a reference file has no review line. Keep `main` at zero warnings.
 
 ## Writing skills that load well in Copilot
 
@@ -47,7 +52,7 @@ Also:
 - **Make each skill work on its own.** A skill can suggest using another skill, but Copilot can't be made to load it. Say what to do inline (for example "search the connected knowledge sources first") and name the other skill as the fuller method.
 - **Assume permission-trimmed knowledge.** Copilot's knowledge search returns only what the user can open, so "nothing found" may mean "no access".
 - **Specify output shapes that map to Office files.** Copilot can often create Word, PowerPoint and Excel files. A slide-by-slide spec (action title, body, source, notes) or a table with fixed columns converts cleanly.
-- **Check routing after every description change** with the prompts in `docs/evals.md`, and look at the activity view to see which skill or pack fired.
+- **Check routing after every description change** with the prompts in `docs/evals.md`: run `python3 scripts/eval_routing.py` (see section E there), then confirm in the activity view of the real host which skill or pack fired.
 
 ## Writing good skills
 
@@ -57,22 +62,7 @@ Also:
 - Give every skill an `## Output` section: the table columns, slide-by-slide spec or document headings it returns. Copilot turns fixed shapes into Word, PowerPoint and Excel far more reliably than prose.
 - Label example numbers `[ILLUSTRATIVE]` and unverified facts `[TO VERIFY]`. Name sources and dates for benchmarks.
 - Be honest about provenance: never tell the agent to hide where material came from.
-- If you add a skill, add at least two routing prompts for it (and one for each neighbouring skill it could be confused with) to both `docs/evals.json` and `docs/evals.md`. The validator warns if a skill has none or the files differ. To check routing quickly after a description change, run `python3 scripts/run_routing_evals.py` (optional; needs the Anthropic SDK and a credential, and is billed).
-
-## Review dates on reference files
-
-Every reference `.md` file has a review line directly under its title:
-
-```markdown
-# Title
-
-> **Last reviewed:** 2026-12. Check dated figures, rules and deadlines before quoting them to a client.
-```
-
-- Write the month you checked the file's dated content (figures, rules, deadlines, regulators' positions) against current sources. If you checked only some topics, say which: `2026-12, partial (CSRD scope checked)`.
-- A new file you haven't checked line by line gets `> **Last reviewed:** not recorded. …`. Never put a date on a file you haven't reviewed.
-- The validator warns when the line is missing, and counts files marked "not recorded" or reviewed over 12 months ago; `python3 scripts/validate_skills.py --stale` lists them. That list is the review backlog.
-- The agent instructions tell the agent to quote this date with any figure, and to mark items from unreviewed files `[TO VERIFY]`.
+- If you add a skill, add a routing prompt for it to `docs/evals.md` table A, and near-miss prompts to table A2 for any neighbour it could be confused with. `python3 scripts/eval_routing.py --coverage` fails if a skill has no prompt. Check whether an agent recipe in `copilot/agents/` should include it (max 8 skills per recipe).
 
 ## Packs
 
@@ -167,10 +157,8 @@ Before submitting, check your file against these:
 
 ## How to submit
 
-You can do all of this in the browser; no software or scripts needed.
-
-1. Fork the repo, or edit a file directly on GitHub (pencil icon), which offers to create a branch for you.
-2. Make your change.
+1. Fork the repo and create a branch.
+2. Make your change and run `python3 scripts/validate_skills.py` and `python3 scripts/eval_routing.py --coverage` (and the full routing eval if you changed a description).
 3. Open a pull request saying what changed, why, and the sources for any facts or benchmarks.
 4. GitHub runs the checks automatically. If one fails, the pull request page says which file and why.
 

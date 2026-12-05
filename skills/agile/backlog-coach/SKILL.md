@@ -40,6 +40,8 @@ Size of backlog vs throughput (months of work), age of items, % of items with cl
 - **Prioritisation**: item | scores per factor | job size | WSJF (or cost of delay / MoSCoW) | rank, plus two lines on where judgement should override the score.
 - **Health check**: measure | value | healthy range | action.
 
+**What good looks like:** `references/example-backlog-coach.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Keep the product owner's intent; flag when you've changed meaning.
 - Don't add story points or estimates unless asked; never convert points to hours.

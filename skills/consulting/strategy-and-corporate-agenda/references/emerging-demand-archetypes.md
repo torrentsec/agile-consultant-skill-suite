@@ -1,6 +1,6 @@
 # Emerging Demand Archetypes — Pattern-First Project Mapping
 
-> **Last reviewed:** 2026-12, partial (CSRD scope, US clean-energy credits checked). Check other dated figures and rules before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 ## What This File Does
 

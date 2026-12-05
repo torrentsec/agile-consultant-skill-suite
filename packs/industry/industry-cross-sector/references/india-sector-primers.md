@@ -1,6 +1,6 @@
 # India Sector Primers — Market Structure at a Glance
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 Fast, partner-level orientation for twenty-eight Indian sectors: the market shape, who leads, the value chain, the KPIs to speak in, the regulator, and the recurring case tension. Use immediately after problem framing on any India engagement or case, alongside `references/india-corporate-houses.md` (who the incumbents are) and `references/industry-heuristics.md` / `references/industry-intelligence.md` (global sector economics). Companion to `references/industry-heuristics.md`.
 

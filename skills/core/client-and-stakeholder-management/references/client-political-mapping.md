@@ -1,6 +1,6 @@
 # Client Political Mapping
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the discipline of understanding and navigating the political landscape within a client organization — who holds real power, who will support or block the recommendation, how decisions actually get made (as distinct from the formal governance process), and how to move a recommendation through a politically complex organization. It is distinct from `references/stakeholder-mapping.md` (which covers stakeholder identification, communication planning, and engagement protocols at a process level) and `references/client-management.md` (which covers the partner-client relationship and day-to-day client interaction). This file covers the political intelligence work — mapping hidden power structures, interpreting political signals, and making deliberate choices about how to navigate organizational politics to get good recommendations implemented.
 

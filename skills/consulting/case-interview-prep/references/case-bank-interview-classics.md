@@ -1,6 +1,6 @@
 # Case Bank — Interview Classics (Practice Menu + Worked Exemplars)
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A curated bank of the **classic interview-case archetypes** that recur across published MBA casebooks and firm prep materials — re-engineered into native structure and rewritten in this skill's own voice. This is the *interview-flavoured* companion to `case-bank-worked.md` (compact sector drills) and `practice-cases-quantified.md` (a few full-length, deeply worked cases). Where those emphasise real-world business texture, this file preserves the **feel of a live interview case** — the evocative one-line prompt, the firm's house style, the single exhibit, the "so what" at the end.
 

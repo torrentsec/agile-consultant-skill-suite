@@ -1,6 +1,6 @@
 ---
 name: regulated-industry-lens
-description: Stress-tests agile operating models and delivery governance against regulatory and control expectations in regulated industries (UK/EU financial services in depth). Use when designing or reviewing an agile model for a bank, insurer or other regulated client, or when the user mentions accountability regimes, operational resilience, outsourcing, model risk, consumer outcomes or getting Risk comfortable. Not legal advice. Not for sector benchmarks (use industry-intelligence).
+description: Stress-tests agile operating models and delivery governance against regulatory and control expectations (UK/EU financial services in depth), and integrates risk and control into agile delivery. Use when designing or reviewing an agile model for a bank, insurer or other regulated client, or the user mentions accountability regimes, operational resilience, outsourcing, model risk, consumer outcomes or audit. Not legal advice. Not for sector economics or benchmarks (use industry-intelligence).
 ---
 
 # Regulated industry lens
@@ -18,7 +18,12 @@ In regulated firms, agile designs succeed when Risk and Compliance can see that 
 3. **Control integration**: for key control areas (change management, segregation of duties, testing evidence, access, data protection, third-party risk, model risk), say where the control sits in the new model and whether it can be automated in the delivery pipeline.
 4. **Obligation-specific checks** from the sector file (e.g. operational resilience: are important business services mapped to value streams/teams?).
 5. **Governance**: show how stage-gates are replaced by cadence-based, evidence-based governance that still produces an audit trail.
-6. **Output**: a table — area | requirement / expectation | how the design meets it | gap | recommended action | owner — plus a short narrative for the client's CRO/CCO.
+6. **Output**: a table plus a short narrative (5–8 sentences) for the client's CRO/CCO:
+
+   | Area | Requirement / expectation (source, [TO VERIFY] if unsure) | How the design meets it | Gap | Recommended action | Owner |
+   |---|---|---|---|---|---|
+
+**What good looks like:** `references/example-regulated-industry-lens.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - **Not legal or regulatory advice.** Recommend validation by the client's Compliance / Legal functions for anything material.

@@ -35,6 +35,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/product-management-toolkit.md` | product-management-toolkit.md (from pricing-growth-and-product) | Product teardown, PM frameworks (JTBD, CIRCLES, RICE, HEART, AARRR), or PM/analyst interview round patterns |
 | `references/product-rca-casebank.md` | product-rca-casebank.md (from pricing-growth-and-product) | "Metric dropped X%": the five-gate protocol, funnel walk, eight worked root-cause archetypes, signature-to-cause cheat sheet |
 | `references/product-sense-casebank.md` | product-sense-casebank.md (from pricing-growth-and-product) | Product-sense practice: design and improvement prompts, experiment design with sample size, success-metric trees |
+| `references/example-pricing-growth-and-product.md` | example-pricing-growth-and-product.md (from pricing-growth-and-product) | A worked example of good output |
 
 ## Layers
 

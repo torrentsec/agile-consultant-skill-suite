@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Governance Failure Case Study: The Satyam Fraud
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -67,7 +67,7 @@ Three things transfer directly to consulting and diligence work far beyond India
 
 # M&A Case Study: Apollo's Merger with Athene Holdings
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

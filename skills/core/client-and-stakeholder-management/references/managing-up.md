@@ -1,6 +1,6 @@
 # Managing Up: Making the EM Relationship Work
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 In consulting, managing up is not a soft skill — it is a core operational competency. The formal hierarchy (Analyst → Associate → EM → Partner) tells you the org chart. The real operating reality is: **your EM determines the lived experience of every engagement**. Partners set direction. EMs determine whether you get good work, useful feedback, reasonable hours, and a strong performance review. Managing this relationship is as important as the quality of your analysis.
 

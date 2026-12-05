@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Post-Merger Integration: A Principal's Playbook
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 ## Contents
 
@@ -325,7 +325,7 @@ Labor law varies dramatically across jurisdictions and creates specific PMI risk
 
 # Synergy Modeling and Validation
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the financial mechanics of building, risk-adjusting, and defending synergy estimates in M&A strategy and post-merger integration contexts. It is distinct from the red-flag and commercial due diligence content in `references/deals-and-due-diligence-part-2.md` (section "Source file: due-diligence-deep-dive.md") (which covers what to look for in a target) and the integration governance in `references/deals-and-due-diligence-part-4.md` (section "Source file: post-merger-integration.md") (which covers IMO structure and 100-day execution). This file covers the specific analytical craft of synergy quantification — the bridge between deal rationale and a credible financial model.
 

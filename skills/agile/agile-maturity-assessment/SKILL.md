@@ -39,10 +39,15 @@ Score each 1–5 using `references/maturity-rubric.md`.
 
 ## Outputs
 
-- **Heatmap table**: dimension | score | confidence | headline evidence | implication
+- **Heatmap table**:
+
+  | Dimension | Score (1–5) | Confidence (H/M/L) | Headline evidence (role-attributed) | Implication |
+  |---|---|---|---|---|
 - **Findings** written as action titles (full-sentence "so what" headlines) — see executive-communication.
 - **Prioritised recommendations**: each with impact, effort, owner type, and dependency. Group into "next 90 days" vs "6–12 months".
 - **Evidence appendix**: anonymised quotes, attributed only to role.
+
+**What good looks like:** `references/example-agile-maturity-assessment.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Executive Presence for Consultants
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Executive presence is not charisma. It's not being tall or having a deep voice. It's the set of signals — verbal, physical, and behavioral — that cause senior people to treat you as a credible peer rather than a junior resource.
 

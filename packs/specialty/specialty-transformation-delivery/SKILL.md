@@ -20,7 +20,7 @@ This pack bundles 1 skill as playbooks.
 
 | Playbook | Use when | File |
 |---|---|---|
-| transformation-delivery | Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register or planning implementation. Not for steerco reports (use steering-report-writer) or agile operating model design (use operating-model-designer). | `references/playbook-transformation-delivery.md` |
+| transformation-delivery | Delivering large transformation programmes: programme architecture and workstreams, transformation office and PMO, implementation and 100-day plans, governance, dependency management, benefits registers and realisation tracking. Use when setting up or rescuing a transformation programme, designing a PMO, building a benefits register, or planning implementation. Not for the status report itself (use steering-report-writer) or agile operating-model design (use operating-model-designer). | `references/playbook-transformation-delivery.md` |
 
 ## Reference files
 
@@ -32,6 +32,7 @@ Open only the file (and, in a combined file, only the section) the playbook step
 | `references/implementation-practitioner.md` | implementation-practitioner.md (from transformation-delivery) | Implementation, 100-day plan, governance, value tracking |
 | `references/implementation-pmo.md` | implementation-pmo.md (from transformation-delivery) | Transformation office, PMO, agile delivery |
 | `references/benefits-realization-tracking.md` | benefits-realization-tracking.md (from transformation-delivery) | Benefits register, baseline locking, RAG governance, finance reconciliation, realization gap |
+| `references/example-transformation-delivery.md` | example-transformation-delivery.md (from transformation-delivery) | A worked example of good output |
 
 ## Layers
 

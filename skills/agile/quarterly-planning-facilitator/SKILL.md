@@ -11,13 +11,18 @@ Big-room planning aligns many teams on shared objectives for the next quarter an
 
 ## Workflow
 
-1. **Readiness check** (4–6 weeks before) using `references/planning-kit.md`. Report readiness as a RAG with the gaps that would make the event fail (most often: no clear priorities, unprepared backlogs, unknown capacity, missing key people).
+1. **Readiness check** (4–6 weeks before) using `references/planning-kit.md`. Report readiness as a RAG with the gaps that would make the event fail (most often: no clear priorities, unprepared backlogs, unknown capacity, missing key people):
+
+   | Area | RAG | Evidence | Gap that would make the event fail | Action | Owner | By |
+   |---|---|---|---|---|---|---|
 2. **Agenda**: produce a tailored agenda (in-person 2-day or remote over 3–4 shorter days) from the kit. Include business-context and vision briefings, team breakouts, draft plan review, management problem-solving, final plan review, risk ROAM, confidence vote, and a retrospective on the event.
 3. **Objectives**: help teams write quarter objectives as outcomes, separating committed from stretch; leadership assigns business value (1–10).
-4. **Dependencies**: a dependency board/list with requester, provider, item, needed-by date, status. Flag circular or late dependencies, and any team that is a bottleneck for several others (a design smell to address in the operating model).
-5. **Risks — ROAM**: Resolved, Owned, Accepted, Mitigated, with owners.
+4. **Dependencies**: a dependency board/list (requester | provider | item | needed-by | status | risk if late). Flag circular or late dependencies, and any team that is a bottleneck for several others (a design smell to address in the operating model).
+5. **Risks — ROAM**: Resolved, Owned, Accepted, Mitigated, with owners (risk | impact | ROAM status | owner | action | by when).
 6. **Confidence vote**: fist of five; anything below 3 means re-plan the cause, not pressure the team.
 7. **Follow-up**: outputs pack (objectives, dependency map, ROAM log), mid-quarter checkpoint, and predictability measure (planned vs achieved business value) for the next event.
+
+**What good looks like:** `references/example-quarterly-planning-facilitator.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - Teams plan their own work; leaders set priorities and remove impediments — don't let managers fill in team plans.

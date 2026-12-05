@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Pyramid Principle & SCQA — Micro-Coach
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file turns the Pyramid Principle and SCQA into *operational behavior*, not just concepts. Use it to auto-propose structure, run "Pyramid audits" on drafts, and build any communication from scratch.
 
@@ -266,7 +266,7 @@ When the user shares a draft and asks for review or improvement, run this five-s
 
 # Storylining: From Analysis to Argument
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 You've run the analysis. You have 200 data points, three workstreams of findings, and a pile of supporting evidence. Now you need to turn that into something a client can *act on*. That's storylining.
 

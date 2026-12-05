@@ -1,6 +1,6 @@
 # Capability Assessment and Talent Strategy
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the consulting methodology for assessing organizational capability gaps — the rigorous process of determining whether an organization has the human capabilities required to execute its strategy, what the gaps are, and what the options are for closing them. It is distinct from `references/org-design-workforce.md` (which covers the structural and workforce planning dimensions of organizational design) and `change-management.md` (in the **client-and-stakeholder-management** skill) (which covers the behavioral and adoption dimensions of transformation). This file covers the specific methodology for capability assessment — how to define the capabilities required by a strategy, how to assess current capability against those requirements, how to prioritize the gaps, and how to design a capability-building strategy across the build/buy/borrow/bridge framework.
 

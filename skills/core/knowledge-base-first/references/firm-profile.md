@@ -1,6 +1,6 @@
 # Firm profile — fill this in for your organisation
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Every skill in this suite reads this file to tailor itself. Replace each `[FILL IN]`. Delete rows you don't need. Keep it under ~150 lines; it's loaded on demand.
 

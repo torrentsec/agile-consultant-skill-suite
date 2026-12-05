@@ -36,6 +36,8 @@ For interviews and primary research, use `references/client-and-stakeholder-mana
 - **Comms plan**: the step 6 table, in date order.
 - **Slide** (if asked): action title naming the biggest stance gap; influence × interest grid; three priority moves.
 
+**What good looks like:** `references/client-and-stakeholder-management-part-6.md` (section "Source file: example-client-and-stakeholder-management.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Write stakeholder assessments as if the stakeholder might read them. Assess positions and interests, not personalities.
 - Keep sensitive personal information about named individuals out of shared documents.
@@ -59,3 +61,4 @@ Open a file only when the task needs it.
 | Change management, ADKAR, Kotter, resistance | `references/client-and-stakeholder-management-part-5.md` (section "Source file: change-management.md") |
 | COM-B diagnostic, EAST intervention design, habit loop, implementation intentions, behavioral metrics | `references/client-and-stakeholder-management-part-5.md` (section "Source file: behavioral-change-design.md") |
 | Stakeholder planning for agile transformations, with common stakeholder patterns (middle managers, Risk, Finance, HR, sponsors) | `references/client-and-stakeholder-management-part-6.md` (section "Source file: agile-transformation-stakeholders.md") |
+| A worked example of good output | `references/client-and-stakeholder-management-part-6.md` (section "Source file: example-client-and-stakeholder-management.md") |

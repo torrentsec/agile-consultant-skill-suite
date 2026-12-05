@@ -1,6 +1,6 @@
 # The original consulting operating model (full text)
 
-> **Last reviewed:** 2026-12, partial (CSRD, Basel 3.1, PSD3, US clean-energy credits, international development checked). Check other dated figures and rules before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 > This is the complete instructions file (`skill/SKILL.md`) from the original project, [claude-skill-management-consultant-B1](https://github.com/DogInfantry/claude-skill-management-consultant-B1) by DogInfantry, kept here in full so nothing is lost after the split into separate skills. Edits: file paths now point to the skill that holds each file; the rule that told the agent to hide where practice material came from has been replaced with an honesty rule; and in December 2026 a few outdated regulatory references (CSRD, US clean-energy credits, USAID, Basel and PSD naming) were updated. The original text is on the `original-upstream` branch.
 >

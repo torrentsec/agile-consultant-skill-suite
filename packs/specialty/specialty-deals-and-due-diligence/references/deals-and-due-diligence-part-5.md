@@ -7,6 +7,7 @@ This file combines several reference files. Find the section you need in the tab
 | Section | Use it for |
 |---|---|
 | Source file: corporate-restructuring-financial-distress.md | Distress: 13-week cash flow, out-of-court options, Chapter 11 and international equivalents (UK schemes and restructuring plans, StaRUG, WHOA), waterfalls and fulcrum security |
+| Source file: example-deals-and-due-diligence.md | A worked example of good output |
 
 ---
 
@@ -14,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Corporate Restructuring & Financial Distress
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Why It Matters: The Restructuring Imperative
 
@@ -443,3 +444,36 @@ Corporate distress is a structural problem (financial claims misaligned with eco
 Successful restructuring combines financial engineering (debt reduction, maturity extension, capital structure reset) with operational turnaround (EBITDA bridge closure). The 13-week cash flow model is the operating document that drives all decisions. Enterprise value assessment determines creditor recovery and negotiating positions.
 
 Principal-level restructuring expertise requires understanding of (1) when to restructure (early, not at crisis), (2) how to restructure (out-of-court preferred, but Chapter 11 tools when necessary), (3) creditor dynamics and incentive alignment, and (4) operational stabilization in parallel with financial restructuring. This is among the highest-value consulting engagements, with total fees of $1M–$10M+ and compressed timelines that reward speed and accuracy.
+---
+
+# Source file: example-deals-and-due-diligence.md
+
+# Worked example: diligence questions for a SaaS target
+
+> Last reviewed: 2026-12. Written for this suite as a model of good output, not taken from a real engagement. Every figure, name and quote is [ILLUSTRATIVE].
+
+**Request:** "What should a buyer check in diligence on a SaaS target? PE buyer; thesis is 'net revenue retention above 115% will support a buy-and-build'."
+
+## Output
+
+**Red flags that would change price or structure, ranked first**
+1. **NRR quality:** is the 115%+ driven by price rises or one-off upsells rather than expansion in usage? Check cohort-level NRR for 3 years from the billing system, not the management deck.
+2. **Customer concentration:** top 10 customers' share of ARR and their contract renewal dates.
+3. **Revenue recognition:** multi-year prepaid deals booked as ARR.
+
+**Question tree by workstream**
+- Commercial: cohort retention, pipeline conversion, win/loss against named competitors.
+- Operational: cost to serve per customer, hosting cost trend, support ticket volume per account.
+- Technology: code ownership, open-source licence exposure, security incidents in 3 years.
+- Financial: ARR to revenue bridge; deferred revenue; capitalised development costs.
+
+| Issue | Evidence | Value impact | Mitigation | Owner |
+|---|---|---|---|---|
+| NRR includes a 12% list-price rise in 2026 | Pricing file 4.2.3; cohort data 6.1 | Underlying NRR ~106%: weakens the thesis; 0.5–1.0x ARR multiple `[ILLUSTRATIVE]` | Price adjustment or earn-out on organic NRR | Commercial DD lead |
+
+**Not legal, tax or investment advice:** SPA protections and the earn-out design need counsel.
+
+## Why this works
+- Tests the investment thesis directly instead of listing every possible check.
+- Every red flag cites a data-room document and a value impact range.
+- Mitigations are concrete deal levers, and the legal boundary is flagged.

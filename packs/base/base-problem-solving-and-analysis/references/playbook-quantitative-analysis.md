@@ -20,6 +20,8 @@ Get to a defensible number fast, show the working, and sanity-check everything.
 ## Output
 Lead with the number and what it means for the decision. Then the equation spine; an assumptions table (assumption | value | source or `[ILLUSTRATIVE]` | sensitivity); the calculation; a cross-check by a second method; and a low/base/high range. If the user wants a model, lay it out as an Excel-ready table: inputs, calculations and outputs on separate blocks, with every input labelled.
 
+**What good looks like:** `references/quantitative-analysis-part-6.md` (section "Source file: example-quantitative-analysis.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -42,3 +44,4 @@ Open a file only when the task needs it.
 | SQL for product/analyst questions — joins, GROUP BY/HAVING, PM-lens queries | `references/quantitative-analysis-part-4.md` (section "Source file: sql-for-pm-analysts.md") |
 | Process mining: event logs, conformance checking, tool landscape, quantifying the financial impact | `references/quantitative-analysis-part-5.md` (section "Source file: process-mining-operational-intelligence.md") |
 | Enterprise and quantitative risk: ISO 31000/COSO, risk taxonomy, Monte Carlo (P10/P50/P90), VaR/CVaR, stress testing | `references/quantitative-analysis-part-5.md` (section "Source file: erm-quantitative-risk.md") |
+| A worked example of good output | `references/quantitative-analysis-part-6.md` (section "Source file: example-quantitative-analysis.md") |

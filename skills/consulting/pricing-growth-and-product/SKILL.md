@@ -19,6 +19,8 @@ description: Pricing and commercial growth: value-based pricing, willingness to 
 - **Pricing recommendation**: the move, the expected volume and margin effect as a range, the sensitivities, the risks (competitor response, customer churn), and the test or rollout plan.
 - **Metric-drop diagnosis**: the five gates in order, the leading hypothesis with evidence, and what would disprove it.
 
+**What good looks like:** `references/example-pricing-growth-and-product.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -38,3 +40,4 @@ Open a file only when the task needs it.
 | Product teardown, PM frameworks (JTBD, CIRCLES, RICE, HEART, AARRR), or PM/analyst interview round patterns | `references/product-management-toolkit.md` |
 | "Metric dropped X%": the five-gate protocol, funnel walk, eight worked root-cause archetypes, signature-to-cause cheat sheet | `references/product-rca-casebank.md` |
 | Product-sense practice: design and improvement prompts, experiment design with sample size, success-metric trees | `references/product-sense-casebank.md` |
+| A worked example of good output | `references/example-pricing-growth-and-product.md` |

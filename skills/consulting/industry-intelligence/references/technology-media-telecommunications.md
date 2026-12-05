@@ -1,6 +1,6 @@
 # Technology, Media & Telecommunications Sector
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 The technology, media, and telecommunications (TMT) sector spans software, hardware, cloud infrastructure, digital platforms, content creation/distribution, telecom networks, and emerging technologies. Understanding TMT requires grasp of network effects, platform economics, technology disruption cycles, content monetization models, and regulatory frameworks that vary significantly across subsectors.
 

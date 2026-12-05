@@ -1,6 +1,6 @@
 # Playbook: deals-and-due-diligence
 
-> Use when: M&A and transaction work: PE investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration and distressed restructuring. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation or a distressed turnaround. Not for famous deal precedents (use corporate-case-library). Not legal, tax or investment advice.
+> Use when: M&A and transaction work: private equity context and investment theses, commercial and operational due diligence, data-room reading, deal terms and SPA benchmarks, cross-border execution, synergy modelling, post-merger integration, and restructuring of distressed companies. Use for a deal, a due diligence, a 100-day plan, integration planning, synergy validation, or a turnaround. Not legal, tax or investment advice. Not for lessons from past deals (use corporate-case-library).
 
 # Deals and due diligence
 
@@ -18,6 +18,8 @@
 - **Red-flag log**: issue | evidence (document reference) | value impact (range) | mitigation (price, SPA protection, condition, walk away) | owner.
 - **Synergy bridge**: gross → leakage → phasing → one-off costs → net cash, with confidence tiers.
 - **100-day plan**: Day 1 must-haves, first 100 days, owners, interdependencies.
+
+**What good looks like:** `references/deals-and-due-diligence-part-5.md` (section "Source file: example-deals-and-due-diligence.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - Not legal, tax or investment advice: flag where counsel or tax advisers must confirm.
@@ -39,3 +41,4 @@ Open a file only when the task needs it.
 | Post-merger integration: IMO, Day 1 readiness, cultural and IT integration, clean rooms, TSAs and carve-outs, synergy tracking | `references/deals-and-due-diligence-part-4.md` (section "Source file: post-merger-integration.md") |
 | Synergy cases: bottom-up build, confidence tiers, phasing, one-off costs, cross-sell reality checks, flow-through to cash | `references/deals-and-due-diligence-part-4.md` (section "Source file: synergy-modeling-validation.md") |
 | Distress: 13-week cash flow, out-of-court options, Chapter 11 and international equivalents (UK schemes and restructuring plans, StaRUG, WHOA), waterfalls and fulcrum security | `references/deals-and-due-diligence-part-5.md` (section "Source file: corporate-restructuring-financial-distress.md") |
+| A worked example of good output | `references/deals-and-due-diligence-part-5.md` (section "Source file: example-deals-and-due-diligence.md") |

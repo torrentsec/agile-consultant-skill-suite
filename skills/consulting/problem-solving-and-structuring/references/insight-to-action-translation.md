@@ -1,6 +1,6 @@
 # Insight to Action Translation
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the discipline of converting analytical findings into decisions and actions — the last-mile problem of consulting. It is distinct from `pyramid-principle-and-scqa.md` (in the **executive-communication** skill) (which covers the structure and communication of analytical work), `executive-presence-senior-room.md` (in the **executive-communication** skill) (which covers the behavioral dynamics of presenting to senior executives), and `references/hypothesis-invalidation-discipline.md` (which covers the rigor of the analytical process itself). This file covers the specific translational work required to move from "here is what the analysis shows" to "here is what we are going to do, who is going to do it, and by when" — the moment where consulting value is either captured or lost.
 

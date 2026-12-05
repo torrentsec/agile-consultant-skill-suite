@@ -19,6 +19,8 @@ For ESG or climate content, check that disclosure rules and dates are current; t
 - **Recommendation** in pyramid form, with the decision needed, by whom and by when.
 - For scenarios: 2×2 or 3–4 named scenarios, their drivers and signposts, and the "no-regret" and "big bet" moves under each.
 
+**What good looks like:** `references/example-strategy-and-corporate-agenda.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
+
 ## Rules
 - Label invented or example figures `[ILLUSTRATIVE]`; never present them as data. Mark unverified facts `[TO VERIFY]`.
 - Name the source of any benchmark, statistic or case you use. If you can't name one, say so rather than implying a source.
@@ -42,4 +44,6 @@ Open a file only when the task needs it.
 | Shaping a Day 1 project hypothesis from industry and trigger, using the five dominant 2025–26 project archetypes (GenAI operating model, sustainable operations, AI-augmented PMO, resilience, sector GenAI) | `references/emerging-demand-archetypes.md` |
 | Context adaptation — PE, corporate, startup, government | `references/context-adaptation.md` |
 | ESG, sustainability, GRI/SASB/TCFD, scope 1/2/3 | `references/esg-sustainability.md` |
-| Climate strategy and net zero: GHG accounting, SBTi, MAC curves, carbon pricing and markets, decarbonisation roadmaps, hard-to-abate sectors, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) | `references/climate-netzero-implementation.md` |
+| Climate strategy and net zero, part 1: the case for action, GHG accounting (scopes 1–3), SBTi targets, MAC curves, internal carbon pricing, carbon credit markets, current disclosure rules (CSRD after Omnibus I, ISSB, CBAM) | `references/climate-netzero-implementation.md` |
+| Climate strategy and net zero, part 2: decarbonisation roadmaps, hard-to-abate sectors, just transition, common climate engagements | `references/climate-decarbonisation-roadmaps.md` |
+| A worked example of good output | `references/example-strategy-and-corporate-agenda.md` |

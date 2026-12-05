@@ -1,6 +1,6 @@
 # Real Estate & Infrastructure: A Principal's Reference
 
-> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 ## Contents
 

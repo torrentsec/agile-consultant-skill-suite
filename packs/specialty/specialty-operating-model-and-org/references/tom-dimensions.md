@@ -1,6 +1,6 @@
 # TOM design prompts
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 **Value streams & products**
 - What are the customer journeys, products or platforms that create value? Which are operational vs development value streams?

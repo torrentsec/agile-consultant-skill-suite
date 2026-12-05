@@ -1,6 +1,6 @@
 # Case Type Playbooks
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Every consulting case falls into a handful of archetypes. This reference gives you the playbook for each: the standard structure, key questions, common traps, and what "great" looks like.
 

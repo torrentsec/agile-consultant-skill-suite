@@ -1,6 +1,6 @@
 # Guesstimates & Case Frameworks — Quantified
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Guesstimates laid out as **explicit, checkable math** (not prose), plus case-framework diagrams converted into **reusable issue trees with the levers spelled out**. Pairs with `guesstimation.md`, `frameworks.md`, and `case-types.md`. Numbers tagged **[ILLUSTRATIVE]** are demonstrative — swap in real assumptions.
 

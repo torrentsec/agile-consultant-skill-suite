@@ -1,6 +1,6 @@
 # Product Management Cases — Frameworks, Teardowns & Interview Flows
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 Companion to `product-management-toolkit.md` (in the **pricing-growth-and-product** skill), focused on the **product interview** and **product-sense** conversation, with framework diagrams you can reproduce and worked case flows drawn from Indian digital products. Use when running or coaching a PM/APM interview, doing a product teardown, answering a design or root-cause prompt, or bringing product thinking into a strategy engagement.
 

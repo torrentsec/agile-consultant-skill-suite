@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Governance Failure Case Study: Insider Trading and Front-Running Patterns in India
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -53,7 +53,7 @@ For anyone structuring information-barrier ("Chinese wall") policies inside a co
 
 # Governance Failure Case Study: Kingfisher Airlines and Willful Default
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

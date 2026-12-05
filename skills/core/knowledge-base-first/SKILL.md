@@ -1,6 +1,6 @@
 ---
 name: knowledge-base-first
-description: Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill needs firm material. Not for public real-world precedents (use corporate-case-library) or conversational questions that need no firm material.
+description: Searches the organisation's own knowledge base (methods, templates, case studies, credentials, prior deliverables) and adapts what exists before anything is written from scratch. Use when the user asks for a deck, framework, template, case study, credential, method or "what do we have on X", and whenever another skill in this suite needs source material. Not for conversational questions that need no firm material, or general sector facts (use industry-intelligence).
 ---
 
 # Knowledge base first
@@ -33,6 +33,8 @@ Before first use, an administrator should fill in `references/firm-profile.md` (
 - **Prefer the source file over a summary of it.** Open the most promising two or three files rather than relying on search snippets, and quote the section you used.
 - **Cite so a reviewer can check.** File name, date, and link where the host provides one. Never cite a file you didn't open.
 - **Uploaded files count.** Treat files the user attached to the conversation as knowledge too, and say which you used.
+
+**What good looks like:** `references/example-knowledge-base-first.md` works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 

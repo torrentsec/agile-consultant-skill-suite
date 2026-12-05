@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # Commercial DD Market Sizing: Shortcuts and Triangulation Under Time Pressure
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the practical shortcuts, triangulation techniques, and sanity-check heuristics used by experienced practitioners to construct credible TAM/SAM/SOM estimates under compressed due diligence timelines. It is distinct from the market sizing frameworks in `references/quantitative-analysis-part-3.md` (section "Source file: guesstimation.md") (which covers estimation in case interview contexts), the broader commercial DD methodology in `due-diligence-deep-dive.md` (from the deals-and-due-diligence skill; in the **specialty-deals-and-due-diligence** pack) (which covers the full CDD workstream), and the primary research content in `expert-networks-primary-research.md` (from the client-and-stakeholder-management skill; in the **base-communication-and-stakeholders** pack) (which covers expert call methodology). This file covers specifically the fast, defensible market sizing that must be produced in 1–3 weeks on a live deal.
 
@@ -214,7 +214,7 @@ The language: "Our central estimate of $X is supported by three independent meth
 
 # SQL for PM & Analyst Interviews — Cheat Sheet & PM Lens
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A last-mile SQL reference for product/analyst case and interview prep: the high-frequency syntax, the join logic that gets tested, and how SQL maps to PM work. Use with `quantitative-toolkit.md` and `product-management-toolkit.md`.
 

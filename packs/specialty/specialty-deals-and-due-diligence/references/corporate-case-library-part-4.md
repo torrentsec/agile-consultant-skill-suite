@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: Bank of America's Acquisition of Merrill Lynch
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -92,7 +92,7 @@ Three explicitly distilled from this case, useful well beyond banking or crisis 
 
 # M&A Case Study: Broadcom's Blocked Bid for Qualcomm — When the State Is the Deciding Party
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

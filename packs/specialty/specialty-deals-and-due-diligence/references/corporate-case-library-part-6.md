@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: Mars' Acquisition of Kellanova
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -100,7 +100,7 @@ Two things worth carrying forward, distinct from the other cases in this set. Fi
 
 # M&A Case Study: Microsoft's Acquisition of Activision Blizzard
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

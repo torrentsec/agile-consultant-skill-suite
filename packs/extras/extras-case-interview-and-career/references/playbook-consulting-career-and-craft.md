@@ -1,6 +1,6 @@
 # Playbook: consulting-career-and-craft
 
-> Use when: Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firms are changing. Use when the user asks for consulting career advice, how to develop or manage junior staff, organise their knowledge or sustain performance. Not for recruitment interviews (use case-interview-prep) or coaching a client (use leadership-coaching). Not mental-health support.
+> Use when: Building a consulting career and craft: career paths and promotion, learning habits, personal knowledge management, managing analysts and teams, resilience and wellbeing, and how consulting firm structures are changing. Use when the user asks for career advice in consulting, how to develop or manage junior staff, how to organise their knowledge, or how to sustain performance. Not a substitute for professional mental-health support. Not for interview preparation (use case-interview-prep).
 
 # Consulting career and craft
 
@@ -14,6 +14,8 @@
 - A short read of the situation (two or three sentences).
 - A 30–90 day plan: action | why | how you'll know it's working | who to ask for feedback.
 - Firm-policy questions to check with their firm or HR, listed separately.
+
+**What good looks like:** `references/consulting-career-and-craft-part-4.md` (section "Source file: example-consulting-career-and-craft.md") works one typical request through this skill. Open it when unsure of the depth or format to aim for.
 
 ## Rules
 - Give practical, honest advice; don't promise outcomes.
@@ -31,3 +33,4 @@ Open a file only when the task needs it.
 | Personal knowledge management, PARA, Zettelkasten | `references/consulting-career-and-craft-part-2.md` (section "Source file: knowledge-management-pkm.md") |
 | Pyramid-to-diamond shift, future of consulting structure | `references/consulting-career-and-craft-part-3.md` (section "Source file: pyramid-to-diamond.md") |
 | Managing analysts, briefing, reviewing, feedback | `references/consulting-career-and-craft-part-3.md` (section "Source file: managing-analysts.md") |
+| A worked example of good output | `references/consulting-career-and-craft-part-4.md` (section "Source file: example-consulting-career-and-craft.md") |

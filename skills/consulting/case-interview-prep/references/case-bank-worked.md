@@ -1,6 +1,6 @@
 # Case Bank — Compact Worked Drills (Breadth Companion)
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: 2026-12 (partial: regulatory, market and technology facts checked). Re-check other dated figures before client use.
 
 A wide, sector-diverse bank of case drills in **compact form** — the breadth companion to `practice-cases-quantified.md` (which carries a smaller set of full-length, deeply worked cases). Each drill gives: the **setup**, the **opening structure** that cracks it, the **quantified spine or key lever**, the **"aha"** that closes it, and the **trap** most people fall into.
 

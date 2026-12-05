@@ -1,6 +1,6 @@
 # Value Creation Measurement Framework
 
-> **Last reviewed:** 2026-04 (the date the file gives for its last update). Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 **Audience:** Principal and Director-level consultants (9-13 years experience)
 **Purpose:** Quantify consulting impact for client boards, PE sponsors, and future business development

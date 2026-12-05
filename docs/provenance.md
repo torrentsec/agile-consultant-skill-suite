@@ -13,6 +13,8 @@ Deliberate content changes (everything else is word for word apart from link pat
 
 - `genai-enterprise-strategy.md`: 2025–26 benchmark update (original issue #5)
 - `consulting-operating-model.md` and two reference files: the rule telling the agent to hide where practice material came from was replaced with an honesty rule
+- Every reference file: a `> Last reviewed:` line added under the title (`2026-12` for the files checked in the December 2026 currency review, `not yet` for the rest)
+- `climate-netzero-implementation.md`: sections 7–10 and the summary moved word for word into `climate-decarbonisation-roadmaps.md` in the same skill, so the agent loads only the half it needs; the original path keeps sections 1–6
 
 ## From the original project
 

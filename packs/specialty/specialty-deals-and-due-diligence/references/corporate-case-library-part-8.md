@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # M&A Case Study: Valeant's Hostile Takeover Attempt of Allergan
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 
@@ -119,7 +119,7 @@ The broader, transferable lesson: winning the valuation argument and winning the
 
 # M&A Case Study: Vodafone's Hostile Acquisition of Mannesmann
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 ## Snapshot
 

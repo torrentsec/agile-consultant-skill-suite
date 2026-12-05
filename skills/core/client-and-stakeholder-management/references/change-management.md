@@ -1,6 +1,6 @@
 # Change Management: The Practitioner's Guide
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 The consulting recommendation is usually the easy part. Getting an organization to actually change is where most transformations fail. This is the craft.
 

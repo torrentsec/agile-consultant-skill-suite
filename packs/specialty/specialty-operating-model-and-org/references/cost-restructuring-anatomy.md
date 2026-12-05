@@ -1,6 +1,6 @@
 # Cost Restructuring Anatomy
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the design and delivery of large-scale cost restructuring programs — how to identify cost reduction opportunities with precision, size them credibly, sequence them for delivery, and manage the human and organizational dimensions that determine whether savings are captured or evaporate. It is distinct from `process-mining-operational-intelligence.md` (from the quantitative-analysis skill; in the **base-problem-solving-and-analysis** pack) (which covers process-level efficiency), `references/zero-based-org-design.md` (which covers organizational structure as a cost lever), and `synergy-modeling-validation.md` (from the deals-and-due-diligence skill; in the **specialty-deals-and-due-diligence** pack) (which covers the cost synergy component of M&A). This file covers cost restructuring as a standalone engagement type — the standalone cost program, the performance improvement program, and the cost response to a profit recovery situation.
 

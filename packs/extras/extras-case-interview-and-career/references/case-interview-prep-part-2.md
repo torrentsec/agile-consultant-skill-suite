@@ -15,7 +15,7 @@ This file combines several reference files. Find the section you need in the tab
 
 # The Structured Case Approach
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 You probably learned case structure for interviews. It turns out it's not just for interviews — it's how you actually work as a consultant. When a client drops a question in a meeting, when a partner asks for your view cold, when you're asked to "think through" something on the spot, you're running the same playbook. The only difference is pace: 30 minutes in an interview, days or weeks in the real world. But the moves are identical.
 
@@ -146,7 +146,7 @@ The goal is always clarity. Structure is just the tool.
 
 # Case Practice Index — Sector × Case Type × Difficulty
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 A single index over every practice case and drill in the skill, so a coach — or the agent running a self-study loop — can pick the *next* case deliberately instead of reading a bank front to back. Every row points at material that already exists elsewhere in `references/`; nothing here is a new case.
 

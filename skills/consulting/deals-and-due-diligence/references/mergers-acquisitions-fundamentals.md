@@ -1,6 +1,6 @@
 # Mergers & Acquisitions Fundamentals: Deal Types, Process, Synergies, and Quantitative Toolkit
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This file covers the foundational vocabulary and quantitative toolkit for M&A work — deal-type taxonomy, the end-to-end deal process, integration communication sequencing, strategic-integration archetypes, a synergy-prioritization framework, and the three core valuation/deal-mechanics models (DCF, LBO, accretion-dilution analysis). It complements `references/due-diligence-deep-dive.md` (what to look for in a target), `references/synergy-modeling-validation.md` (bottom-up synergy quantification and confidence tiering), and `references/post-merger-integration.md` (IMO structure and 100-day execution) — this file is the entry point that establishes shared vocabulary before those deeper files apply. For worked examples of every concept below applied to real transactions, see the case write-ups in the **corporate-case-library** skill.
 

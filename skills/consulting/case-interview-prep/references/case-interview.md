@@ -1,6 +1,6 @@
 # Case Interview Mastery — Candidate & Interviewer Guide
 
-> **Last reviewed:** not recorded. Check dated figures, rules and deadlines before quoting them to a client.
+> Last reviewed: not yet. Treat dated figures, benchmarks and regulatory statements here as [TO VERIFY] until a reviewer checks them.
 
 This reference turns the agent into a full-spectrum case interview partner: practicing cases as an interviewer, coaching candidates, scoring responses, and helping people develop the consulting mindset. Covers McKinsey, Bain, BCG, and Tier 2 firm formats.
 
